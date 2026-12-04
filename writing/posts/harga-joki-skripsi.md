@@ -56,10 +56,10 @@ Yang paling janggal adalah Bengkulu. Di Google Trends, minat pencarian joki dari
 
 ---
 
-Lalu soal harga. Sebenarnya sudah bisa ditebak. Bab 4, bagian hasil dan pembahasan, pasti yang paling mahal. Tapi jujur, saya penasaran: semahal apa? Dari sebelas daftar harga yang saya kumpulkan, satu skripsi S1 utuh dijual antara enam ratus ribu sampai tiga setengah juta rupiah.
+Lalu soal harga. Sebenarnya sudah bisa ditebak. Bab 4, bagian hasil dan pembahasan, pasti yang paling mahal. Tapi jujur, saya penasaran: semahal apa? Dari sebelas daftar harga yang saya kumpulkan, satu skripsi S1 utuh dijual antara enam ratus ribu sampai tiga setengah juta rupiah. Dari 83 iklan itu, hanya enam penjual yang berani memajang harga per bab. Sisanya cuma menulis "chat admin". Harga, rupanya, juga bagian dari funneling.
 
 ![Grafik titik harga per bab skripsi S1 dari delapan daftar harga joki. Bab 4 berkisar 300 ribu sampai 1,75 juta rupiah dengan median 750 ribu, jauh di atas bab lain yang mediannya 100 sampai 325 ribu.](/writing/img/harga-joki-per-bab.png)
-*Median harga Bab 4 tiga kali lipat bab lain. Data: delapan daftar harga publik, 25 November 2026.*
+*Median harga Bab 4 sekitar tiga kali lipat bab lain. Data: delapan daftar harga publik dari enam penjual, 25 November 2026.*
 
 Polanya konsisten. Harga Bab 4 saja sepertiga sampai dua pertiga dari harga paket penuh. Bab 5 biasanya yang paling murah; ada yang cuma lima puluh ribu. Pembelinya rupanya juga tahu. Di kolom "Orang lain juga bertanya", Google menampilkan pertanyaan yang sama di banyak kota: berapa harga joki skripsi bab 4? Bab yang paling sulit dikerjakan sendiri adalah bab yang paling mahal dibeli.
 
