@@ -46,8 +46,6 @@ Dalam perjalanan pulang, saya penasaran sekaligus sedikit sedih. Sebagian orang 
 
 Yang mengganjal, jeruk dan kopi justru menuntut perawatan lebih teratur dibanding bambu. Dipupuk, dipangkas, dijaga dari hama. Tapi keduanya laku di pasar, harganya tinggi, dan selalu ada yang menunggu panennya.
 
-Jadi mungkin bambu tidak ditinggalkan karena orang enggan bekerja keras. Ia ditinggalkan karena tidak ada yang menunggunya.
-
 ---
 
 ### Sumber
