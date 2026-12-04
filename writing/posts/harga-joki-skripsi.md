@@ -9,7 +9,7 @@ slug: harga-joki-skripsi
 question: "Kenapa pasar joki skripsi bisa seterbuka ini?"
 title_en: "Just Checking the Price of Thesis Ghostwriting"
 description_en: "83 thesis ghostwriting ads across 8 Indonesian cities: prices per chapter, the words sellers use, and the gaps that keep the market alive."
-image: img/harga-joki-cover.jpg
+image: img/harga-joki-flyer.jpg
 ---
 
 **TL;DR**
