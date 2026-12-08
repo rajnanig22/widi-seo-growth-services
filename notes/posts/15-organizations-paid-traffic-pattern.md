@@ -81,5 +81,5 @@ I didn't find a clean rule here. What I found is that **almost every organisatio
 
 <div class="cta-box">
   <p><strong>If this kind of pattern-checking is useful, I do more of it than just write about it.</strong></p>
-  <p class="cta-detail">If you'd rather have someone check what your own organisation's traffic actually says, <a href="mailto:rajnanig22@gmail.com" onclick="gtag('event','contact_click',{'method':'email','location':'notes_cta'});">get in touch</a> or <a href="/book.html" onclick="gtag('event','contact_click',{'method':'booking','location':'notes_cta'});">book a call</a>, no pressure either way.</p>
+  <p class="cta-detail">If you'd rather have someone check what your own organisation's traffic actually says, <a href="mailto:hello@widiginanjar.com" onclick="gtag('event','contact_click',{'method':'email','location':'notes_cta'});">get in touch</a> or <a href="/book.html" onclick="gtag('event','contact_click',{'method':'booking','location':'notes_cta'});">book a call</a>, no pressure either way.</p>
 </div>
