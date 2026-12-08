@@ -290,7 +290,8 @@ INDEX_TEMPLATE = HEAD_COMMON + """
   h1 { font-family: var(--serif); font-weight: 600; font-size: clamp(28px, 5vw, 36px); line-height: 1.2; letter-spacing: -0.01em; margin: 0 0 12px; }
   .subhead { font-size: 15px; color: var(--ink-soft); margin: 0 0 36px; max-width: 52ch; }
   .article-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; margin-bottom: 36px; }
-  @media (min-width: 1024px) { .article-list { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+  .article-list { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  @media (max-width: 1000px) { .article-list { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
   @media (max-width: 640px) { .article-list { grid-template-columns: 1fr; } }
   .article-card {
     background: var(--paper); border: 1px solid var(--rule); border-radius: 10px;
@@ -309,18 +310,7 @@ INDEX_TEMPLATE = HEAD_COMMON + """
   .article-card h2 { font-family: var(--serif); font-size: 18px; font-weight: 600; margin: 8px 0 6px; color: var(--ink); }
   .article-card p { font-size: 13.5px; color: var(--ink-soft); margin: 0; }
   .article-card .card-q { font-family: var(--serif); font-size: 16px; line-height: 1.45; color: var(--ink); margin: 2px 0 8px; }
-  .article-card:not(:first-child) .card-q + .card-desc { display: none; }
-  .article-list .article-card:first-child { grid-column: 1 / -1; flex-direction: row; }
-  .article-list .article-card:first-child .thumb { flex: 0 0 50%; aspect-ratio: 2 / 1; }
-  .article-list .article-card:first-child .card-body { padding: 28px 32px; justify-content: center; }
-  .article-list .article-card:first-child h2 { font-size: clamp(22px, 2.2vw, 28px); line-height: 1.25; margin: 10px 0 10px; }
-  .article-list .article-card:first-child .card-q { font-size: clamp(16px, 1.5vw, 19px); margin-bottom: 10px; }
-  .article-list .article-card:first-child .card-desc { font-size: 14px; }
-  @media (max-width: 820px) {
-    .article-list .article-card:first-child { flex-direction: column; }
-    .article-list .article-card:first-child .thumb { flex: none; aspect-ratio: 1200 / 630; }
-    .article-list .article-card:first-child .card-body { padding: 18px 20px 20px; }
-  }
+  .article-card .card-q + .card-desc { display: none; }
   .article-card .card-meta { font-family: var(--mono); font-size: 11px; color: var(--ink-soft); margin-top: 10px; opacity: 0.8; }
   @media (prefers-reduced-motion: reduce) { .article-card { transition: none !important; } }
 
@@ -346,13 +336,13 @@ INDEX_TEMPLATE = HEAD_COMMON + """
   .feed-url input { flex: 1; min-width: 0; font-family: var(--mono); font-size: 13px; color: var(--ink); background: var(--paper, #FFFFFF); border: 1px solid var(--rule); border-radius: 6px; padding: 7px 10px; }
   .feed-url button { font: inherit; font-size: 13.5px; font-weight: 600; color: #FFFFFF; background: var(--accent); border: 0; border-radius: 6px; padding: 0 14px; cursor: pointer; }
   .article-card h2 { font-size: 20px; }
-  .article-card .card-desc, .article-list .article-card:first-child .card-desc { font-size: 15.5px; }
+  .article-card .card-desc { font-size: 15.5px; }
   .article-card .card-meta, .article-card .tag { font-size: 12px; }
   @media (max-width: 600px) {
     h1 { font-size: 28px; }
     .subhead { font-size: 15.5px; }
     .article-card h2 { font-size: 18px; }
-    .article-card .card-desc, .article-list .article-card:first-child .card-desc { font-size: 15px; }
+    .article-card .card-desc { font-size: 15px; }
     .article-card .card-meta, .article-card .tag { font-size: 11.5px; }
   }
 </style>
