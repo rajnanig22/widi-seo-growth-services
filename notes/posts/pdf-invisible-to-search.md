@@ -65,5 +65,5 @@ I don't know how much traffic this recovers for any specific organisation, that 
 
 <div class="cta-box">
   <p><strong>Want to know if your reporting is actually visible, or just well-designed?</strong> I offer a free 30-minute look.</p>
-  <p class="cta-detail">You'll walk away with one concrete finding, whether or not we end up working together. <a href="mailto:rajnanig22@gmail.com" onclick="gtag('event','contact_click',{'method':'email','location':'notes_cta'});">Get in touch</a> or <a href="/book.html" onclick="gtag('event','contact_click',{'method':'booking','location':'notes_cta'});">book a call</a>.</p>
+  <p class="cta-detail">You'll walk away with one concrete finding, whether or not we end up working together. <a href="mailto:hello@widiginanjar.com" onclick="gtag('event','contact_click',{'method':'email','location':'notes_cta'});">Get in touch</a> or <a href="/book.html" onclick="gtag('event','contact_click',{'method':'booking','location':'notes_cta'});">book a call</a>.</p>
 </div>

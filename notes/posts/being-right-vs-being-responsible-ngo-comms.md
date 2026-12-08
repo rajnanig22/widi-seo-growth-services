@@ -52,4 +52,4 @@ People talk about bold and safe like two ends of one dial, and I don't think tha
 
 **If your own team has ever argued over one closing line and couldn't quite say why,** I offer a free 30-minute look at how your public content reads from the outside.
 
-You'll walk away with one concrete finding either way, whether or not we end up working together. [Get in touch](mailto:rajnanig22@gmail.com) or [book a call](https://widiginanjar.com/book.html), or see the [full NGO service page](https://widiginanjar.com/services/ngo.html) for more anonymised examples.
+You'll walk away with one concrete finding either way, whether or not we end up working together. [Get in touch](mailto:hello@widiginanjar.com) or [book a call](https://widiginanjar.com/book.html), or see the [full NGO service page](https://widiginanjar.com/services/ngo.html) for more anonymised examples.

@@ -54,7 +54,7 @@ Use this exact block wherever a document needs identity or contact info: cover p
 - **Tagline:** Research, Sustainability & Digital Marketing
 - **Tagline for SEO client documents only (proposals, audits, quotations):** SEO & Growth Marketing Consultant
 - **Website:** widiginanjar.com
-- **Email:** rajnanig22@gmail.com
+- **Email:** hello@widiginanjar.com
 - **LinkedIn:** linkedin.com/in/widiginanjar
 - **Location:** Bali, Indonesia
 
