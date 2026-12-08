@@ -290,6 +290,7 @@ INDEX_TEMPLATE = HEAD_COMMON + """
   h1 { font-family: var(--serif); font-weight: 600; font-size: clamp(28px, 5vw, 36px); line-height: 1.2; letter-spacing: -0.01em; margin: 0 0 12px; }
   .subhead { font-size: 15px; color: var(--ink-soft); margin: 0 0 36px; max-width: 52ch; }
   .article-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; margin-bottom: 36px; }
+  @media (min-width: 1024px) { .article-list { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
   @media (max-width: 640px) { .article-list { grid-template-columns: 1fr; } }
   .article-card {
     background: var(--paper); border: 1px solid var(--rule); border-radius: 10px;
@@ -310,10 +311,10 @@ INDEX_TEMPLATE = HEAD_COMMON + """
   .article-card .card-q { font-family: var(--serif); font-size: 16px; line-height: 1.45; color: var(--ink); margin: 2px 0 8px; }
   .article-card:not(:first-child) .card-q + .card-desc { display: none; }
   .article-list .article-card:first-child { grid-column: 1 / -1; flex-direction: row; }
-  .article-list .article-card:first-child .thumb { flex: 0 0 58%; aspect-ratio: 16 / 10; }
-  .article-list .article-card:first-child .card-body { padding: 32px 36px; justify-content: center; }
-  .article-list .article-card:first-child h2 { font-size: clamp(24px, 2.6vw, 32px); line-height: 1.2; margin: 12px 0 12px; }
-  .article-list .article-card:first-child .card-q { font-size: clamp(18px, 1.7vw, 22px); margin-bottom: 12px; }
+  .article-list .article-card:first-child .thumb { flex: 0 0 50%; aspect-ratio: 2 / 1; }
+  .article-list .article-card:first-child .card-body { padding: 28px 32px; justify-content: center; }
+  .article-list .article-card:first-child h2 { font-size: clamp(22px, 2.2vw, 28px); line-height: 1.25; margin: 10px 0 10px; }
+  .article-list .article-card:first-child .card-q { font-size: clamp(16px, 1.5vw, 19px); margin-bottom: 10px; }
   .article-list .article-card:first-child .card-desc { font-size: 14px; }
   @media (max-width: 820px) {
     .article-list .article-card:first-child { flex-direction: column; }
