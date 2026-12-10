@@ -1,6 +1,6 @@
 ---
 title: "Atasan yang Ingin Memutuskan Semuanya"
-subtitle: "Tentang micromanager, pesan malam-malam, dan telepon yang tidak jadi"
+subtitle: "Soal atasan yang micromanage, dan belajar menahan diri"
 seo_title: "Atasan yang Micromanage, Dilihat dari Tengah"
 description: "Ciri atasan yang micromanage, rasanya terjepit di tengah, kapan resign itu wajar, dan satu telepon yang tidak jadi aku lakukan."
 tag: esai pribadi
