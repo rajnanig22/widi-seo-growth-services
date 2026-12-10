@@ -4,7 +4,7 @@ subtitle: "Tentang kebun bambu yang berganti jadi jeruk, kopi, dan durian"
 seo_title: "Bisa Tidak Petani Hidup dari Bambu?"
 description: "Hitungan kasar satu hektar bambu dibanding kopi dan jeruk, dan kenapa petani di Bali memilih menebang bambunya."
 tag: riset kecil
-date: 2026-12-10
+date: 2026-12-15
 slug: bisa-tidak-petani-hidup-dari-bambu
 question: "Kalau bambu sebegitu dibutuhkan, kenapa petani justru menebangnya?"
 title_en: "Can Farmers Make a Living from Bamboo?"
