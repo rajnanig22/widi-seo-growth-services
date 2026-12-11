@@ -25,6 +25,11 @@
 - [Konsultan SEO di Bali untuk Hotel, Restoran, dan Yayasan](https://widiginanjar.com/services/konsultan-seo-bali.html): SEO services in Bahasa Indonesia for hotels, villas, restaurants, and foundations in Bali.
 - [About](https://widiginanjar.com/about.html): Background, approach, and career history.
 
+## Research (field research and data work, in English)
+
+- [Research index](https://widiginanjar.com/research/): Field research and data work: role, methods and scale. Findings belong to the organisations that ran the studies.
+- [Community knowledge of bambu tabah in Tabanan](https://widiginanjar.com/research/bambu-tabah-tabanan.html): Data processing, analysis and FGD facilitation for an ethnobotany study by Bamboo Learning Center, funded by Yayasan KEHATI.
+
 ## Notes (technical write-ups and case studies)
 
 - [Notes index](https://widiginanjar.com/notes/): Full archive of write-ups on SEO, growth, and AI search.
