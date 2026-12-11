@@ -25,7 +25,7 @@
 <meta property="og:title" content="Community knowledge of bambu tabah in Tabanan | Widi Ginanjar">
 <meta property="og:description" content="Data processing, analysis and FGD facilitation for an ethnobotany study on bambu tabah in Tabanan, Bali, by Bamboo Learning Center, funded by Yayasan KEHATI.">
 <meta property="og:url" content="https://widiginanjar.com/research/bambu-tabah-tabanan.html">
-<meta property="og:image" content="https://widiginanjar.com/og-home.jpg">
+<meta property="og:image" content="https://widiginanjar.com/research/img/bambu-tabah-cover.jpg">
 <meta property="og:locale" content="en_US">
 <meta property="og:site_name" content="Widi Ginanjar">
 <meta name="twitter:card" content="summary_large_image">
@@ -66,7 +66,9 @@
   body { line-height: 1.7; }
   .wrap { max-width: 1520px; margin: 0 auto; padding: 0 clamp(20px, 5vw, 80px); }
   .back-link { margin: 32px 0 24px; }
-  .art-hero { padding-bottom: 40px; border-bottom: 1px solid var(--rule); max-width: 46em; }
+  .art-hero { display: grid; grid-template-columns: 1fr minmax(0, 0.8fr); gap: 56px; align-items: center; padding-bottom: 40px; border-bottom: 1px solid var(--rule); }
+  .art-hero .cover { display: block; width: 100%; height: auto; aspect-ratio: 1200 / 630; object-fit: cover; border-radius: 12px; }
+  @media (max-width: 760px) { .art-hero { grid-template-columns: 1fr; gap: 24px; } .art-hero .cover { order: -1; } }
   h1 { font-family: var(--serif); font-weight: 600; font-size: clamp(28px, 3.6vw, 42px); line-height: 1.15; letter-spacing: -0.01em; margin: 0 0 12px; }
   .subtitle { font-family: var(--serif); font-size: 17px; color: var(--ink-soft); margin: 0 0 18px; }
   .facts { display: grid; grid-template-columns: max-content 1fr; gap: 6px 20px; margin: 0; font-size: 15px; }
@@ -96,6 +98,7 @@
 <div class="wrap">
   <a class="back-link" href="/research/">← All research</a>
   <header class="art-hero">
+    <div>
     <span class="eyebrow">ethnobotany study</span>
     <h1>Community knowledge of bambu tabah in Tabanan</h1>
     <p class="subtitle">Data processing, analysis and FGD facilitation for a community bamboo study in Bali</p>
@@ -105,6 +108,8 @@
       <dt>period</dt><dd>November to December 2026</dd>
       <dt>my role</dt><dd>Data processing, analysis and FGD facilitation</dd>
     </dl>
+    </div>
+    <img class="cover" src="/research/img/bambu-tabah-cover.jpg" alt="" width="1200" height="630">
   </header>
 
   <div class="art-body">

@@ -69,8 +69,10 @@
   .case-list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
   @media (max-width: 1000px) { .case-list { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
   @media (max-width: 640px) { .case-list { grid-template-columns: 1fr; } h1 { font-size: 28px; } .subhead { font-size: 15.5px; } .wrap { padding: 40px 20px 60px; } }
-  .case-card { background: var(--paper); border: 1px solid var(--rule); border-radius: 10px; padding: 20px 22px 22px; display: flex; flex-direction: column; color: inherit; text-decoration: none; transition: border-color 0.15s ease; }
+  .case-card { background: var(--paper); border: 1px solid var(--rule); border-radius: 10px; overflow: hidden; display: flex; flex-direction: column; color: inherit; text-decoration: none; transition: border-color 0.15s ease; }
   .case-card:hover { border-color: var(--accent); text-decoration: none; }
+  .case-card .thumb { display: block; aspect-ratio: 1200 / 630; background-size: cover; background-position: center; background-color: var(--accent-soft); }
+  .case-body { display: flex; flex-direction: column; flex: 1; padding: 18px 22px 22px; }
   .case-top { display: flex; justify-content: space-between; align-items: center; }
   .tag { font-family: var(--mono); font-size: 12px; color: var(--accent); text-transform: lowercase; letter-spacing: 0.02em; }
   .go-arrow { font-family: var(--mono); font-size: 15px; color: var(--ink-soft); transition: color 0.15s ease, transform 0.15s ease; }
@@ -101,6 +103,8 @@
 
   <div class="case-list">
     <a class="case-card" href="/research/bambu-tabah-tabanan.html">
+      <span class="thumb" style="background-image:url(/research/img/bambu-tabah-cover.jpg)" aria-hidden="true"></span>
+      <div class="case-body">
       <div class="case-top">
         <span class="tag">ethnobotany study</span>
         <span class="go-arrow">→</span>
@@ -109,6 +113,7 @@
       <p class="who">Bamboo Learning Center, funded by Yayasan KEHATI</p>
       <p class="desc">Processed and analysed 149 household interviews from five villages, then helped turn them into recommendations with farmers, officials and academics.</p>
       <p class="card-meta">Nov to Dec 2026 · data analysis, FGD facilitation</p>
+      </div>
     </a>
   </div>
 </div>
