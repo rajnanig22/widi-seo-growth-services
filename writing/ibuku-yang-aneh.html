@@ -19,8 +19,6 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Serif:wght@600;700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Serif:wght@600;700&display=swap" rel="stylesheet"></noscript>
-<link rel="preload" as="style" href= + ESSAY_FONT_URL +  onload="this.onload=null;this.rel='stylesheet'">
-<noscript><link href= + ESSAY_FONT_URL +  rel="stylesheet"></noscript>
 
 <title>Ibuku yang Aneh: Esai tentang Ibu Tunggal | Widi Ginanjar</title>
 <meta name="description" content="Koin yang dihitung di depan guru, tape ketan yang pulang tidak laku, dan almarhumah Ibu yang baru kupahami setelah dewasa.">
@@ -133,19 +131,6 @@
     .meta, .cta-box .cta-detail, .author-box p, .sources ol { font-size: 13.5px; }
     figcaption { font-size: 12.5px; }
   }
-  /* Essay reading text (Dec 2026): Source Serif 4, larger size, calmer line height.
-     Headings, nav, labels and buttons stay in IBM Plex. */
-  .art-body { --essay: 'Source Serif 4', Georgia, 'Times New Roman', serif; }
-  article p, article li, article blockquote { font-family: var(--essay); }
-  article p, article li { font-size: 18px; line-height: 1.65; }
-  article blockquote { font-size: 17px; }
-  article p:has(> img) em { font-family: var(--sans); }
-  @media (max-width: 600px) {
-    article p, article li { font-size: 17px; line-height: 1.6; }
-    article blockquote { font-size: 16px; }
-  }
-  /* Optional drop cap, switched on per essay with `dropcap: true` in the frontmatter */
-  article.dropcap > p:first-child::first-letter { float: left; font-family: var(--essay); font-weight: 400; font-size: 4.2em; line-height: 0.82; margin: 0.06em 0.09em 0 0; color: var(--ink); }
   /* Research in nav (Dec 2026): short SEO label on small phones so four links fit on one line */
   .nav-long { display: inline; }
   @media (max-width: 480px) { .nav-long { display: none; } }
@@ -177,7 +162,7 @@
   </header>
 
   <div class="art-body">
-  <article class="dropcap">
+  <article>
     <p>Akhir-akhir ini aku sering kepikiran almarhumah Ibu. Aku meninggalkan rumah sejak umur 18 tahun untuk kuliah di Surabaya, jadi hanya 18 tahun itulah aku tinggal serumah dan berinteraksi langsung dengan Ibu. Ibu meninggal di usia yang tidak terlalu tua. Semakin aku tua, semakin aku sadar betapa besar pengaruh Ibu di hidupku.</p>
     <p>Ibu bukan sosok yang aku banggakan waktu itu. Aku bahkan sering malu punya ibu seperti dia, seorang janda yang aneh, dan malu juga dengan pekerjaannya. Tapi waktu aku menengok ke belakang, semua itu justru terasa indah. Melihat perannya sebagai ibu dan sebagai dirinya sendiri membuatku speechless.</p>
     <p>Mungkin aku tidak pandai menyimpulkan value dari apa yang dia kerjakan. Misalnya, waktu aku kelas 2 SD, di awal tahun ajaran baru murid harus membeli buku. Betapa kaget dan malunya aku waktu Ibu datang ke sekolah membawa beberapa kantong plastik berisi uang koin. Dia harus menghitung koin itu satu per satu di depan guru sambil membayar. Ternyata itu uang yang dia sisihkan dan simpan selama setahun.</p>
