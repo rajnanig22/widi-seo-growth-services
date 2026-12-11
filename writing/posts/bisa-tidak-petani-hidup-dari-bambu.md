@@ -4,7 +4,7 @@ subtitle: "Tentang kebun bambu yang berganti jadi jeruk, kopi, dan durian"
 seo_title: "Bisa Tidak Petani Hidup dari Bambu?"
 description: "Hitungan kasar satu hektar bambu dibanding kopi dan jeruk, dan kenapa petani di Bali memilih menebang bambunya."
 tag: riset kecil
-date: 2026-12-15
+date: 2026-12-11
 slug: bisa-tidak-petani-hidup-dari-bambu
 question: "Kalau bambu sebegitu dibutuhkan, kenapa petani justru menebangnya?"
 title_en: "Can Farmers Make a Living from Bamboo?"
@@ -18,11 +18,11 @@ image: img/bambu-petani-cover.jpg
 - Masalah utamanya ada di harga dan pasar, bukan masa tunggu. Harga bambu di pasar sudah mendekati yang dibutuhkan petani, tapi nilainya tertahan di tengah rantai, di tengkulak dan pedagang.
 - Bambu bisa bersaing kalau ada pembeli tetap dan kelompok tani ikut mengolah tidak menjual mentah. Urutannya pun perlu dibalik: beli dulu dari rumpun yang sudah ada, baru minta petani menanam.
 
-Di [catatan saya tentang Landih](/writing/yang-bergairah-di-landih.html), saya pulang dengan satu pertanyaan yang mengganjal: kenapa petani memilih jeruk dan kopi, padahal keduanya butuh perawatan lebih banyak dan lebih rajin dibanding bambu? Cerita serupa juga beberapa kali saya dengar dari petani lain di Bali: dulu kebunnya ditanam bambu, sekarang jeruk, kopi, atau durian. Kali ini saya coba menjawabnya dengan menghitung.
+Di [catatan saya tentang Landih](/writing/yang-bergairah-di-landih.html), waktu itu saya pulang dengan satu pertanyaan yang mengganjal: kenapa ya petani memilih menanam jeruk dan kopi, padahal keduanya butuh perawatan lebih banyak dan lebih rajin dibanding bambu? Cerita serupa juga beberapa kali saya dengar dari petani lain di Bali: dulu kebunnya ditanam bambu, sekarang jeruk, kopi, atau durian. Kali ini saya coba menjawabnya dengan otak-atik angka.
 
-Kalau dipikir, ini aneh. Bali [butuh sekitar 34 juta batang bambu setahun](https://mongabay.co.id/2026/06/21/cerita-masyarakat-bali-melestarikan-bambu/amp/) untuk upacara, bangunan, dan pariwisata, dan sekitar 31 juta di antaranya didatangkan dari luar pulau. Permintaannya ada dan besar tapi petani di pulau yang sama justru menebang bambunya.
+Kalau dipikir, ini aneh. Bali [butuh sekitar 34 juta batang bambu setahun](https://mongabay.co.id/2026/06/21/cerita-masyarakat-bali-melestarikan-bambu/amp/) untuk upacara, bangunan, dan pariwisata, dan sekitar 31 juta di antaranya didatangkan dari luar pulau. Permintaannya ada dan besar tapi petani di pulau ini justru menebang dan mengganti bambu.
 
-Jawaban singkat saya setelah mencoba menghitung: petani yang menebang bambu sedang mengambil keputusan yang sangat rasional. Masalahnya ada di cara bambu dijual. Selama petani hanya menjual batang mentah ke tengkulak, bambu akan selalu kalah dari kopi dan jeruk. Kalau petani ikut mengolah dan punya pembeli tetap, hitungannya bisa jauh lebih cerah.
+Analisis singkat saya setelah mencoba menghitung: petani yang menebang bambu sedang mengambil keputusan yang sangat rasional karena masalahnya ada di cara bambu dijual. Selama petani hanya menjual batang mentah ke tengkulak, bambu akan selalu kalah dari kopi dan jeruk. Kalau petani ikut mengolah dan punya pembeli tetap, hitungannya bisa jauh lebih cerah.
 
 Saya mulai hitungan modellingnya dari satu hektar. Setelah rumpunnya dewasa, satu hektar bambu bisa dipanen seribuan batang setahun tanpa merusak rumpunnya, asal yang ditebang hanya batang tua (prinsip sustainable harvesting). Kalau petani menerima harga jual sekitar Rp10.000 per batang, setelah dipotong ongkos tebang dan angkut, hasil bersihnya sekitar Rp7 sampai 8 juta setahun. Itu kira-kira seperlima [upah minimum di Bangli](https://wageindicator.org/id-id/ai/bekerja-di-indonesia/upah-minimum/40235-bali/), yang tahun ini Rp3,2 juta sebulan.
 
