@@ -19,7 +19,6 @@ image: img/cover.jpg   # optional, 1200x630, used for link previews
 seo_title: "Optional title for Google results, with the words people search for"
 republished: true   # optional, for essays first published elsewhere: shows "Pertama terbit <date>"
 republished_date: 2026-12-11   # optional, with republished: when it came back here; used for ordering, the homepage and RSS
-dropcap: true       # optional, large first letter on the opening paragraph (best when it opens with plain text)
 title_en: "Optional English translation of the title (llms.txt and search data only)"
 description_en: "Optional English summary, shown on the English homepage card and in llms.txt"
 question: "Optional guiding question in Indonesian, shown on the essay cards"
@@ -152,13 +151,7 @@ FOOTER = """<div class="site-foot">
 </div>
 """
 
-# Essay pages only: a book-like serif for the reading text (Dec 2026).
-# The rest of the site keeps IBM Plex. Loaded the same non-blocking way as Plex.
-ESSAY_FONT_URL = "https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap"
-
-ARTICLE_TEMPLATE = HEAD_COMMON + """<link rel="preload" as="style" href="""" + ESSAY_FONT_URL + """" onload="this.onload=null;this.rel='stylesheet'">
-<noscript><link href="""" + ESSAY_FONT_URL + """" rel="stylesheet"></noscript>
-
+ARTICLE_TEMPLATE = HEAD_COMMON + """
 <title>%%SEO_TITLE%% | Widi Ginanjar</title>
 <meta name="description" content="%%DESCRIPTION%%">
 <link rel="canonical" href="%%CANONICAL%%">
@@ -234,19 +227,6 @@ ARTICLE_TEMPLATE = HEAD_COMMON + """<link rel="preload" as="style" href="""" + E
     .meta, .cta-box .cta-detail, .author-box p, .sources ol { font-size: 13.5px; }
     figcaption { font-size: 12.5px; }
   }
-  /* Essay reading text (Dec 2026): Source Serif 4, larger size, calmer line height.
-     Headings, nav, labels and buttons stay in IBM Plex. */
-  .art-body { --essay: 'Source Serif 4', Georgia, 'Times New Roman', serif; }
-  article p, article li, article blockquote { font-family: var(--essay); }
-  article p, article li { font-size: 18px; line-height: 1.65; }
-  article blockquote { font-size: 17px; }
-  article p:has(> img) em { font-family: var(--sans); }
-  @media (max-width: 600px) {
-    article p, article li { font-size: 17px; line-height: 1.6; }
-    article blockquote { font-size: 16px; }
-  }
-  /* Optional drop cap, switched on per essay with `dropcap: true` in the frontmatter */
-  article.dropcap > p:first-child::first-letter { float: left; font-family: var(--essay); font-weight: 400; font-size: 4.2em; line-height: 0.82; margin: 0.06em 0.09em 0 0; color: var(--ink); }
   /* Research in nav (Dec 2026): short SEO label on small phones so four links fit on one line */
   .nav-long { display: inline; }
   @media (max-width: 480px) { .nav-long { display: none; } }
@@ -265,7 +245,7 @@ ARTICLE_TEMPLATE = HEAD_COMMON + """<link rel="preload" as="style" href="""" + E
 %%COVER_BLOCK%%  </header>
 
   <div class="art-body">
-  <article%%ARTICLE_CLASS%%>
+  <article>
 %%CONTENT%%
   </article>
 %%NOTE_BLOCK%%
@@ -519,7 +499,6 @@ def build_article(post):
         "FOOTER": FOOTER,
         "COVER_BLOCK": cover_block,
         "HERO_CLASS": "" if cover_block else " no-cover",
-        "ARTICLE_CLASS": ' class="dropcap"' if post.get("dropcap") else "",
     })
     out_path = os.path.join(OUTPUT_DIR, f"{slug}.html")
     with open(out_path, "w", encoding="utf-8") as f:

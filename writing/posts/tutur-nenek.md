@@ -10,7 +10,6 @@ question: "Kenapa sejarah kota kecil seperti Ponorogo cuma tersimpan di cerita n
 title_en: "My Grandmother's Stories"
 description_en: "Reading Anne-Lot Hoek's Merebut Bali reminded me of my grandmother's stories about the Dutch and Japanese eras in Ponorogo, East Java."
 image: img/tutur-nenek-cover.jpg
-dropcap: true
 ---
 
 Belakangan ini aku sedang membaca *Merebut Bali*, karya Anne-Lot Hoek. Aku mulai mencari tahu tentang dia waktu UWRF bulan lalu, saat edisi bahasa Indonesianya diluncurkan, dan setelah itu namanya beberapa kali lewat di media sosialku. Hoek orang Belanda. Ia sudah meneliti sejarah Bali sejak 2011, dan bolak-balik ke sini. Aku sendiri baru pindah ke Bali Maret 2021. Dia jauh lebih lama "di Bali" daripada aku.
