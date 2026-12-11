@@ -395,6 +395,9 @@
     .card h2 { font-size: 18px; }
     .card .desc { font-size: 15px; }
   }
+  /* Research in nav (Dec 2026): short SEO label on small phones so four links fit on one line */
+  .nav-long { display: inline; }
+  @media (max-width: 480px) { .nav-long { display: none; } }
 </style>
 </head>
 <body>
@@ -405,9 +408,10 @@
     <nav class="top" aria-label="Main">
       <a class="nav-home" href="/">Widi Ginanjar</a>
       <div class="nav-links">
+        <a href="/research/">Research</a>
         <a href="/writing/">Essays</a>
         <a href="/about.html">About</a>
-        <a aria-current="page" href="/services/">SEO Consulting</a>
+        <a aria-current="page" href="/services/">SEO<span class="nav-long"> Consulting</span></a>
       </div>
     </nav>
     <nav class="subnav" aria-label="SEO Consulting">

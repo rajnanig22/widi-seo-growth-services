@@ -273,6 +273,9 @@ ARTICLE_TEMPLATE = """<!DOCTYPE html>
     .meta, .cta-box .cta-detail, .author-box p, .sources ol {{ font-size: 13.5px; }}
     figcaption {{ font-size: 12.5px; }}
   }}
+  /* Research in nav (Dec 2026): short SEO label on small phones so four links fit on one line */
+  .nav-long {{ display: inline; }}
+  @media (max-width: 480px) {{ .nav-long {{ display: none; }} }}
 </style>
 </head>
 <body>
@@ -281,9 +284,10 @@ ARTICLE_TEMPLATE = """<!DOCTYPE html>
   <nav class="top" aria-label="Main">
     <a class="nav-home" href="/">Widi Ginanjar</a>
     <div class="nav-links">
+      <a href="/research/">Research</a>
       <a href="/writing/">Essays</a>
       <a href="/about.html">About</a>
-      <a aria-current="page" href="/services/">SEO Consulting</a>
+      <a aria-current="page" href="/services/">SEO<span class="nav-long"> Consulting</span></a>
     </div>
   </nav>
   <nav class="subnav" aria-label="SEO Consulting">
@@ -532,6 +536,9 @@ INDEX_TEMPLATE = """<!DOCTYPE html>
     .article-card p:not(.card-meta) {{ font-size: 15px; }}
     .article-card .card-meta, .article-card .tag {{ font-size: 11.5px; }}
   }}
+  /* Research in nav (Dec 2026): short SEO label on small phones so four links fit on one line */
+  .nav-long {{ display: inline; }}
+  @media (max-width: 480px) {{ .nav-long {{ display: none; }} }}
 </style>
 </head>
 <body>
@@ -540,9 +547,10 @@ INDEX_TEMPLATE = """<!DOCTYPE html>
   <nav class="top" aria-label="Main">
     <a class="nav-home" href="/">Widi Ginanjar</a>
     <div class="nav-links">
+      <a href="/research/">Research</a>
       <a href="/writing/">Essays</a>
       <a href="/about.html">About</a>
-      <a aria-current="page" href="/services/">SEO Consulting</a>
+      <a aria-current="page" href="/services/">SEO<span class="nav-long"> Consulting</span></a>
     </div>
   </nav>
   <nav class="subnav" aria-label="SEO Consulting">
