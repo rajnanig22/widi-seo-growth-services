@@ -34,6 +34,7 @@ Only introduce a new color if the website's palette doesn't cover the need (like
 - Serif / headings: `IBM Plex Serif`
 - Sans / body: `IBM Plex Sans`
 - Mono / labels, tags, code: `IBM Plex Mono`
+- Essay reading text (paragraphs, lists, quotes on `/writing/` essay pages only): `Source Serif 4`, 19px desktop / 18px mobile, line height about 1.6. Headings, nav, labels and buttons on those pages stay in IBM Plex. Optional drop cap per essay with `dropcap: true`.
 
 **Documents (Word, PowerPoint, PDF): use safe Office-installed fonts instead:**
 - Serif / headings: `Cambria`
