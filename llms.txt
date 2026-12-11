@@ -29,6 +29,8 @@
 
 - [Research index](https://widiginanjar.com/research/): Field research and data work: role, methods and scale. Findings belong to the organisations that ran the studies.
 - [Community knowledge of bambu tabah in Tabanan](https://widiginanjar.com/research/bambu-tabah-tabanan.html): Data processing, analysis and FGD facilitation for an ethnobotany study by Bamboo Learning Center, funded by Yayasan KEHATI.
+- [Housing market survey for bamboo-frame homes in Garut](https://widiginanjar.com/research/garut-housing-market-study.html): Survey coordination, data checks, conjoint analysis and reporting for the Bambu Baru consortium.
+- [Bamboo value chain study in Bali and West Java](https://widiginanjar.com/research/bamboo-value-chain-bali-west-java.html): Data synthesis, a safeguards assessment and a bamboo supply model for a regional value chain study.
 
 ## Notes (technical write-ups and case studies)
 
