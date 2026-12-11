@@ -130,9 +130,10 @@ NAV = """<div class="navwrap">
   <nav class="top" aria-label="Main">
     <a class="nav-home" href="/">Widi Ginanjar</a>
     <div class="nav-links">
+      <a href="/research/">Research</a>
       <a aria-current="page" href="/writing/">Essays</a>
       <a href="/about.html">About</a>
-      <a href="/services/">SEO Consulting</a>
+      <a href="/services/">SEO<span class="nav-long"> Consulting</span></a>
     </div>
   </nav>
 </div>
@@ -226,6 +227,9 @@ ARTICLE_TEMPLATE = HEAD_COMMON + """
     .meta, .cta-box .cta-detail, .author-box p, .sources ol { font-size: 13.5px; }
     figcaption { font-size: 12.5px; }
   }
+  /* Research in nav (Dec 2026): short SEO label on small phones so four links fit on one line */
+  .nav-long { display: inline; }
+  @media (max-width: 480px) { .nav-long { display: none; } }
 </style>
 </head>
 <body>
@@ -346,6 +350,9 @@ INDEX_TEMPLATE = HEAD_COMMON + """
     .article-card .card-desc { font-size: 15px; }
     .article-card .card-meta, .article-card .tag { font-size: 11.5px; }
   }
+  /* Research in nav (Dec 2026): short SEO label on small phones so four links fit on one line */
+  .nav-long { display: inline; }
+  @media (max-width: 480px) { .nav-long { display: none; } }
 </style>
 </head>
 <body>
