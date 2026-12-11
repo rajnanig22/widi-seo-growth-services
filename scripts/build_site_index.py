@@ -30,6 +30,8 @@ STATIC_PAGES = [
     ("/writing/", "0.9", "weekly"),
     ("/notes/", "0.8", "weekly"),
     ("/about.html", "0.8", "monthly"),
+    ("/research/", "0.8", "monthly"),
+    ("/research/bambu-tabah-tabanan.html", "0.7", "yearly"),
     ("/book.html", "0.6", "yearly"),
 ]
 
@@ -170,6 +172,10 @@ def build_llms(essays, notes):
     parts += [line(t, SITE_URL + path, d) for path, t, d in SERVICE_PAGES
               if os.path.exists(os.path.join(ROOT, path.lstrip("/")))]
     parts.append(line("About", f"{SITE_URL}/about.html", "Background, approach, and career history."))
+
+    parts.append("\n## Research (field research and data work, in English)\n")
+    parts.append(line("Research index", f"{SITE_URL}/research/", "Field research and data work: role, methods and scale. Findings belong to the organisations that ran the studies."))
+    parts.append(line("Community knowledge of bambu tabah in Tabanan", f"{SITE_URL}/research/bambu-tabah-tabanan.html", "Data processing, analysis and FGD facilitation for an ethnobotany study by Bamboo Learning Center, funded by Yayasan KEHATI."))
 
     parts.append("\n## Notes (technical write-ups and case studies)\n")
     parts.append(line("Notes index", f"{SITE_URL}/notes/", "Full archive of write-ups on SEO, growth, and AI search."))
