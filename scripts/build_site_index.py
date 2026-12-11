@@ -64,8 +64,10 @@ def load_posts(folder):
         front = yaml.safe_load(match.group(1)) or {}
         front["slug"] = front.get("slug") or os.path.splitext(os.path.basename(path))[0]
         front["date"] = str(front.get("date", ""))[:10]
+        # A republished essay is listed by the day it came back to this site.
+        front["_sort"] = str(front.get("republished_date") or front["date"])[:10]
         posts.append(front)
-    posts.sort(key=lambda p: p["date"], reverse=True)
+    posts.sort(key=lambda p: p["_sort"], reverse=True)
     return posts
 
 
@@ -109,8 +111,8 @@ def static_lastmod(path, essays, notes):
     if file_path.endswith("/"):
         file_path += "index.html"
     dates = [git_date(file_path)]
-    newest_essay = str(essays[0]["date"]) if essays else ""
-    newest_note = str(notes[0]["date"]) if notes else ""
+    newest_essay = str(essays[0]["_sort"]) if essays else ""
+    newest_note = str(notes[0]["_sort"]) if notes else ""
     if path == "/":
         dates += [newest_essay, newest_note]
     elif path == "/writing/":
