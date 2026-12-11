@@ -24,12 +24,12 @@ Mungkin aku tidak pandai menyimpulkan value dari apa yang dia kerjakan. Misalnya
 Tidak hanya itu. Waktu aku kelas 4, Ibu punya ide berjualan tape ketan dan kacang pedas. Setiap pagi aku berangkat sekolah membawa toples besar berisi jualan itu, lalu menitipkannya di kantin sekolah. Pulang sekolah, aku mengambilnya lagi dari kantin untuk dibawa pulang. Sering jajanannya tidak laku dan tersisa banyak. Aku sedih setiap kali membawanya pulang dan menyerahkannya ke Ibu. Anehnya, Ibu menerimanya dengan diam saja, tanpa komentar.
 
 ![Ilustrasi hitam-putih toples besar bertutup penuh tape ketan di atas bangku kantin, dengan tali tas sekolah di sampingnya.](/writing/img/ibu-toples.jpg)
-*Toples yang sering pulang masih penuh.*
+*Berangkat penuh, pulang masih penuh.*
 
 Aku juga sadar Ibu orang yang pendiam. Dia jarang bercakap, dan kadang terlihat seperti menahan emosi yang bisa tumpah kapan saja. Mungkin itu sebabnya dia kadang memarahiku dengan teriakan dan omelan, sehingga orang lain bisa menganggapnya pemarah dan keras. Iya, Ibu memang keras, tapi keras ke dirinya sendiri. Dia bekerja tak kenal lelah supaya aku yang tak tahu diri ini bisa terus sekolah dan merasa pantas. Sering di malam hari dia duduk sendirian di kursi, menghela napas berat dan dalam, kelelahan, dan terlihat berpikir keras. Baru setelah aku beranjak dewasa aku sedikit tahu dan bisa berempati, sehingga kami mulai saling bercerita. Meski begitu, dia masih terlihat menahan diri untuk tidak menceritakan semuanya, dan mencoba mengalihkan pembicaraan.
 
 ![Ilustrasi hitam-putih seorang ibu duduk sendirian di kursi pada malam hari, dilihat dari belakang, di bawah satu bohlam.](/writing/img/ibu-malam.jpg)
-*Malam-malam Ibu, sendirian di kursi.*
+*Malam-malam Ibu duduk sendirian di kursi, tidak bisa tidur.*
 
 Bisa dibilang hidup Ibu itu sedikit senangnya, banyak sedihnya. Dia tidak bisa melanjutkan sekolah dasar dan harus bekerja mencari nafkah untuk dirinya sendiri, lalu gagal membina rumah tangga, yang membuatnya menutup diri. Bisa dibayangkan betapa sayangnya dia kepadaku, sampai over protection, karena aku anak semata wayangnya.
 
