@@ -238,12 +238,12 @@ ARTICLE_TEMPLATE = HEAD_COMMON + """<link rel="preload" as="style" href="""" + E
      Headings, nav, labels and buttons stay in IBM Plex. */
   .art-body { --essay: 'Source Serif 4', Georgia, 'Times New Roman', serif; }
   article p, article li, article blockquote { font-family: var(--essay); }
-  article p, article li { font-size: 19px; line-height: 1.65; }
-  article blockquote { font-size: 18px; }
+  article p, article li { font-size: 18px; line-height: 1.65; }
+  article blockquote { font-size: 17px; }
   article p:has(> img) em { font-family: var(--sans); }
   @media (max-width: 600px) {
-    article p, article li { font-size: 18px; line-height: 1.6; }
-    article blockquote { font-size: 17px; }
+    article p, article li { font-size: 17px; line-height: 1.6; }
+    article blockquote { font-size: 16px; }
   }
   /* Optional drop cap, switched on per essay with `dropcap: true` in the frontmatter */
   article.dropcap > p:first-child::first-letter { float: left; font-family: var(--essay); font-weight: 400; font-size: 4.2em; line-height: 0.82; margin: 0.06em 0.09em 0 0; color: var(--ink); }
