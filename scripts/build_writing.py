@@ -18,6 +18,7 @@ subtitle: "Optional line shown under the title."
 image: img/cover.jpg   # optional, 1200x630, used for link previews
 seo_title: "Optional title for Google results, with the words people search for"
 republished: true   # optional, for essays first published elsewhere: shows "Pertama terbit <date>"
+republished_date: 2026-12-11   # optional, with republished: when it came back here; used for ordering, the homepage and RSS
 title_en: "Optional English translation of the title (llms.txt and search data only)"
 description_en: "Optional English summary, shown on the English homepage card and in llms.txt"
 question: "Optional guiding question in Indonesian, shown on the essay cards"
@@ -174,7 +175,7 @@ ARTICLE_TEMPLATE = HEAD_COMMON + """
   "author": { "@type": "Person", "name": "Widi Ginanjar", "url": "https://widiginanjar.com" },
   "mainEntityOfPage": "%%CANONICAL%%",
   "datePublished": "%%DATE%%",
-  "dateModified": "%%DATE%%",
+  "dateModified": "%%DATE_MODIFIED%%",
   "publisher": { "@type": "Person", "name": "Widi Ginanjar", "url": "https://widiginanjar.com" },
   "description": %%DESCRIPTION_JSON%%
 }
@@ -403,8 +404,14 @@ def load_posts():
         front["body_md"] = match.group(2)
         front["slug"] = front.get("slug") or os.path.splitext(os.path.basename(path))[0]
         posts.append(front)
-    posts.sort(key=lambda p: str(p.get("date", "")), reverse=True)
+    posts.sort(key=sort_date, reverse=True)
     return posts
+
+
+def sort_date(post):
+    """Ordering date: when the essay appeared here. A republished essay keeps its
+    original date on the page, but is listed by the day it was republished."""
+    return str(post.get("republished_date") or post.get("date", ""))[:10]
 
 
 def format_date(date_value):
@@ -470,6 +477,7 @@ def build_article(post):
         "DESCRIPTION_JSON": json.dumps(description_raw, ensure_ascii=False),
         "CANONICAL": canonical,
         "DATE": date,
+        "DATE_MODIFIED": sort_date(post) or date,
         "DATE_DISPLAY": post["_date_display"],
         "READ_TIME": post["_read_time"],
         "TAG": html.escape(str(post.get("tag", "tulisan"))),
@@ -598,7 +606,7 @@ def build_feed(posts):
         "title": str(p.get("title", "")),
         "link": f"{SITE_URL}/writing/{p['slug']}.html",
         "description": str(p.get("description", "")),
-        "date": p.get("date", ""),
+        "date": sort_date(p),
         "content_html": markdown.markdown(p["body_md"], extensions=["extra", "sane_lists"]),
     } for p in posts]
     write_feed(os.path.join(OUTPUT_DIR, "feed.xml"),

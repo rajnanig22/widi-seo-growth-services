@@ -8,6 +8,7 @@ date: 2019-07-19
 slug: ibuku-yang-aneh
 question: "Apa yang baru kita pahami tentang orang tua setelah kita dewasa?"
 republished: true
+republished_date: 2026-12-11
 title_en: "My Strange Mother"
 description_en: "Coins counted in front of a teacher, unsold sticky rice snacks, and the late mother I only understood once I grew up."
 note: "Esai ini pertama terbit di blog lamaku, Tracing Footsteps, pada 19 Juli 2019. Catatan di bagian akhir ditambahkan pada 2026. Ilustrasi dibuat dengan bantuan AI."

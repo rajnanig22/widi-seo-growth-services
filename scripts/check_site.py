@@ -173,6 +173,15 @@ def check_posts(folder, fields, kind):
             except ValueError:
                 report("error", name, f"date \"{date}\" is not in YYYY-MM-DD format.", 1)
 
+        rdate = front.get("republished_date")
+        if rdate and not isinstance(rdate, datetime.date):
+            try:
+                datetime.date.fromisoformat(str(rdate))
+            except ValueError:
+                report("error", name, f"republished_date \"{rdate}\" is not in YYYY-MM-DD format.", 1)
+        if rdate and not front.get("republished"):
+            report("error", name, "republished_date needs republished: true.", 1)
+
         if kind == "note" and front.get("tag") and str(front["tag"]) not in NOTE_TAGS:
             report("error", name, f"tag \"{front['tag']}\" is not one of the six official tags in writing_guide.md.", 1)
 
