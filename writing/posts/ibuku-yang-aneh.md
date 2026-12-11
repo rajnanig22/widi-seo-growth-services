@@ -13,7 +13,6 @@ title_en: "My Strange Mother"
 description_en: "Coins counted in front of a teacher, unsold sticky rice snacks, and the late mother I only understood once I grew up."
 note: "Esai ini pertama terbit di blog lamaku, Tracing Footsteps, pada 19 Juli 2019. Catatan di bagian akhir ditambahkan pada 2026. Ilustrasi dibuat dengan bantuan AI."
 image: img/ibu-cover-koin.jpg
-dropcap: true
 ---
 
 Akhir-akhir ini aku sering kepikiran almarhumah Ibu. Aku meninggalkan rumah sejak umur 18 tahun untuk kuliah di Surabaya, jadi hanya 18 tahun itulah aku tinggal serumah dan berinteraksi langsung dengan Ibu. Ibu meninggal di usia yang tidak terlalu tua. Semakin aku tua, semakin aku sadar betapa besar pengaruh Ibu di hidupku.
