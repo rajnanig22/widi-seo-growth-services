@@ -251,6 +251,19 @@
   /* Research in nav (Dec 2026): short SEO label on small phones so four links fit on one line */
   .nav-long { display: inline; }
   @media (max-width: 480px) { .nav-long { display: none; } }
+  /* Homepage essay cards, editorial style (Dec 2026): same look as the /writing/ list,
+     no card boxes, small-caps tag labels, larger serif titles. */
+  .w-cards { gap: 40px 32px; }
+  .w-card { background: none; border: 0; border-radius: 0; overflow: visible; }
+  .w-card .thumb { border-radius: 0; }
+  .w-card .w-body { padding: 16px 0 0; }
+  .w-card .tag { text-transform: uppercase; letter-spacing: 0.1em; color: var(--ink-soft); }
+  .w-card:not(:first-child) .w-body h3 { font-size: 22px; line-height: 1.2; }
+  .w-card:not(:first-child) .card-q { font-family: var(--sans); font-size: 15.5px; color: var(--ink-soft); }
+  .w-card:first-child { gap: 40px; align-items: center; }
+  .w-card:first-child .w-body { padding: 0; }
+  @media (max-width: 1000px) { .w-card:first-child { gap: 0; } .w-card:first-child .w-body { padding: 18px 0 0; } }
+  @media (max-width: 600px) { .w-card:not(:first-child) .w-body h3 { font-size: 20px; } }
 </style>
 </head>
 <body>
