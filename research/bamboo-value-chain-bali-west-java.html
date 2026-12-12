@@ -158,6 +158,19 @@
     article h3 { font-size: 17px; }
     .side-en, .art-side p { font-size: 14.5px; }
   }
+  /* Header modelled on Aeon's phone layout: photo, a quiet mono label in sentence case, a strong serif title,
+     a plain sans standfirst and a grey byline, with space instead of rules. */
+  .art-hero .subtitle, .art-hero:not(.no-cover) .subtitle { font-family: var(--sans); font-style: normal; }
+  @media (max-width: 760px) {
+    .art-hero .eyebrow, .art-hero:not(.no-cover) .eyebrow { font-family: var(--mono); font-size: 14px; letter-spacing: 0.06em; text-transform: lowercase; color: var(--ink); opacity: 1; margin-bottom: 14px; }
+    .art-hero .eyebrow::first-letter { text-transform: uppercase; }
+    .art-hero h1, .art-hero:not(.no-cover) h1 { font-size: 28px; line-height: 1.15; font-weight: 600; }
+    .art-hero .subtitle, .art-hero:not(.no-cover) .subtitle { font-size: 17px; line-height: 1.5; color: var(--ink); margin: 16px 0 18px; }
+    .art-hero .meta, .art-hero:not(.no-cover) .meta { font-family: var(--sans); font-size: 15px; color: var(--ink-soft); }
+    .art-hero:not(.no-cover) > div { padding: 30px 0 36px; border-bottom: 0; }
+    .art-hero:not(.no-cover) .cover { aspect-ratio: 16 / 9; }
+    .art-body { padding-top: 8px; }
+  }
 </style>
 </head>
 <body>
