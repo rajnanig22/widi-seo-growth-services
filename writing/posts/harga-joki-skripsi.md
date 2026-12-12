@@ -12,7 +12,7 @@ description_en: "83 thesis ghostwriting ads across 8 Indonesian cities: prices p
 image: img/harga-joki-flyer.jpg
 ---
 
-**TL;DR**
+**TL;DR** (kepanjangan, keburu ngantuk)
 
 - Iseng kepo, saya mengumpulkan 83 iklan joki skripsi dari Google dan Instagram, 8 kota.
 - Satu paket skripsi S1 dijual Rp600 ribu sampai Rp3,5 juta. Bab 4 paling mahal, as expected.
