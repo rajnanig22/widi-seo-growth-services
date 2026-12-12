@@ -254,10 +254,22 @@ ARTICLE_TEMPLATE = HEAD_COMMON + """
     .art-body > * { grid-column: 2; }
     .art-body > .art-side { grid-column: 1; grid-row: 1 / span 10; align-self: start; position: sticky; top: 32px; order: 0; margin-top: 6px; padding-top: 0; border-top: 0; }
   }
+  /* Phones and small tablets: like Aeon on mobile, the photo sits on top at full brightness
+     and the title follows below it in dark text, aligned left. */
+  @media (max-width: 760px) {
+    .art-hero:not(.no-cover) { min-height: 0; align-items: start; background: none; }
+    .art-hero:not(.no-cover) > * { grid-area: auto; }
+    .art-hero:not(.no-cover) .cover { order: -1; height: auto; aspect-ratio: 16 / 10; filter: none; }
+    .art-hero:not(.no-cover) > div { color: var(--ink); text-align: left; text-shadow: none; max-width: none; margin: 0; padding: 28px clamp(20px, 5vw, 80px) 8px; }
+    .art-hero:not(.no-cover) h1 { color: var(--ink); font-size: clamp(32px, 9vw, 42px); line-height: 1.1; }
+    .art-hero:not(.no-cover) .subtitle { color: var(--ink); font-size: 19px; margin: 16px 0 18px; }
+    .art-hero:not(.no-cover) .meta { color: var(--ink-soft); }
+    .art-hero:not(.no-cover) .eyebrow { color: var(--accent); opacity: 1; }
+    .art-hero:not(.no-cover)::after { content: none; }
+    .art-body { padding-top: 32px; }
+  }
   @media (max-width: 600px) {
     article p, article li { font-size: 18.5px; }
-    .art-hero:not(.no-cover) { min-height: 72vh; }
-    .art-hero:not(.no-cover) > div { padding-bottom: 40px; }
   }
   /* Research in nav (Dec 2026): short SEO label on small phones so four links fit on one line */
   .nav-long { display: inline; }
