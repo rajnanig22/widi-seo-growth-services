@@ -280,11 +280,16 @@
     .w-card:first-child .card-q { font-family: var(--sans); font-size: 15.5px; line-height: 1.5; font-weight: 400; color: var(--ink-soft); }
     .w-card:first-child p[lang="en"] { display: none; }
   }
+  /* The top nav stays visible while scrolling, the same as on articles. */
+  nav.top { position: sticky; top: 0; z-index: 50; background: var(--bg); box-shadow: 0 0 0 100vmax var(--bg); clip-path: inset(0 -100vmax); }
+  html { scroll-padding-top: 88px; }
+  .topbar, .navwrap { position: sticky; top: 0; z-index: 50; background: var(--bg); box-shadow: 0 0 0 100vmax var(--bg); clip-path: inset(0 -100vmax); }
+  .topbar nav.top, .navwrap nav.top { position: static; box-shadow: none; clip-path: none; }
 </style>
 </head>
 <body>
 
-<div class="wrap">
+<div class="wrap topbar">
   <nav class="top" aria-label="Main">
     <a class="nav-home" href="/">Widi Ginanjar</a>
     <div class="nav-links">
@@ -294,6 +299,9 @@
       <a href="/services/">SEO<span class="nav-long"> Consulting</span></a>
     </div>
   </nav>
+</div>
+
+<div class="wrap">
 
   <header class="hero">
     <h1>Widi Ginanjar</h1>

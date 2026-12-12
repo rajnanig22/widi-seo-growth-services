@@ -112,6 +112,11 @@
   .article-card .tag, .case-card .tag, .w-card .tag { font-size: 12px; }
   .article-card h2, .case-card h2, .w-card:not(:first-child) .w-body h3 { font-size: 24px; line-height: 1.2; }
   @media (max-width: 600px) { .article-card h2, .case-card h2, .w-card:not(:first-child) .w-body h3 { font-size: 21px; } }
+  /* The top nav stays visible while scrolling, the same as on articles. */
+  nav.top { position: sticky; top: 0; z-index: 50; background: var(--bg); box-shadow: 0 0 0 100vmax var(--bg); clip-path: inset(0 -100vmax); }
+  html { scroll-padding-top: 88px; }
+  .topbar, .navwrap { position: sticky; top: 0; z-index: 50; background: var(--bg); box-shadow: 0 0 0 100vmax var(--bg); clip-path: inset(0 -100vmax); }
+  .topbar nav.top, .navwrap nav.top { position: static; box-shadow: none; clip-path: none; }
 </style>
 </head>
 <body>

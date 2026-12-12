@@ -183,6 +183,9 @@
   @media (max-width: 600px) { .article-card h2, .case-card h2, .w-card:not(:first-child) .w-body h3 { font-size: 21px; } }
   /* Section labels in the same small caps as the eyebrows. */
   .facts dt, .content > .intro::before { text-transform: uppercase; letter-spacing: 0.1em; }
+  /* The top nav stays visible while scrolling, the same as on articles. */
+  nav.top { position: sticky; top: 0; z-index: 50; background: var(--bg); box-shadow: 0 0 0 100vmax var(--bg); clip-path: inset(0 -100vmax); }
+  html { scroll-padding-top: 88px; }
 </style>
 </head>
 <body>
