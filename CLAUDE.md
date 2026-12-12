@@ -72,6 +72,8 @@ note: "..."            # optional footer line
 
 Inline photo: `![alt text](/writing/img/photo.jpg)` with the caption in *italics* on the next line.
 
+Pull quote: a line starting with `::: ` repeats one sentence from the essay as a large green quote (like Aeon). Use the essay's own words, at most one or two per essay, placed a few paragraphs away from the original sentence. It is left out of word counts, reading time and the RSS feed.
+
 Note (`notes/posts/<slug>.md`): `title`, `description` (under about 155 characters), `tag` (one of the six in `writing_guide.md`), `date`, `slug`, optional `seo_title` (title for Google results, under about 45 characters), optional `sources` list.
 
 ## Workflow

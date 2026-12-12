@@ -61,6 +61,8 @@ Urutan ini penting karena satu hal lagi. Bambu sudah lama disebut tanaman masa d
 
 Hal lain yang jarang dibicarakan: petani memang berhitung, tapi sering dengan informasi yang tidak lengkap. Kopi dan jeruk juga butuh waktu bertahun-tahun sebelum menghasilkan, dan biaya rawatnya tidak kecil. Petani kopi di Desa Catur tadi mengeluarkan hampir Rp15 juta setahun untuk biaya produksi. Bambu nyaris tidak butuh pupuk dan perawatan sebanyak itu.
 
+::: Bambu sudah lama disebut tanaman masa depan, tapi masa depan itu tidak pernah benar-benar datang ke kebun petani.
+
 Kalau perbandingannya dibuat lengkap, dengan biaya, tenaga, risiko gagal panen, dan jenis lahan, hasilnya mungkin berbeda untuk tiap keluarga. Bisa jadi bambu tetap kalah di lahan datar yang subur. Tapi bagaimana dengan lahan miring yang tidak cocok untuk kopi, atau keluarga yang anak-anaknya sudah merantau dan tidak ada lagi tenaga untuk merawat kebun? Saya belum tahu jawabannya. Yang saya tahu, alat hitung sederhana seperti ini jarang sampai ke tangan petani, padahal membuatnya tidak sulit. Hitungan kasar saya bisa [diunduh di sini](https://docs.google.com/spreadsheets/d/1lWNKh28ZFv58_eoZw9xqXPFpv1FQnydS/edit?usp=sharing) dan diubah sendiri angkanya.
 
 Saya perlu jujur soal batas hitungan ini. Semua angkanya kasar, dan sebagian harga diambil dari tempat dan tahun yang berbeda. [Studi kelayakan budidaya bambu](https://journal.ugm.ac.id/jikfkt/article/download/8548/6604) yang lebih serius bahkan menghitung balik modalnya baru terjadi di tahun ke-9. Jadi anggap tulisan ini sebagai hipotesis yang perlu diuji, misalnya dengan mencatat harga yang benar-benar diterima petani di beberapa desa.
