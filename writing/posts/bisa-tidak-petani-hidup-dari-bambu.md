@@ -12,7 +12,7 @@ description_en: "A rough one-hectare calculation of bamboo against coffee and ci
 image: img/bambu-petani-cover.jpg
 ---
 
-**TL;DR**
+**TL;DR** (singkatnya, keburu ngantuk)
 
 - Petani di Bali yang menebang bambu untuk menanam jeruk, kopi, atau durian ternyata sedang "berhitung dengan benar". Dari batang mentah, satu hektar bambu hanya menghasilkan sekitar Rp7 sampai 8 juta setahun, kira-kira seperdelapan penghasilan dari biji kopi.
 - Masalah utamanya ada di harga dan pasar, bukan masa tunggu. Harga bambu di pasar sudah mendekati yang dibutuhkan petani, tapi nilainya tertahan di tengah rantai, di tengkulak dan pedagang.
