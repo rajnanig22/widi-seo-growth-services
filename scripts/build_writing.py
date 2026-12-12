@@ -85,8 +85,8 @@ HEAD_COMMON = """<!DOCTYPE html>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Serif:wght@600;700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
-<noscript><link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Serif:wght@600;700&display=swap" rel="stylesheet"></noscript>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Serif:ital,wght@0,400;0,600;0,700;1,400&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Serif:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet"></noscript>
 """
 
 CSS_COMMON = """  :root {
@@ -227,6 +227,57 @@ ARTICLE_TEMPLATE = HEAD_COMMON + """
     .meta, .cta-box .cta-detail, .author-box p, .sources ol { font-size: 13.5px; }
     figcaption { font-size: 12.5px; }
   }
+  /* Essay page, editorial style (Dec 2026), inspired by Aeon:
+     full-width cover with the title on it, serif body text with a drop cap,
+     and a side column with a short bio, word count and topic. */
+  .art-hero:not(.no-cover) { position: relative; display: grid; grid-template-columns: 1fr; width: 100vw; margin: 0 0 0 calc(50% - 50vw); padding: 0; border: 0; min-height: min(78vh, 720px); align-items: end; overflow: hidden; background: #1C1C1A; }
+  .art-hero:not(.no-cover) > * { grid-area: 1 / 1; }
+  .art-hero:not(.no-cover) .cover { width: 100%; height: 100%; aspect-ratio: auto; border-radius: 0; object-fit: cover; order: 0; filter: brightness(0.52) saturate(0.9); }
+  .art-hero:not(.no-cover) > div { position: relative; z-index: 1; color: #FFFFFF; text-align: center; max-width: 820px; margin: 0 auto; padding: 0 24px 64px; text-shadow: 0 1px 12px rgba(0, 0, 0, 0.45); }
+  .art-hero:not(.no-cover) h1 { color: #FFFFFF; font-size: clamp(34px, 5.4vw, 64px); line-height: 1.08; }
+  .art-hero:not(.no-cover) .subtitle { color: rgba(255, 255, 255, 0.92); font-family: var(--sans); font-size: clamp(17px, 1.6vw, 20px); line-height: 1.45; max-width: 34em; margin: 14px auto 18px; }
+  .art-hero:not(.no-cover) .meta { color: rgba(255, 255, 255, 0.85); }
+  .art-hero .meta { font-family: var(--sans); font-size: 16px; letter-spacing: 0; text-transform: none; }
+  .art-hero .meta span { white-space: nowrap; }
+  .art-hero .eyebrow { text-transform: uppercase; letter-spacing: 0.12em; background: none; padding: 0; }
+  .art-hero:not(.no-cover) .eyebrow { color: #FFFFFF; opacity: 0.9; }
+  .art-body { max-width: 640px; margin: 0 auto; padding: 56px 0 80px; display: grid; grid-template-columns: minmax(0, 1fr); }
+  article p, article li { font-family: var(--serif); font-weight: 400; font-size: 21px; line-height: 1.6; color: #1C1C1A; }
+  article h2 { font-size: 25px; margin-top: 1.8em; }
+  article > p:first-child:not(:has(> strong:only-child))::first-letter { font-family: var(--serif); font-weight: 600; float: left; font-size: 3.4em; line-height: 0.82; margin: 0.08em 0.1em 0 0; color: var(--accent); }
+  .art-side { order: 10; margin-top: 48px; padding-top: 24px; border-top: 1px solid var(--rule); font-size: 15px; color: var(--ink-soft); }
+  .art-side .facts { font-family: var(--mono); font-size: 12.5px; margin: 0 0 6px; }
+  .art-side .facts a { color: var(--accent); }
+  .art-side .side-block { margin: 18px 0 0; padding-top: 14px; border-top: 1px solid var(--rule); }
+  .art-side .side-label { display: block; font-family: var(--mono); font-size: 11.5px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-soft); margin-bottom: 4px; }
+  .art-side .side-value { font-size: 15px; color: var(--ink); margin: 0; }
+  .art-side details summary { cursor: pointer; list-style: none; font-family: var(--mono); font-size: 11.5px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent); }
+  .art-side details summary::-webkit-details-marker { display: none; }
+  .art-side details summary::after { content: " +"; }
+  .art-side details[open] summary::after { content: " −"; }
+  .art-side details p { margin: 8px 0 0; font-size: 15px; line-height: 1.55; color: var(--ink); }
+  @media (min-width: 1100px) {
+    .art-body { max-width: none; grid-template-columns: 220px minmax(0, 640px); justify-content: center; column-gap: 72px; }
+    .art-body > * { grid-column: 2; }
+    .art-body > .art-side { grid-column: 1; grid-row: 1 / span 10; align-self: start; position: sticky; top: 32px; order: 0; margin-top: 6px; padding-top: 0; border-top: 0; }
+  }
+  /* Phones and small tablets: like Aeon on mobile, the photo sits on top at full brightness
+     and the title follows below it in dark text, aligned left. */
+  @media (max-width: 760px) {
+    .art-hero:not(.no-cover) { min-height: 0; align-items: start; background: none; }
+    .art-hero:not(.no-cover) > * { grid-area: auto; }
+    .art-hero:not(.no-cover) .cover { order: -1; height: auto; aspect-ratio: 16 / 10; filter: none; }
+    .art-hero:not(.no-cover) > div { color: var(--ink); text-align: left; text-shadow: none; max-width: none; margin: 0; padding: 28px clamp(20px, 5vw, 80px) 8px; }
+    .art-hero:not(.no-cover) h1 { color: var(--ink); font-size: clamp(32px, 9vw, 42px); line-height: 1.1; }
+    .art-hero:not(.no-cover) .subtitle { color: var(--ink); font-size: 19px; margin: 16px 0 18px; }
+    .art-hero:not(.no-cover) .meta { color: var(--ink-soft); font-size: 17px; }
+    .art-hero:not(.no-cover) .eyebrow { color: var(--accent); opacity: 1; }
+    .art-hero:not(.no-cover)::after { content: none; }
+    .art-body { padding-top: 32px; }
+  }
+  @media (max-width: 600px) {
+    article p, article li { font-size: 18.5px; }
+  }
   /* Research in nav (Dec 2026): short SEO label on small phones so four links fit on one line */
   .nav-long { display: inline; }
   @media (max-width: 480px) { .nav-long { display: none; } }
@@ -240,11 +291,14 @@ ARTICLE_TEMPLATE = HEAD_COMMON + """
     <div>
       <span class="eyebrow">%%TAG%%</span>
       <h1>%%TITLE%%</h1>
-%%SUBTITLE_BLOCK%%      <p class="meta">Widi Ginanjar &middot; %%DATE_DISPLAY%% &middot; %%READ_TIME%%</p>
+%%SUBTITLE_BLOCK%%      <p class="meta"><span>Widi Ginanjar</span> &middot; <span>%%DATE_DISPLAY%%</span> &middot; <span>%%READ_TIME%%</span></p>
     </div>
 %%COVER_BLOCK%%  </header>
 
   <div class="art-body">
+  <aside class="art-side" aria-label="Tentang esai ini">
+    <p class="facts">%%WORD_COUNT%% kata &middot; <a href="/writing/#%%TAG_SLUG%%">%%TAG%%</a></p>
+%%SIDE_EXTRA%%  </aside>
   <article>
 %%CONTENT%%
   </article>
@@ -352,6 +406,17 @@ INDEX_TEMPLATE = HEAD_COMMON + """
   }
   /* Research in nav (Dec 2026): short SEO label on small phones so four links fit on one line */
   .nav-long { display: inline; }
+  /* Essay list, editorial style (Dec 2026): no card boxes, labels in small caps, larger serif titles */
+  .article-list { gap: 48px 32px; }
+  .article-card { background: none; border: 0; border-radius: 0; }
+  .article-card:hover h2 { color: var(--accent); }
+  .article-card .thumb { border-radius: 0; }
+  .article-card .card-body { padding: 16px 0 0; }
+  .article-card .tag { text-transform: uppercase; letter-spacing: 0.1em; font-size: 11.5px; color: var(--ink-soft); }
+  .article-card .go-arrow { display: none; }
+  .article-card h2 { font-size: 24px; line-height: 1.2; margin: 10px 0 8px; }
+  .article-card .card-q { font-family: var(--sans); font-size: 16px; color: var(--ink-soft); }
+  @media (max-width: 600px) { .article-card h2 { font-size: 21px; } }
   @media (max-width: 480px) { .nav-long { display: none; } }
   /* Tag filter (Dec 2026): shown only when JS runs; without JS every essay stays visible */
   .tag-filter { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 28px; }
@@ -504,6 +569,27 @@ def build_article(post):
         post["_date_display"] = "Pertama terbit " + post["_date_display"]
     post["_read_time"] = reading_time(post["body_md"])
 
+    # Word count with Indonesian thousands separator (1.962). Kept outside the
+    # f-string: GitHub Actions runs Python 3.11, which rejects backslashes there.
+    word_count = "{:,}".format(len(re.findall(r"\w+", post["body_md"]))).replace(",", ".")
+
+    # Side column extras, each shown only when the essay has the data.
+    side_extra = ""
+    place = str(post.get("place") or "").strip()
+    if place:
+        side_extra += ('    <div class="side-block"><span class="side-label">Lokasi</span>'
+                       f'<p class="side-value">{html.escape(place)}</p></div>\n')
+    m = re.search(r"<h([23])>Sumber</h\1>\s*<(ol|ul)>(.*?)</\2>", body_html, re.S)
+    if m:
+        body_html = body_html.replace(m.group(0), m.group(0).replace(f"<h{m.group(1)}>Sumber", f'<h{m.group(1)} id="sumber">Sumber', 1), 1)
+        n_src = m.group(3).count("<li")
+        side_extra += ('    <div class="side-block"><span class="side-label">Sumber</span>'
+                       f'<p class="side-value"><a href="#sumber">{n_src} sumber, lihat daftarnya</a></p></div>\n')
+    en = str(post.get("description_en") or "").strip()
+    if en:
+        side_extra += ('    <div class="side-block"><details><summary>In English</summary>'
+                       f'<p lang="en">{html.escape(en)}</p></details></div>\n')
+
     page = fill(ARTICLE_TEMPLATE, {
         "GA_ID": GA_ID,
         "SITE_URL": SITE_URL,
@@ -520,7 +606,10 @@ def build_article(post):
         "DATE_DISPLAY": post["_date_display"],
         "READ_TIME": post["_read_time"],
         "TAG": html.escape(str(post.get("tag", "tulisan"))),
+        "TAG_SLUG": re.sub(r"[^a-z0-9]+", "-", str(post.get("tag", "tulisan")).lower()).strip("-"),
+        "WORD_COUNT": word_count,
         "CONTENT": body_html,
+        "SIDE_EXTRA": side_extra,
         "NOTE_BLOCK": note_block,
         # Share text: the title and a tagged link, so shares show up in analytics.
         "WA_SHARE": "https://wa.me/?text=" + urllib.parse.quote(
