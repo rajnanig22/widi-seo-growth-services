@@ -323,6 +323,9 @@ ARTICLE_TEMPLATE = HEAD_COMMON + """
   .navwrap { position: sticky; top: 0; z-index: 50; background: var(--bg); box-shadow: 0 0 0 100vmax var(--bg); clip-path: inset(0 -100vmax); }
   html { scroll-padding-top: 88px; }
   .art-hero .eyebrow::before { content: ""; display: inline-block; width: 1em; height: 1em; margin-right: 0.5em; vertical-align: -0.15em; background: currentColor; -webkit-mask: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12.586%202.586A2%202%200%200%200%2011.172%202H4a2%202%200%200%200-2%202v7.172a2%202%200%200%200%20.586%201.414l8.704%208.704a2.426%202.426%200%200%200%203.42%200l6.58-6.58a2.426%202.426%200%200%200%200-3.42z%22/%3E%3Ccircle%20cx%3D%227.5%22%20cy%3D%227.5%22%20r%3D%221.5%22/%3E%3C/svg%3E") center / contain no-repeat; mask: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12.586%202.586A2%202%200%200%200%2011.172%202H4a2%202%200%200%200-2%202v7.172a2%202%200%200%200%20.586%201.414l8.704%208.704a2.426%202.426%200%200%200%203.42%200l6.58-6.58a2.426%202.426%200%200%200%200-3.42z%22/%3E%3Ccircle%20cx%3D%227.5%22%20cy%3D%227.5%22%20r%3D%221.5%22/%3E%3C/svg%3E") center / contain no-repeat; }
+  /* Pull quote (":::" line in the Markdown): a sentence from the essay repeated large in green serif, like Aeon. */
+  article p.pull { font-family: var(--serif); font-weight: 400; font-size: 30px; line-height: 1.25; color: var(--accent); margin: 1.4em 0 1.2em; padding: 0; letter-spacing: -0.005em; }
+  @media (max-width: 600px) { article p.pull { font-size: 25px; line-height: 1.28; } }
 </style>
 </head>
 <body>
@@ -509,6 +512,9 @@ INDEX_TEMPLATE = HEAD_COMMON + """
   .navwrap { position: sticky; top: 0; z-index: 50; background: var(--bg); box-shadow: 0 0 0 100vmax var(--bg); clip-path: inset(0 -100vmax); }
   html { scroll-padding-top: 88px; }
   .art-hero .eyebrow::before { content: ""; display: inline-block; width: 1em; height: 1em; margin-right: 0.5em; vertical-align: -0.15em; background: currentColor; -webkit-mask: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12.586%202.586A2%202%200%200%200%2011.172%202H4a2%202%200%200%200-2%202v7.172a2%202%200%200%200%20.586%201.414l8.704%208.704a2.426%202.426%200%200%200%203.42%200l6.58-6.58a2.426%202.426%200%200%200%200-3.42z%22/%3E%3Ccircle%20cx%3D%227.5%22%20cy%3D%227.5%22%20r%3D%221.5%22/%3E%3C/svg%3E") center / contain no-repeat; mask: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12.586%202.586A2%202%200%200%200%2011.172%202H4a2%202%200%200%200-2%202v7.172a2%202%200%200%200%20.586%201.414l8.704%208.704a2.426%202.426%200%200%200%203.42%200l6.58-6.58a2.426%202.426%200%200%200%200-3.42z%22/%3E%3Ccircle%20cx%3D%227.5%22%20cy%3D%227.5%22%20r%3D%221.5%22/%3E%3C/svg%3E") center / contain no-repeat; }
+  /* Pull quote (":::" line in the Markdown): a sentence from the essay repeated large in green serif, like Aeon. */
+  article p.pull { font-family: var(--serif); font-weight: 400; font-size: 30px; line-height: 1.25; color: var(--accent); margin: 1.4em 0 1.2em; padding: 0; letter-spacing: -0.005em; }
+  @media (max-width: 600px) { article p.pull { font-size: 25px; line-height: 1.28; } }
 </style>
 </head>
 <body>
@@ -571,6 +577,14 @@ CARD_TEMPLATE = """    <a class="article-card" href="/writing/%%SLUG%%.html" dat
     </a>"""
 
 
+PULL_RE = re.compile(r"^::: +(.+?)\s*$\n?", re.MULTILINE)
+
+
+def pull_html(match):
+    text = html.escape(match.group(1).strip())
+    return '\n<p class="pull" aria-hidden="true">' + text + '</p>\n\n'
+
+
 def fill(template, values):
     """Replace %%KEY%% tokens with values (plain string replace, no escaping needed)."""
     for key, value in values.items():
@@ -588,7 +602,11 @@ def load_posts():
             print(f"WARNING: {path} has no valid frontmatter, skipping")
             continue
         front = yaml.safe_load(match.group(1)) or {}
-        front["body_md"] = match.group(2)
+        raw_body = match.group(2)
+        # Pull quotes: a line starting with "::: " repeats a sentence from the essay as a large quote (Aeon style).
+        # Counts, reading time and the RSS feed use the body without them, so the text is not doubled.
+        front["body_md"] = PULL_RE.sub("", raw_body)
+        front["body_md_article"] = PULL_RE.sub(pull_html, raw_body)
         front["slug"] = front.get("slug") or os.path.splitext(os.path.basename(path))[0]
         posts.append(front)
     posts.sort(key=sort_date, reverse=True)
@@ -624,7 +642,7 @@ def build_article(post):
     canonical = f"{SITE_URL}/writing/{slug}.html"
     date = str(post.get("date", ""))[:10]
 
-    body_html = markdown.markdown(post["body_md"], extensions=["extra", "sane_lists"])
+    body_html = markdown.markdown(post["body_md_article"], extensions=["extra", "sane_lists"])
     # Indent the generated body so the page source stays readable.
     body_html = "\n".join("    " + line if line else line for line in body_html.splitlines())
 

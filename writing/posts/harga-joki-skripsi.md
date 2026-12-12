@@ -35,6 +35,8 @@ Saya sedikit heran, "lho, ini target market-nya sama." **Tapi mesin pencari bisa
 
 Karena pekerjaan saya ada yang bersinggungan dengan SEO, saya punya dugaan. Penjual tahu persis kata mana yang aman. Di Google, mereka jarang menyebut diri joki. Mereka memakai kata yang lebih sopan: jasa, konsultasi, bimbingan, pendampingan. Untuk kata yang subtle dan soft itu, halaman pertama Google diisi dan dinarasikan oleh mereka sendiri, jadi ringkasan AI-nya ikut "berbicara" seperti mereka. Untuk kata "joki", halaman pertama diisi kampus dan media, jadi nadanya berubah jadi menasihati, seakan mengingatkan, "dek, ini tidak dibenarkan ya." Google sebenarnya [melarang iklan jasa penulisan makalah](https://support.google.com/adspolicy/answer/6016086). Tapi di Yogyakarta, saya tetap menemukan iklan berbayar. Isinya tidak menyebut joki, hanya "jasa skripsi" dan "pendampingan".
 
+::: Mesin pencari bisa bersikap seperti polisi moral atau seperti makelar, tergantung satu kata yang kita pilih.
+
 Di Instagram, ceritanya lain. Saat saya mencari "joki skripsi", kelima akun teratas memakai kata "joki" di namanya. Tagar #jokiskripsi punya lebih dari 344 ribu unggahan. **Instagram, rupanya, adalah tempat pasar ini bicara jujur.**
 
 ---
