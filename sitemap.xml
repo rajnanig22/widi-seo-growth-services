@@ -91,14 +91,14 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://widiginanjar.com/writing/ibuku-yang-aneh.html</loc>
-    <lastmod>2019-07-19</lastmod>
+    <loc>https://widiginanjar.com/writing/bisa-tidak-petani-hidup-dari-bambu.html</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://widiginanjar.com/writing/bisa-tidak-petani-hidup-dari-bambu.html</loc>
-    <lastmod>2026-12-11</lastmod>
+    <loc>https://widiginanjar.com/writing/ibuku-yang-aneh.html</loc>
+    <lastmod>2019-07-19</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -235,12 +235,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://widiginanjar.com/notes/why-my-domain-is-my-name.html</loc>
-    <lastmod>2026-07-16</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://widiginanjar.com/notes/ranking-vs-ai-citation.html</loc>
     <lastmod>2026-07-16</lastmod>
     <changefreq>yearly</changefreq>
@@ -248,6 +242,12 @@
   </url>
   <url>
     <loc>https://widiginanjar.com/notes/my-own-title-tag-said-notion.html</loc>
+    <lastmod>2026-07-16</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://widiginanjar.com/notes/why-my-domain-is-my-name.html</loc>
     <lastmod>2026-07-16</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>

@@ -133,6 +133,14 @@
   /* Research in nav (Dec 2026): short SEO label on small phones so four links fit on one line */
   .nav-long { display: inline; }
   @media (max-width: 480px) { .nav-long { display: none; } }
+  /* Tag filter (Dec 2026): shown only when JS runs; without JS every essay stays visible */
+  .tag-filter { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 28px; }
+  .tag-filter button { font-family: var(--mono); font-size: 13px; text-transform: lowercase; color: var(--ink-soft); background: transparent; border: 1px solid var(--rule); border-radius: 999px; padding: 7px 14px; min-height: 36px; cursor: pointer; }
+  .tag-filter button:hover { border-color: var(--accent); color: var(--accent); }
+  .tag-filter button[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: #FFFFFF; }
+  .tag-filter button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .tag-filter .count { opacity: 0.75; }
+  .tag-filter[hidden], .article-card[hidden] { display: none; }
 </style>
 </head>
 <body>
@@ -158,8 +166,15 @@
     <div class="feed-url"><input type="text" readonly value="https://widiginanjar.com/writing/feed.xml" aria-label="RSS"><button type="button" onclick="var i=this.previousElementSibling;i.select();if(navigator.clipboard)navigator.clipboard.writeText(i.value);this.textContent='Tersalin';">Salin</button></div>
   </details>
 
+  <div class="tag-filter" role="group" aria-label="Saring esai menurut jenis" hidden>
+    <button type="button" data-tag="semua" aria-pressed="false">semua <span class="count">(9)</span></button>
+    <button type="button" data-tag="esai-pribadi" aria-pressed="false">esai pribadi <span class="count">(4)</span></button>
+    <button type="button" data-tag="catatan-lapangan" aria-pressed="false">catatan lapangan <span class="count">(3)</span></button>
+    <button type="button" data-tag="riset-kecil" aria-pressed="false">riset kecil <span class="count">(2)</span></button>
+  </div>
+
   <div class="article-list">
-    <a class="article-card" href="/writing/bisa-tidak-petani-hidup-dari-bambu.html">
+    <a class="article-card" href="/writing/bisa-tidak-petani-hidup-dari-bambu.html" data-tag="riset-kecil">
       <span class="thumb" style="background-image:url(/writing/img/bambu-petani-cover.jpg)" aria-hidden="true"></span>
       <div class="card-body">
         <div class="article-card-top">
@@ -173,7 +188,7 @@
       </div>
     </a>
 
-    <a class="article-card" href="/writing/ibuku-yang-aneh.html">
+    <a class="article-card" href="/writing/ibuku-yang-aneh.html" data-tag="esai-pribadi">
       <span class="thumb" style="background-image:url(/writing/img/ibu-cover-koin.jpg)" aria-hidden="true"></span>
       <div class="card-body">
         <div class="article-card-top">
@@ -187,7 +202,7 @@
       </div>
     </a>
 
-    <a class="article-card" href="/writing/atasan-yang-ingin-memutuskan-semuanya.html">
+    <a class="article-card" href="/writing/atasan-yang-ingin-memutuskan-semuanya.html" data-tag="esai-pribadi">
       <span class="thumb" style="background-image:url(/writing/img/atasan-memutuskan-cover.jpg)" aria-hidden="true"></span>
       <div class="card-body">
         <div class="article-card-top">
@@ -201,7 +216,7 @@
       </div>
     </a>
 
-    <a class="article-card" href="/writing/puluhan-penelitian-dan-cerita-soal-air.html">
+    <a class="article-card" href="/writing/puluhan-penelitian-dan-cerita-soal-air.html" data-tag="catatan-lapangan">
       <span class="thumb" style="background-image:url(/writing/img/puluhan-penelitian-cover.jpg)" aria-hidden="true"></span>
       <div class="card-body">
         <div class="article-card-top">
@@ -215,7 +230,7 @@
       </div>
     </a>
 
-    <a class="article-card" href="/writing/harga-joki-skripsi.html">
+    <a class="article-card" href="/writing/harga-joki-skripsi.html" data-tag="riset-kecil">
       <span class="thumb" style="background-image:url(/writing/img/harga-joki-flyer.jpg)" aria-hidden="true"></span>
       <div class="card-body">
         <div class="article-card-top">
@@ -229,7 +244,7 @@
       </div>
     </a>
 
-    <a class="article-card" href="/writing/tutur-nenek.html">
+    <a class="article-card" href="/writing/tutur-nenek.html" data-tag="esai-pribadi">
       <span class="thumb" style="background-image:url(/writing/img/tutur-nenek-cover.jpg)" aria-hidden="true"></span>
       <div class="card-body">
         <div class="article-card-top">
@@ -243,7 +258,7 @@
       </div>
     </a>
 
-    <a class="article-card" href="/writing/dulu-ada-yang-meminta-air.html">
+    <a class="article-card" href="/writing/dulu-ada-yang-meminta-air.html" data-tag="catatan-lapangan">
       <span class="thumb" style="background-image:url(/writing/img/meminta-air-cover.jpg)" aria-hidden="true"></span>
       <div class="card-body">
         <div class="article-card-top">
@@ -257,7 +272,7 @@
       </div>
     </a>
 
-    <a class="article-card" href="/writing/yang-bergairah-di-landih.html">
+    <a class="article-card" href="/writing/yang-bergairah-di-landih.html" data-tag="catatan-lapangan">
       <span class="thumb" style="background-image:url(/writing/img/landih-cover-kopi.jpg)" aria-hidden="true"></span>
       <div class="card-body">
         <div class="article-card-top">
@@ -271,7 +286,7 @@
       </div>
     </a>
 
-    <a class="article-card" href="/writing/meditasi-vipassana.html">
+    <a class="article-card" href="/writing/meditasi-vipassana.html" data-tag="esai-pribadi">
       <span class="thumb" style="background-image:url(/writing/img/meditasi-cover.jpg)" aria-hidden="true"></span>
       <div class="card-body">
         <div class="article-card-top">
@@ -286,6 +301,29 @@
     </a>
   </div>
 </div>
+<script>
+(function () {
+  var bar = document.querySelector('.tag-filter');
+  if (!bar) return;
+  var cards = document.querySelectorAll('.article-list .article-card');
+  var buttons = bar.querySelectorAll('button');
+  function show(tag, push) {
+    var found = false;
+    buttons.forEach(function (b) { var on = b.dataset.tag === tag; b.setAttribute('aria-pressed', on); if (on) found = true; });
+    if (!found) { tag = 'semua'; buttons[0].setAttribute('aria-pressed', 'true'); }
+    cards.forEach(function (c) { c.hidden = tag !== 'semua' && c.dataset.tag !== tag; });
+    if (push && history.replaceState) history.replaceState(null, '', tag === 'semua' ? location.pathname : '#' + tag);
+  }
+  buttons.forEach(function (b) {
+    b.addEventListener('click', function () {
+      show(b.dataset.tag, true);
+      if (typeof gtag === 'function') gtag('event', 'writing_filter', { tag: b.dataset.tag });
+    });
+  });
+  bar.hidden = false;
+  show(location.hash.slice(1) || 'semua', false);
+})();
+</script>
 
 <div class="site-foot">
   <div class="site-foot-in">
