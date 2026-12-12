@@ -275,7 +275,8 @@ ARTICLE_TEMPLATE = HEAD_COMMON + """
     .art-body { padding-top: 32px; }
   }
   @media (max-width: 600px) {
-    article p, article li { font-size: 17px; }
+    article p, article li { font-size: 16px; line-height: 1.6; }
+    article ul, article ol { padding-left: 1.2em; }
   }
   /* Research in nav (Dec 2026): short SEO label on small phones so four links fit on one line */
   .nav-long { display: inline; }
