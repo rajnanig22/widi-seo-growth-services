@@ -538,6 +538,17 @@ INDEX_TEMPLATE = """<!DOCTYPE html>
   }}
   /* Research in nav (Dec 2026): short SEO label on small phones so four links fit on one line */
   .nav-long {{ display: inline; }}
+  /* Notes list, editorial style (Dec 2026): same as the essay and research lists,
+     no card boxes, small-caps tag labels, larger serif titles. */
+  .article-list {{ gap: 48px 32px; }}
+  .article-card {{ background: none; border: 0; border-radius: 0; }}
+  .article-card:hover h2 {{ color: var(--accent); }}
+  .article-card .thumb {{ border-bottom: 0; border-radius: 0; }}
+  .article-card .card-body {{ padding: 16px 0 0; }}
+  .article-card .tag {{ text-transform: uppercase; letter-spacing: 0.1em; color: var(--ink-soft); }}
+  .article-card .go-arrow {{ display: none; }}
+  .article-card h2 {{ font-size: 22px; line-height: 1.25; }}
+  @media (max-width: 600px) {{ .article-card h2 {{ font-size: 20px; }} .article-card .card-body {{ padding: 14px 0 0; }} }}
   @media (max-width: 480px) {{ .nav-long {{ display: none; }} }}
 </style>
 </head>
