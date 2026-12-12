@@ -234,16 +234,16 @@ ARTICLE_TEMPLATE = HEAD_COMMON + """
   .art-hero:not(.no-cover) > * { grid-area: 1 / 1; }
   .art-hero:not(.no-cover) .cover { width: 100%; height: 100%; aspect-ratio: auto; border-radius: 0; object-fit: cover; order: 0; filter: brightness(0.52) saturate(0.9); }
   .art-hero:not(.no-cover) > div { position: relative; z-index: 1; color: #FFFFFF; text-align: center; max-width: 820px; margin: 0 auto; padding: 0 24px 64px; text-shadow: 0 1px 12px rgba(0, 0, 0, 0.45); }
-  .art-hero:not(.no-cover) h1 { color: #FFFFFF; font-size: clamp(34px, 5.4vw, 64px); line-height: 1.08; }
-  .art-hero:not(.no-cover) .subtitle { color: rgba(255, 255, 255, 0.92); font-family: var(--sans); font-size: clamp(17px, 1.6vw, 20px); line-height: 1.45; max-width: 34em; margin: 14px auto 18px; }
+  .art-hero:not(.no-cover) h1 { color: #FFFFFF; font-size: clamp(32px, 4.4vw, 52px); line-height: 1.1; }
+  .art-hero:not(.no-cover) .subtitle { color: rgba(255, 255, 255, 0.92); font-family: var(--sans); font-size: clamp(16px, 1.4vw, 18px); line-height: 1.45; max-width: 34em; margin: 14px auto 18px; }
   .art-hero:not(.no-cover) .meta { color: rgba(255, 255, 255, 0.85); }
-  .art-hero .meta { font-family: var(--sans); font-size: 16px; letter-spacing: 0; text-transform: none; }
+  .art-hero .meta { font-family: var(--sans); font-size: 15px; letter-spacing: 0; text-transform: none; }
   .art-hero .meta span { white-space: nowrap; }
   .art-hero .eyebrow { text-transform: uppercase; letter-spacing: 0.12em; background: none; padding: 0; }
   .art-hero:not(.no-cover) .eyebrow { color: #FFFFFF; opacity: 0.9; }
-  .art-body { max-width: 640px; margin: 0 auto; padding: 56px 0 80px; display: grid; grid-template-columns: minmax(0, 1fr); }
-  article p, article li { font-family: var(--serif); font-weight: 400; font-size: 21px; line-height: 1.6; color: #1C1C1A; }
-  article h2 { font-size: 25px; margin-top: 1.8em; }
+  .art-body { max-width: 620px; margin: 0 auto; padding: 56px 0 80px; display: grid; grid-template-columns: minmax(0, 1fr); }
+  article p, article li { font-family: var(--serif); font-weight: 400; font-size: 18.5px; line-height: 1.7; color: #1C1C1A; }
+  article h2 { font-size: 23px; margin-top: 1.8em; }
   article > p:first-child:not(:has(> strong:only-child))::first-letter { font-family: var(--serif); font-weight: 600; float: left; font-size: 3.4em; line-height: 0.82; margin: 0.08em 0.1em 0 0; color: var(--accent); }
   .art-side { order: 10; margin-top: 48px; padding-top: 24px; border-top: 1px solid var(--rule); font-size: 15px; color: var(--ink-soft); }
   .art-side .facts { font-family: var(--mono); font-size: 12.5px; margin: 0 0 6px; }
@@ -257,7 +257,7 @@ ARTICLE_TEMPLATE = HEAD_COMMON + """
   .art-side details[open] summary::after { content: " −"; }
   .art-side details p { margin: 8px 0 0; font-size: 15px; line-height: 1.55; color: var(--ink); }
   @media (min-width: 1100px) {
-    .art-body { max-width: none; grid-template-columns: 220px minmax(0, 640px); justify-content: center; column-gap: 72px; }
+    .art-body { max-width: none; grid-template-columns: 220px minmax(0, 620px); justify-content: center; column-gap: 72px; }
     .art-body > * { grid-column: 2; }
     .art-body > .art-side { grid-column: 1; grid-row: 1 / span 10; align-self: start; position: sticky; top: 32px; order: 0; margin-top: 6px; padding-top: 0; border-top: 0; }
   }
@@ -268,15 +268,15 @@ ARTICLE_TEMPLATE = HEAD_COMMON + """
     .art-hero:not(.no-cover) > * { grid-area: auto; }
     .art-hero:not(.no-cover) .cover { order: -1; height: auto; aspect-ratio: 16 / 10; filter: none; }
     .art-hero:not(.no-cover) > div { color: var(--ink); text-align: left; text-shadow: none; max-width: none; margin: 0; padding: 28px clamp(20px, 5vw, 80px) 8px; }
-    .art-hero:not(.no-cover) h1 { color: var(--ink); font-size: clamp(32px, 9vw, 42px); line-height: 1.1; }
-    .art-hero:not(.no-cover) .subtitle { color: var(--ink); font-size: 19px; margin: 16px 0 18px; }
-    .art-hero:not(.no-cover) .meta { color: var(--ink-soft); font-size: 17px; }
+    .art-hero:not(.no-cover) h1 { color: var(--ink); font-size: clamp(28px, 7.5vw, 36px); line-height: 1.15; }
+    .art-hero:not(.no-cover) .subtitle { color: var(--ink); font-size: 17px; margin: 14px 0 16px; }
+    .art-hero:not(.no-cover) .meta { color: var(--ink-soft); font-size: 15px; }
     .art-hero:not(.no-cover) .eyebrow { color: var(--accent); opacity: 1; }
     .art-hero:not(.no-cover)::after { content: none; }
     .art-body { padding-top: 32px; }
   }
   @media (max-width: 600px) {
-    article p, article li { font-size: 18.5px; }
+    article p, article li { font-size: 17px; }
   }
   /* Research in nav (Dec 2026): short SEO label on small phones so four links fit on one line */
   .nav-long { display: inline; }
