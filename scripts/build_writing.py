@@ -246,11 +246,8 @@ ARTICLE_TEMPLATE = HEAD_COMMON + """
   article h2 { font-size: 25px; margin-top: 1.8em; }
   article > p:first-child:not(:has(> strong:only-child))::first-letter { font-family: var(--serif); font-weight: 600; float: left; font-size: 3.4em; line-height: 0.82; margin: 0.08em 0.1em 0 0; color: var(--accent); }
   .art-side { order: 10; margin-top: 48px; padding-top: 24px; border-top: 1px solid var(--rule); font-size: 15px; color: var(--ink-soft); }
-  .art-side .bio { margin: 0 0 16px; line-height: 1.55; }
-  .art-side .bio strong { color: var(--ink); }
   .art-side .facts { font-family: var(--mono); font-size: 12.5px; margin: 0 0 6px; }
   .art-side .facts a { color: var(--accent); }
-  .art-side .side-links { margin-top: 14px; }
   @media (min-width: 1100px) {
     .art-body { max-width: none; grid-template-columns: 220px minmax(0, 640px); justify-content: center; column-gap: 72px; }
     .art-body > * { grid-column: 2; }
@@ -292,9 +289,7 @@ ARTICLE_TEMPLATE = HEAD_COMMON + """
 
   <div class="art-body">
   <aside class="art-side" aria-label="Tentang esai ini">
-    <p class="bio"><strong>Widi Ginanjar</strong> mengerjakan program komunitas dan riset terapan, kebanyakan soal bambu dan keberlanjutan, di Bali dan Jawa Barat. Sebelumnya, hampir empat tahun ia mengoordinasi program keberlanjutan untuk lebih dari 10.000 rumah tangga di Bali. Ia menulis tentang yang ia temui di lapangan, di keluarga, dan di sekitarnya.</p>
     <p class="facts">%%WORD_COUNT%% kata &middot; <a href="/writing/#%%TAG_SLUG%%">%%TAG%%</a></p>
-    <p class="facts side-links"><a href="/research/">Riset</a> &middot; <a href="/about.html">Tentang</a> &middot; <a href="/writing/feed.xml">RSS</a></p>
   </aside>
   <article>
 %%CONTENT%%
