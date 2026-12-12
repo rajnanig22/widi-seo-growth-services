@@ -296,6 +296,16 @@ ARTICLE_TEMPLATE = HEAD_COMMON + """
     .art-hero .meta, .art-hero:not(.no-cover) .meta { font-size: 13.5px; }
     .art-body { padding-top: 28px; }
   }
+  /* Phone type scale, one step smaller: Plex Serif runs wide, so 15px reads like 16px elsewhere. */
+  @media (max-width: 600px) {
+    article p, article li { font-size: 15px; line-height: 1.65; }
+    .art-hero h1, .art-hero:not(.no-cover) h1 { font-size: 26px; line-height: 1.18; }
+    .art-hero .subtitle, .art-hero:not(.no-cover) .subtitle { font-size: 17px; line-height: 1.4; }
+    .art-hero .meta, .art-hero:not(.no-cover) .meta { font-size: 13px; }
+    article h2 { font-size: 20px; }
+    article h3 { font-size: 17px; }
+    .side-en, .art-side p { font-size: 14.5px; }
+  }
 </style>
 </head>
 <body>
@@ -454,6 +464,16 @@ INDEX_TEMPLATE = HEAD_COMMON + """
     .art-hero .subtitle, .art-hero:not(.no-cover) .subtitle { font-size: 19px; line-height: 1.4; color: var(--ink-soft); margin: 12px 0 16px; }
     .art-hero .meta, .art-hero:not(.no-cover) .meta { font-size: 13.5px; }
     .art-body { padding-top: 28px; }
+  }
+  /* Phone type scale, one step smaller: Plex Serif runs wide, so 15px reads like 16px elsewhere. */
+  @media (max-width: 600px) {
+    article p, article li { font-size: 15px; line-height: 1.65; }
+    .art-hero h1, .art-hero:not(.no-cover) h1 { font-size: 26px; line-height: 1.18; }
+    .art-hero .subtitle, .art-hero:not(.no-cover) .subtitle { font-size: 17px; line-height: 1.4; }
+    .art-hero .meta, .art-hero:not(.no-cover) .meta { font-size: 13px; }
+    article h2 { font-size: 20px; }
+    article h3 { font-size: 17px; }
+    .side-en, .art-side p { font-size: 14.5px; }
   }
 </style>
 </head>
