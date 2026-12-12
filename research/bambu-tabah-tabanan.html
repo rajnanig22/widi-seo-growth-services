@@ -138,6 +138,15 @@
   @media (max-width: 600px) { .article-card h2, .case-card h2, .w-card:not(:first-child) .w-body h3 { font-size: 21px; } }
   /* Section labels in the same small caps as the eyebrows. */
   .facts dt, .content > .intro::before { text-transform: uppercase; letter-spacing: 0.1em; }
+  /* Article header, editorial finish: serif standfirst, tighter photo-to-title spacing on phones, a hairline before the text. */
+  .art-hero .subtitle, .art-hero:not(.no-cover) .subtitle { font-family: var(--serif); font-style: italic; }
+  @media (max-width: 760px) {
+    .art-hero:not(.no-cover) { gap: 0; }
+    .art-hero:not(.no-cover) > div { margin: 0 clamp(20px, 5vw, 80px); padding: 24px 0 24px; border-bottom: 1px solid var(--rule); }
+    .art-hero .subtitle, .art-hero:not(.no-cover) .subtitle { font-size: 19px; line-height: 1.4; color: var(--ink-soft); margin: 12px 0 16px; }
+    .art-hero .meta, .art-hero:not(.no-cover) .meta { font-size: 13.5px; }
+    .art-body { padding-top: 28px; }
+  }
 </style>
 </head>
 <body>
