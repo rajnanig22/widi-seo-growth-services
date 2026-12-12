@@ -353,6 +353,14 @@ INDEX_TEMPLATE = HEAD_COMMON + """
   /* Research in nav (Dec 2026): short SEO label on small phones so four links fit on one line */
   .nav-long { display: inline; }
   @media (max-width: 480px) { .nav-long { display: none; } }
+  /* Tag filter (Dec 2026): shown only when JS runs; without JS every essay stays visible */
+  .tag-filter { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 28px; }
+  .tag-filter button { font-family: var(--mono); font-size: 13px; text-transform: lowercase; color: var(--ink-soft); background: transparent; border: 1px solid var(--rule); border-radius: 999px; padding: 7px 14px; min-height: 36px; cursor: pointer; }
+  .tag-filter button:hover { border-color: var(--accent); color: var(--accent); }
+  .tag-filter button[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: #FFFFFF; }
+  .tag-filter button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .tag-filter .count { opacity: 0.75; }
+  .tag-filter[hidden], .article-card[hidden] { display: none; }
 </style>
 </head>
 <body>
@@ -367,17 +375,41 @@ INDEX_TEMPLATE = HEAD_COMMON + """
     <div class="feed-url"><input type="text" readonly value="https://widiginanjar.com/writing/feed.xml" aria-label="RSS"><button type="button" onclick="var i=this.previousElementSibling;i.select();if(navigator.clipboard)navigator.clipboard.writeText(i.value);this.textContent='Tersalin';">Salin</button></div>
   </details>
 
+%%FILTER%%
   <div class="article-list">
 %%CARDS%%
   </div>
 </div>
+<script>
+(function () {
+  var bar = document.querySelector('.tag-filter');
+  if (!bar) return;
+  var cards = document.querySelectorAll('.article-list .article-card');
+  var buttons = bar.querySelectorAll('button');
+  function show(tag, push) {
+    var found = false;
+    buttons.forEach(function (b) { var on = b.dataset.tag === tag; b.setAttribute('aria-pressed', on); if (on) found = true; });
+    if (!found) { tag = 'semua'; buttons[0].setAttribute('aria-pressed', 'true'); }
+    cards.forEach(function (c) { c.hidden = tag !== 'semua' && c.dataset.tag !== tag; });
+    if (push && history.replaceState) history.replaceState(null, '', tag === 'semua' ? location.pathname : '#' + tag);
+  }
+  buttons.forEach(function (b) {
+    b.addEventListener('click', function () {
+      show(b.dataset.tag, true);
+      if (typeof gtag === 'function') gtag('event', 'writing_filter', { tag: b.dataset.tag });
+    });
+  });
+  bar.hidden = false;
+  show(location.hash.slice(1) || 'semua', false);
+})();
+</script>
 
 %%FOOTER%%
 </body>
 </html>
 """
 
-CARD_TEMPLATE = """    <a class="article-card" href="/writing/%%SLUG%%.html">
+CARD_TEMPLATE = """    <a class="article-card" href="/writing/%%SLUG%%.html" data-tag="%%TAG_SLUG%%">
       %%THUMB%%
       <div class="card-body">
         <div class="article-card-top">
@@ -574,12 +606,36 @@ def update_homepage(posts, limit=4):
     print(f"Updated {path}")
 
 
+def tag_slug(tag):
+    """'catatan lapangan' -> 'catatan-lapangan', for data attributes and URL hashes."""
+    return re.sub(r"[^a-z0-9]+", "-", str(tag).lower()).strip("-") or "tulisan"
+
+
+def filter_html(posts):
+    """Tag filter buttons above the essay list: 'semua' first, then tags by count.
+    Hidden until the page script runs, so the list still works without JS."""
+    counts = {}
+    for p in posts:
+        t = str(p.get("tag", "tulisan"))
+        counts[t] = counts.get(t, 0) + 1
+    if len(counts) < 2:
+        return ""
+    tags = sorted(counts, key=lambda t: (-counts[t], t))
+    def btn(slug, label, n):
+        return (f'    <button type="button" data-tag="{slug}" aria-pressed="false">'
+                f'{html.escape(label)} <span class="count">({n})</span></button>')
+    rows = [btn("semua", "semua", len(posts))] + [btn(tag_slug(t), t, counts[t]) for t in tags]
+    return ('  <div class="tag-filter" role="group" aria-label="Saring esai menurut jenis" hidden>\n'
+            + "\n".join(rows) + "\n  </div>\n")
+
+
 def build_index(posts):
     cards = "\n\n".join(
         fill(CARD_TEMPLATE, {
             "SLUG": p["slug"],
             "THUMB": thumb_html(p),
             "TAG": html.escape(str(p.get("tag", "tulisan"))),
+            "TAG_SLUG": tag_slug(p.get("tag", "tulisan")),
             "TITLE": html.escape(str(p.get("title", "")), quote=True),
             "DESCRIPTION": html.escape(str(p.get("description", "")), quote=True),
             "QUESTION_BLOCK": question_html(p, "        "),
@@ -588,7 +644,7 @@ def build_index(posts):
         })
         for p in posts
     )
-    page = fill(INDEX_TEMPLATE, {"GA_ID": GA_ID, "SITE_URL": SITE_URL, "CARDS": cards, "NAV": NAV, "FOOTER": FOOTER})
+    page = fill(INDEX_TEMPLATE, {"GA_ID": GA_ID, "SITE_URL": SITE_URL, "CARDS": cards, "FILTER": filter_html(posts), "NAV": NAV, "FOOTER": FOOTER})
     out_path = os.path.join(OUTPUT_DIR, "index.html")
     with open(out_path, "w", encoding="utf-8") as f:
         f.write(page)
