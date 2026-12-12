@@ -85,6 +85,17 @@
   /* Research in nav (Dec 2026): short SEO label on small phones so four links fit on one line */
   .nav-long { display: inline; }
   @media (max-width: 480px) { .nav-long { display: none; } }
+  /* Research list, editorial style (Dec 2026): same as the essay list, no card boxes,
+     small-caps labels, larger serif titles. */
+  .case-list { gap: 48px 32px; }
+  .case-card { background: none; border: 0; border-radius: 0; overflow: visible; }
+  .case-card:hover h2 { color: var(--accent); }
+  .case-card .thumb { border-radius: 0; }
+  .case-card .card-body, .case-card .case-body { padding: 16px 0 0; }
+  .case-card .tag, .case-card .eyebrow { text-transform: uppercase; letter-spacing: 0.1em; color: var(--ink-soft); }
+  .case-card .go-arrow { display: none; }
+  .case-card h2 { font-size: 24px; line-height: 1.2; }
+  @media (max-width: 600px) { .case-card h2 { font-size: 21px; } }
 </style>
 </head>
 <body>
@@ -129,7 +140,7 @@
       </div>
       <h2>Housing market survey for bamboo-frame homes in Garut</h2>
       <p class="who">Bambu Baru consortium, West Java</p>
-      <p class="desc">Ran a six-enumerator survey remotely, screened every response daily, and wrote the conjoint-based market study report.</p>
+      <p class="desc">Coordinated a six-enumerator survey remotely, screened every response daily, and wrote the conjoint-based market study report.</p>
       <p class="card-meta">Nov 2026 · survey coordination, analysis</p>
       </div>
     </a>
