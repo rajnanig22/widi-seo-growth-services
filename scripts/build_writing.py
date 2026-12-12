@@ -250,6 +250,7 @@ ARTICLE_TEMPLATE = HEAD_COMMON + """
   .art-side .bio strong { color: var(--ink); }
   .art-side .facts { font-family: var(--mono); font-size: 12.5px; margin: 0 0 6px; }
   .art-side .facts a { color: var(--accent); }
+  .art-side .side-links { margin-top: 14px; }
   @media (min-width: 1100px) {
     .art-body { max-width: none; grid-template-columns: 220px minmax(0, 640px); justify-content: center; column-gap: 72px; }
     .art-body > * { grid-column: 2; }
@@ -291,9 +292,9 @@ ARTICLE_TEMPLATE = HEAD_COMMON + """
 
   <div class="art-body">
   <aside class="art-side" aria-label="Tentang esai ini">
-    <p class="bio"><strong>Widi Ginanjar</strong> bekerja di program komunitas dan riset terapan di sekitarnya, kebanyakan soal keberlanjutan. Tinggal di Bali. <a href="/about.html">Tentang saya</a></p>
-    <p class="facts">%%WORD_COUNT%% kata</p>
-    <p class="facts"><a href="/writing/#%%TAG_SLUG%%">%%TAG%%</a></p>
+    <p class="bio"><strong>Widi Ginanjar</strong> mengerjakan program komunitas dan riset terapan, kebanyakan soal bambu dan keberlanjutan, di Bali dan Jawa Barat. Sebelumnya, hampir empat tahun ia mengoordinasi program keberlanjutan untuk lebih dari 10.000 rumah tangga di Bali. Ia menulis tentang yang ia temui di lapangan, di keluarga, dan di sekitarnya.</p>
+    <p class="facts">%%WORD_COUNT%% kata &middot; <a href="/writing/#%%TAG_SLUG%%">%%TAG%%</a></p>
+    <p class="facts side-links"><a href="/research/">Riset</a> &middot; <a href="/about.html">Tentang</a> &middot; <a href="/writing/feed.xml">RSS</a></p>
   </aside>
   <article>
 %%CONTENT%%
