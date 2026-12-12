@@ -537,6 +537,10 @@ def build_article(post):
         post["_date_display"] = "Pertama terbit " + post["_date_display"]
     post["_read_time"] = reading_time(post["body_md"])
 
+    # Word count with Indonesian thousands separator (1.962). Kept outside the
+    # f-string: GitHub Actions runs Python 3.11, which rejects backslashes there.
+    word_count = "{:,}".format(len(re.findall(r"\w+", post["body_md"]))).replace(",", ".")
+
     # Side column extras, each shown only when the essay has the data.
     side_extra = ""
     place = str(post.get("place") or "").strip()
@@ -571,7 +575,7 @@ def build_article(post):
         "READ_TIME": post["_read_time"],
         "TAG": html.escape(str(post.get("tag", "tulisan"))),
         "TAG_SLUG": re.sub(r"[^a-z0-9]+", "-", str(post.get("tag", "tulisan")).lower()).strip("-"),
-        "WORD_COUNT": f'{len(re.findall(r"\w+", post["body_md"])):,}'.replace(",", "."),
+        "WORD_COUNT": word_count,
         "CONTENT": body_html,
         "SIDE_EXTRA": side_extra,
         "NOTE_BLOCK": note_block,
