@@ -281,6 +281,12 @@ ARTICLE_TEMPLATE = HEAD_COMMON + """
   /* Research in nav (Dec 2026): short SEO label on small phones so four links fit on one line */
   .nav-long { display: inline; }
   @media (max-width: 480px) { .nav-long { display: none; } }
+  /* Site-wide consistency (Dec 2026): labels in small caps without a box, card titles at
+     one size, the same as the essay, research and notes lists. */
+  .eyebrow { text-transform: uppercase; letter-spacing: 0.12em; background: none; padding: 0; border-radius: 0; font-size: 12px; }
+  .article-card .tag, .case-card .tag, .w-card .tag { font-size: 12px; }
+  .article-card h2, .case-card h2, .w-card:not(:first-child) .w-body h3 { font-size: 24px; line-height: 1.2; }
+  @media (max-width: 600px) { .article-card h2, .case-card h2, .w-card:not(:first-child) .w-body h3 { font-size: 21px; } }
 </style>
 </head>
 <body>
@@ -425,6 +431,12 @@ INDEX_TEMPLATE = HEAD_COMMON + """
   .tag-filter button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
   .tag-filter .count { opacity: 0.75; }
   .tag-filter[hidden], .article-card[hidden] { display: none; }
+  /* Site-wide consistency (Dec 2026): labels in small caps without a box, card titles at
+     one size, the same as the essay, research and notes lists. */
+  .eyebrow { text-transform: uppercase; letter-spacing: 0.12em; background: none; padding: 0; border-radius: 0; font-size: 12px; }
+  .article-card .tag, .case-card .tag, .w-card .tag { font-size: 12px; }
+  .article-card h2, .case-card h2, .w-card:not(:first-child) .w-body h3 { font-size: 24px; line-height: 1.2; }
+  @media (max-width: 600px) { .article-card h2, .case-card h2, .w-card:not(:first-child) .w-body h3 { font-size: 21px; } }
 </style>
 </head>
 <body>

@@ -398,6 +398,26 @@
   /* Research in nav (Dec 2026): short SEO label on small phones so four links fit on one line */
   .nav-long { display: inline; }
   @media (max-width: 480px) { .nav-long { display: none; } }
+  /* Site-wide consistency (Dec 2026): labels in small caps without a box, card titles at
+     one size, the same as the essay, research and notes lists. */
+  .eyebrow { text-transform: uppercase; letter-spacing: 0.12em; background: none; padding: 0; border-radius: 0; font-size: 12px; }
+  .article-card .tag, .case-card .tag, .w-card .tag { font-size: 12px; }
+  .article-card h2, .case-card h2, .w-card:not(:first-child) .w-body h3 { font-size: 24px; line-height: 1.2; }
+  @media (max-width: 600px) { .article-card h2, .case-card h2, .w-card:not(:first-child) .w-body h3 { font-size: 21px; } }
+  /* Service cards in the same editorial style as the other lists: no boxes, larger serif titles. */
+  .cards { gap: 40px 32px; }
+  .card { background: none; border: 0; border-radius: 0; box-shadow: none; overflow: visible; }
+  .card:hover h2 { color: var(--accent); }
+  .card .thumb { border-bottom: 0; border-radius: 0; }
+  .card .card-body, .card .card-body { padding: 16px 0 0; }
+  .card .go-arrow { display: none; }
+  .card h2 { font-size: 24px; line-height: 1.2; }
+  @media (max-width: 600px) { .card h2 { font-size: 21px; } }
+  @media (min-width: 900px) { .card .card-body { padding: 16px 0 0; } .card h2 { font-size: 24px; } }
+  /* Section labels in the same small caps as the eyebrows. */
+  .facts dt, .content > .intro::before { text-transform: uppercase; letter-spacing: 0.1em; }
+  /* One background colour across the site, like every other page. */
+  body, .band-cards { background: var(--bg); }
 </style>
 </head>
 <body>

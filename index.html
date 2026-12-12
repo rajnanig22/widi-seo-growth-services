@@ -264,6 +264,12 @@
   .w-card:first-child .w-body { padding: 0; }
   @media (max-width: 1000px) { .w-card:first-child { gap: 0; } .w-card:first-child .w-body { padding: 18px 0 0; } }
   @media (max-width: 600px) { .w-card:not(:first-child) .w-body h3 { font-size: 20px; } }
+  /* Site-wide consistency (Dec 2026): labels in small caps without a box, card titles at
+     one size, the same as the essay, research and notes lists. */
+  .eyebrow { text-transform: uppercase; letter-spacing: 0.12em; background: none; padding: 0; border-radius: 0; font-size: 12px; }
+  .article-card .tag, .case-card .tag, .w-card .tag { font-size: 12px; }
+  .article-card h2, .case-card h2, .w-card:not(:first-child) .w-body h3 { font-size: 24px; line-height: 1.2; }
+  @media (max-width: 600px) { .article-card h2, .case-card h2, .w-card:not(:first-child) .w-body h3 { font-size: 21px; } }
 </style>
 </head>
 <body>
