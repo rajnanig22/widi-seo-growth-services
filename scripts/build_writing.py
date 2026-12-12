@@ -237,7 +237,8 @@ ARTICLE_TEMPLATE = HEAD_COMMON + """
   .art-hero:not(.no-cover) h1 { color: #FFFFFF; font-size: clamp(34px, 5.4vw, 64px); line-height: 1.08; }
   .art-hero:not(.no-cover) .subtitle { color: rgba(255, 255, 255, 0.92); font-family: var(--sans); font-size: clamp(17px, 1.6vw, 20px); line-height: 1.45; max-width: 34em; margin: 14px auto 18px; }
   .art-hero:not(.no-cover) .meta { color: rgba(255, 255, 255, 0.85); }
-  .art-hero .meta { font-family: var(--mono); font-size: 12.5px; letter-spacing: 0.06em; text-transform: uppercase; }
+  .art-hero .meta { font-family: var(--sans); font-size: 16px; letter-spacing: 0; text-transform: none; }
+  .art-hero .meta span { white-space: nowrap; }
   .art-hero .eyebrow { text-transform: uppercase; letter-spacing: 0.12em; background: none; padding: 0; }
   .art-hero:not(.no-cover) .eyebrow { color: #FFFFFF; opacity: 0.9; }
   .art-body { max-width: 640px; margin: 0 auto; padding: 56px 0 80px; display: grid; grid-template-columns: minmax(0, 1fr); }
@@ -263,7 +264,7 @@ ARTICLE_TEMPLATE = HEAD_COMMON + """
     .art-hero:not(.no-cover) > div { color: var(--ink); text-align: left; text-shadow: none; max-width: none; margin: 0; padding: 28px clamp(20px, 5vw, 80px) 8px; }
     .art-hero:not(.no-cover) h1 { color: var(--ink); font-size: clamp(32px, 9vw, 42px); line-height: 1.1; }
     .art-hero:not(.no-cover) .subtitle { color: var(--ink); font-size: 19px; margin: 16px 0 18px; }
-    .art-hero:not(.no-cover) .meta { color: var(--ink-soft); }
+    .art-hero:not(.no-cover) .meta { color: var(--ink-soft); font-size: 17px; }
     .art-hero:not(.no-cover) .eyebrow { color: var(--accent); opacity: 1; }
     .art-hero:not(.no-cover)::after { content: none; }
     .art-body { padding-top: 32px; }
@@ -284,7 +285,7 @@ ARTICLE_TEMPLATE = HEAD_COMMON + """
     <div>
       <span class="eyebrow">%%TAG%%</span>
       <h1>%%TITLE%%</h1>
-%%SUBTITLE_BLOCK%%      <p class="meta">Widi Ginanjar &middot; %%DATE_DISPLAY%% &middot; %%READ_TIME%%</p>
+%%SUBTITLE_BLOCK%%      <p class="meta"><span>Widi Ginanjar</span> &middot; <span>%%DATE_DISPLAY%%</span> &middot; <span>%%READ_TIME%%</span></p>
     </div>
 %%COVER_BLOCK%%  </header>
 
