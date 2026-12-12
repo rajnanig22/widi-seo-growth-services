@@ -310,7 +310,7 @@ ARTICLE_TEMPLATE = HEAD_COMMON + """
      a plain sans standfirst and a grey byline, with space instead of rules. */
   .art-hero .subtitle, .art-hero:not(.no-cover) .subtitle { font-family: var(--sans); font-style: normal; }
   @media (max-width: 760px) {
-    .art-hero .eyebrow, .art-hero:not(.no-cover) .eyebrow { font-family: var(--mono); font-size: 14px; letter-spacing: 0.06em; text-transform: lowercase; color: var(--ink); opacity: 1; margin-bottom: 14px; }
+    .art-hero .eyebrow, .art-hero:not(.no-cover) .eyebrow { font-family: var(--mono); font-size: 14px; letter-spacing: 0.06em; text-transform: none; color: var(--ink); opacity: 1; margin-bottom: 14px; }
     .art-hero .eyebrow::first-letter { text-transform: uppercase; }
     .art-hero h1, .art-hero:not(.no-cover) h1 { font-size: 28px; line-height: 1.15; font-weight: 600; }
     .art-hero .subtitle, .art-hero:not(.no-cover) .subtitle { font-size: 17px; line-height: 1.5; color: var(--ink); margin: 16px 0 18px; }
@@ -319,6 +319,10 @@ ARTICLE_TEMPLATE = HEAD_COMMON + """
     .art-hero:not(.no-cover) .cover { aspect-ratio: 16 / 9; }
     .art-body { padding-top: 8px; }
   }
+  /* Articles: the nav stays at the top while reading, like Aeon, and the label gets a small tag icon. */
+  .navwrap { position: sticky; top: 0; z-index: 50; background: var(--bg); box-shadow: 0 0 0 100vmax var(--bg); clip-path: inset(0 -100vmax); }
+  html { scroll-padding-top: 88px; }
+  .art-hero .eyebrow::before { content: ""; display: inline-block; width: 1em; height: 1em; margin-right: 0.5em; vertical-align: -0.15em; background: currentColor; -webkit-mask: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12.586%202.586A2%202%200%200%200%2011.172%202H4a2%202%200%200%200-2%202v7.172a2%202%200%200%200%20.586%201.414l8.704%208.704a2.426%202.426%200%200%200%203.42%200l6.58-6.58a2.426%202.426%200%200%200%200-3.42z%22/%3E%3Ccircle%20cx%3D%227.5%22%20cy%3D%227.5%22%20r%3D%221.5%22/%3E%3C/svg%3E") center / contain no-repeat; mask: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12.586%202.586A2%202%200%200%200%2011.172%202H4a2%202%200%200%200-2%202v7.172a2%202%200%200%200%20.586%201.414l8.704%208.704a2.426%202.426%200%200%200%203.42%200l6.58-6.58a2.426%202.426%200%200%200%200-3.42z%22/%3E%3Ccircle%20cx%3D%227.5%22%20cy%3D%227.5%22%20r%3D%221.5%22/%3E%3C/svg%3E") center / contain no-repeat; }
 </style>
 </head>
 <body>
@@ -327,7 +331,7 @@ ARTICLE_TEMPLATE = HEAD_COMMON + """
 <div class="wrap">
   <header class="art-hero%%HERO_CLASS%%">
     <div>
-      <span class="eyebrow">%%TAG%%</span>
+      <span class="eyebrow">%%TAG_LABEL%%</span>
       <h1>%%TITLE%%</h1>
 %%SUBTITLE_BLOCK%%      <p class="meta"><span>Widi Ginanjar</span> &middot; <span>%%DATE_DISPLAY%%</span> &middot; <span>%%READ_TIME%%</span></p>
     </div>
@@ -492,7 +496,7 @@ INDEX_TEMPLATE = HEAD_COMMON + """
      a plain sans standfirst and a grey byline, with space instead of rules. */
   .art-hero .subtitle, .art-hero:not(.no-cover) .subtitle { font-family: var(--sans); font-style: normal; }
   @media (max-width: 760px) {
-    .art-hero .eyebrow, .art-hero:not(.no-cover) .eyebrow { font-family: var(--mono); font-size: 14px; letter-spacing: 0.06em; text-transform: lowercase; color: var(--ink); opacity: 1; margin-bottom: 14px; }
+    .art-hero .eyebrow, .art-hero:not(.no-cover) .eyebrow { font-family: var(--mono); font-size: 14px; letter-spacing: 0.06em; text-transform: none; color: var(--ink); opacity: 1; margin-bottom: 14px; }
     .art-hero .eyebrow::first-letter { text-transform: uppercase; }
     .art-hero h1, .art-hero:not(.no-cover) h1 { font-size: 28px; line-height: 1.15; font-weight: 600; }
     .art-hero .subtitle, .art-hero:not(.no-cover) .subtitle { font-size: 17px; line-height: 1.5; color: var(--ink); margin: 16px 0 18px; }
@@ -501,6 +505,10 @@ INDEX_TEMPLATE = HEAD_COMMON + """
     .art-hero:not(.no-cover) .cover { aspect-ratio: 16 / 9; }
     .art-body { padding-top: 8px; }
   }
+  /* Articles: the nav stays at the top while reading, like Aeon, and the label gets a small tag icon. */
+  .navwrap { position: sticky; top: 0; z-index: 50; background: var(--bg); box-shadow: 0 0 0 100vmax var(--bg); clip-path: inset(0 -100vmax); }
+  html { scroll-padding-top: 88px; }
+  .art-hero .eyebrow::before { content: ""; display: inline-block; width: 1em; height: 1em; margin-right: 0.5em; vertical-align: -0.15em; background: currentColor; -webkit-mask: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12.586%202.586A2%202%200%200%200%2011.172%202H4a2%202%200%200%200-2%202v7.172a2%202%200%200%200%20.586%201.414l8.704%208.704a2.426%202.426%200%200%200%203.42%200l6.58-6.58a2.426%202.426%200%200%200%200-3.42z%22/%3E%3Ccircle%20cx%3D%227.5%22%20cy%3D%227.5%22%20r%3D%221.5%22/%3E%3C/svg%3E") center / contain no-repeat; mask: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12.586%202.586A2%202%200%200%200%2011.172%202H4a2%202%200%200%200-2%202v7.172a2%202%200%200%200%20.586%201.414l8.704%208.704a2.426%202.426%200%200%200%203.42%200l6.58-6.58a2.426%202.426%200%200%200%200-3.42z%22/%3E%3Ccircle%20cx%3D%227.5%22%20cy%3D%227.5%22%20r%3D%221.5%22/%3E%3C/svg%3E") center / contain no-repeat; }
 </style>
 </head>
 <body>
@@ -684,6 +692,7 @@ def build_article(post):
         "DATE_DISPLAY": post["_date_display"],
         "READ_TIME": post["_read_time"],
         "TAG": html.escape(str(post.get("tag", "tulisan"))),
+        "TAG_LABEL": html.escape(str(post.get("tag", "tulisan"))[:1].upper() + str(post.get("tag", "tulisan"))[1:]),
         "TAG_SLUG": re.sub(r"[^a-z0-9]+", "-", str(post.get("tag", "tulisan")).lower()).strip("-"),
         "WORD_COUNT": word_count,
         "CONTENT": body_html,
@@ -758,6 +767,7 @@ def update_homepage(posts, limit=4):
             "SLUG": p["slug"],
             "THUMB": thumb_html(p),
             "TAG": html.escape(str(p.get("tag", "tulisan"))),
+            "TAG_LABEL": html.escape(str(p.get("tag", "tulisan"))[:1].upper() + str(p.get("tag", "tulisan"))[1:]),
             "TITLE": html.escape(str(p.get("title", "")), quote=True),
             "DESCRIPTION": html.escape(str(p.get("description_en") or p.get("description", "")), quote=True),
             "DESC_LANG": "en" if p.get("description_en") else "id",
@@ -802,6 +812,7 @@ def build_index(posts):
             "SLUG": p["slug"],
             "THUMB": thumb_html(p),
             "TAG": html.escape(str(p.get("tag", "tulisan"))),
+            "TAG_LABEL": html.escape(str(p.get("tag", "tulisan"))[:1].upper() + str(p.get("tag", "tulisan"))[1:]),
             "TAG_SLUG": tag_slug(p.get("tag", "tulisan")),
             "TITLE": html.escape(str(p.get("title", "")), quote=True),
             "DESCRIPTION": html.escape(str(p.get("description", "")), quote=True),
