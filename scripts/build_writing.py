@@ -241,25 +241,23 @@ ARTICLE_TEMPLATE = HEAD_COMMON + """
   .art-hero .meta span { white-space: nowrap; }
   .art-hero .eyebrow { text-transform: uppercase; letter-spacing: 0.12em; background: none; padding: 0; }
   .art-hero:not(.no-cover) .eyebrow { color: #FFFFFF; opacity: 0.9; }
-  .art-body { max-width: 620px; margin: 0 auto; padding: 56px 0 80px; display: grid; grid-template-columns: minmax(0, 1fr); }
+  .art-body { max-width: 680px; margin: 0 auto; padding: 56px 0 80px; display: grid; grid-template-columns: minmax(0, 1fr); }
   article p, article li { font-family: var(--serif); font-weight: 400; font-size: 18.5px; line-height: 1.7; color: #1C1C1A; }
   article h2 { font-size: 23px; margin-top: 1.8em; }
   article > p:first-child:not(:has(> strong:only-child))::first-letter { font-family: var(--serif); font-weight: 600; float: left; font-size: 3.4em; line-height: 0.82; margin: 0.08em 0.1em 0 0; color: var(--accent); }
-  .art-side { order: 10; margin-top: 48px; padding-top: 24px; border-top: 1px solid var(--rule); font-size: 15px; color: var(--ink-soft); }
-  .art-side .facts { font-family: var(--mono); font-size: 12.5px; margin: 0 0 6px; }
-  .art-side .facts a { color: var(--accent); }
-  .art-side .side-block { margin: 18px 0 0; padding-top: 14px; border-top: 1px solid var(--rule); }
-  .art-side .side-label { display: block; font-family: var(--mono); font-size: 11.5px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-soft); margin-bottom: 4px; }
-  .art-side .side-value { font-size: 15px; color: var(--ink); margin: 0; }
-  .art-side details summary { cursor: pointer; list-style: none; font-family: var(--mono); font-size: 11.5px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent); }
-  .art-side details summary::-webkit-details-marker { display: none; }
-  .art-side details summary::after { content: " +"; }
-  .art-side details[open] summary::after { content: " −"; }
-  .art-side details p { margin: 8px 0 0; font-size: 15px; line-height: 1.55; color: var(--ink); }
+  .art-side { order: 10; margin-top: 48px; padding-top: 28px; border-top: 1px solid var(--rule); color: var(--ink-soft); }
+  .art-side p { margin: 0; }
+  .art-side .side-en { font-size: 16.5px; line-height: 1.65; color: var(--ink); margin-bottom: 28px; }
+  .art-side .side-en-label { font-weight: 600; }
+  .art-side .side-line { font-size: 16px; line-height: 1.5; color: var(--ink-soft); margin-bottom: 10px; }
+  .art-side .side-line a { color: var(--ink-soft); text-decoration: underline; text-decoration-color: var(--rule); text-underline-offset: 3px; }
+  .art-side .side-line a:hover { color: var(--accent); text-decoration-color: var(--accent); }
+  .art-side .side-topic { margin-top: 22px; }
+  .art-side .side-topic a { font-family: var(--mono); font-size: 14px; color: var(--accent); text-decoration: underline; text-underline-offset: 4px; }
   @media (min-width: 1100px) {
-    .art-body { max-width: none; grid-template-columns: 220px minmax(0, 620px); justify-content: center; column-gap: 72px; }
+    .art-body { max-width: none; grid-template-columns: minmax(240px, 300px) minmax(0, 680px); justify-content: center; column-gap: clamp(48px, 6vw, 96px); }
     .art-body > * { grid-column: 2; }
-    .art-body > .art-side { grid-column: 1; grid-row: 1 / span 10; align-self: start; position: sticky; top: 32px; order: 0; margin-top: 6px; padding-top: 0; border-top: 0; }
+    .art-body > .art-side { grid-column: 1; grid-row: 1 / span 10; align-self: start; position: sticky; top: 32px; order: 0; margin-top: 4px; padding-top: 0; border-top: 0; }
   }
   /* Phones and small tablets: like Aeon on mobile, the photo sits on top at full brightness
      and the title follows below it in dark text, aligned left. */
@@ -297,7 +295,6 @@ ARTICLE_TEMPLATE = HEAD_COMMON + """
 
   <div class="art-body">
   <aside class="art-side" aria-label="Tentang esai ini">
-    <p class="facts">%%WORD_COUNT%% kata &middot; <a href="/writing/#%%TAG_SLUG%%">%%TAG%%</a></p>
 %%SIDE_EXTRA%%  </aside>
   <article>
 %%CONTENT%%
@@ -573,22 +570,25 @@ def build_article(post):
     # f-string: GitHub Actions runs Python 3.11, which rejects backslashes there.
     word_count = "{:,}".format(len(re.findall(r"\w+", post["body_md"]))).replace(",", ".")
 
-    # Side column extras, each shown only when the essay has the data.
+    # Side column, Aeon-like: the English summary as an open paragraph (it plays
+    # the part of Aeon's author bio), then plain lines, then the tag as a topic link.
+    # Each line shows only when the essay has the data.
     side_extra = ""
+    en = str(post.get("description_en") or "").strip()
+    if en:
+        side_extra += f'    <p class="side-en" lang="en"><span class="side-en-label">In English.</span> {html.escape(en)}</p>\n'
     place = str(post.get("place") or "").strip()
     if place:
-        side_extra += ('    <div class="side-block"><span class="side-label">Lokasi</span>'
-                       f'<p class="side-value">{html.escape(place)}</p></div>\n')
+        side_extra += f'    <p class="side-line">{html.escape(place)}</p>\n'
+    side_extra += f'    <p class="side-line">{word_count} kata</p>\n'
     m = re.search(r"<h([23])>Sumber</h\1>\s*<(ol|ul)>(.*?)</\2>", body_html, re.S)
     if m:
         body_html = body_html.replace(m.group(0), m.group(0).replace(f"<h{m.group(1)}>Sumber", f'<h{m.group(1)} id="sumber">Sumber', 1), 1)
         n_src = m.group(3).count("<li")
-        side_extra += ('    <div class="side-block"><span class="side-label">Sumber</span>'
-                       f'<p class="side-value"><a href="#sumber">{n_src} sumber, lihat daftarnya</a></p></div>\n')
-    en = str(post.get("description_en") or "").strip()
-    if en:
-        side_extra += ('    <div class="side-block"><details><summary>In English</summary>'
-                       f'<p lang="en">{html.escape(en)}</p></details></div>\n')
+        side_extra += f'    <p class="side-line"><a href="#sumber">{n_src} sumber</a></p>\n'
+    tag = str(post.get("tag", "tulisan"))
+    topic_slug = re.sub(r"[^a-z0-9]+", "-", tag.lower()).strip("-")
+    side_extra += f'    <p class="side-topic"><a href="/writing/#{topic_slug}">{html.escape(tag)}</a></p>\n'
 
     page = fill(ARTICLE_TEMPLATE, {
         "GA_ID": GA_ID,
