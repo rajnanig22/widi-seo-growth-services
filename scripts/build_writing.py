@@ -647,7 +647,7 @@ HOME_CARD_TEMPLATE = """        <a class="w-card" href="/writing/%%SLUG%%.html" 
             <span class="tag">%%TAG%%</span>
             <h3 lang="id">%%TITLE%%</h3>
 %%QUESTION_BLOCK%%            <p lang="%%DESC_LANG%%">%%DESCRIPTION%%</p>
-            <span class="w-meta">%%DATE_DISPLAY%% &middot; %%READ_TIME%% &middot; in Bahasa Indonesia</span>
+            <span class="w-meta"><span>%%DATE_DISPLAY%%</span> &middot; <span>%%READ_TIME%%</span> &middot; <span>in Bahasa Indonesia</span></span>
           </span>
         </a>"""
 

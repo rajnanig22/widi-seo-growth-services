@@ -270,6 +270,16 @@
   .article-card .tag, .case-card .tag, .w-card .tag { font-size: 12px; }
   .article-card h2, .case-card h2, .w-card:not(:first-child) .w-body h3 { font-size: 24px; line-height: 1.2; }
   @media (max-width: 600px) { .article-card h2, .case-card h2, .w-card:not(:first-child) .w-body h3 { font-size: 21px; } }
+  /* Homepage cards on phones and tablets: every card the same shape (photo, label, title, question, meta). */
+  .w-card .w-meta > span { white-space: nowrap; }
+  @media (hover: none) { .w-card:hover h3 { color: var(--ink); } }
+  @media (max-width: 1000px) {
+    .w-card:first-child { align-items: stretch; }
+    .w-card .thumb, .w-card:first-child .thumb, .w-card:not(:first-child) .thumb { width: 100%; height: auto; max-height: none; aspect-ratio: 16 / 9; flex: none; }
+    .w-card:first-child .w-body { padding: 16px 0 0; gap: 6px; }
+    .w-card:first-child .card-q { font-family: var(--sans); font-size: 15.5px; line-height: 1.5; font-weight: 400; color: var(--ink-soft); }
+    .w-card:first-child p[lang="en"] { display: none; }
+  }
 </style>
 </head>
 <body>
