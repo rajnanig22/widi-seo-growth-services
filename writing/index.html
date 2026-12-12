@@ -17,8 +17,8 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Serif:wght@600;700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
-<noscript><link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Serif:wght@600;700&display=swap" rel="stylesheet"></noscript>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Serif:ital,wght@0,400;0,600;0,700;1,400&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Serif:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet"></noscript>
 
 <title>Esai dan Catatan Lapangan | Widi Ginanjar</title>
 <meta name="description" content="Esai pribadi dan catatan lapangan dari Widi Ginanjar, dalam Bahasa Indonesia.">
@@ -132,6 +132,17 @@
   }
   /* Research in nav (Dec 2026): short SEO label on small phones so four links fit on one line */
   .nav-long { display: inline; }
+  /* Essay list, editorial style (Dec 2026): no card boxes, labels in small caps, larger serif titles */
+  .article-list { gap: 48px 32px; }
+  .article-card { background: none; border: 0; border-radius: 0; }
+  .article-card:hover h2 { color: var(--accent); }
+  .article-card .thumb { border-radius: 0; }
+  .article-card .card-body { padding: 16px 0 0; }
+  .article-card .tag { text-transform: uppercase; letter-spacing: 0.1em; font-size: 11.5px; color: var(--ink-soft); }
+  .article-card .go-arrow { display: none; }
+  .article-card h2 { font-size: 24px; line-height: 1.2; margin: 10px 0 8px; }
+  .article-card .card-q { font-family: var(--sans); font-size: 16px; color: var(--ink-soft); }
+  @media (max-width: 600px) { .article-card h2 { font-size: 21px; } }
   @media (max-width: 480px) { .nav-long { display: none; } }
   /* Tag filter (Dec 2026): shown only when JS runs; without JS every essay stays visible */
   .tag-filter { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 28px; }

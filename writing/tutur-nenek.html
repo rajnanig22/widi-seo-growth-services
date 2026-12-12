@@ -17,8 +17,8 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Serif:wght@600;700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
-<noscript><link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Serif:wght@600;700&display=swap" rel="stylesheet"></noscript>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Serif:ital,wght@0,400;0,600;0,700;1,400&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Serif:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet"></noscript>
 
 <title>Tutur Nenek: Sejarah Lisan dari Ponorogo | Widi Ginanjar</title>
 <meta name="description" content="Membaca Merebut Bali karya Anne-Lot Hoek membuatku teringat Mbah, dan ceritanya tentang zaman Belanda dan Jepang di Ponorogo.">
@@ -131,6 +131,57 @@
     .meta, .cta-box .cta-detail, .author-box p, .sources ol { font-size: 13.5px; }
     figcaption { font-size: 12.5px; }
   }
+  /* Essay page, editorial style (Dec 2026), inspired by Aeon:
+     full-width cover with the title on it, serif body text with a drop cap,
+     and a side column with a short bio, word count and topic. */
+  .art-hero:not(.no-cover) { position: relative; display: grid; grid-template-columns: 1fr; width: 100vw; margin: 0 0 0 calc(50% - 50vw); padding: 0; border: 0; min-height: min(78vh, 720px); align-items: end; overflow: hidden; background: #1C1C1A; }
+  .art-hero:not(.no-cover) > * { grid-area: 1 / 1; }
+  .art-hero:not(.no-cover) .cover { width: 100%; height: 100%; aspect-ratio: auto; border-radius: 0; object-fit: cover; order: 0; filter: brightness(0.52) saturate(0.9); }
+  .art-hero:not(.no-cover) > div { position: relative; z-index: 1; color: #FFFFFF; text-align: center; max-width: 820px; margin: 0 auto; padding: 0 24px 64px; text-shadow: 0 1px 12px rgba(0, 0, 0, 0.45); }
+  .art-hero:not(.no-cover) h1 { color: #FFFFFF; font-size: clamp(34px, 5.4vw, 64px); line-height: 1.08; }
+  .art-hero:not(.no-cover) .subtitle { color: rgba(255, 255, 255, 0.92); font-family: var(--sans); font-size: clamp(17px, 1.6vw, 20px); line-height: 1.45; max-width: 34em; margin: 14px auto 18px; }
+  .art-hero:not(.no-cover) .meta { color: rgba(255, 255, 255, 0.85); }
+  .art-hero .meta { font-family: var(--sans); font-size: 16px; letter-spacing: 0; text-transform: none; }
+  .art-hero .meta span { white-space: nowrap; }
+  .art-hero .eyebrow { text-transform: uppercase; letter-spacing: 0.12em; background: none; padding: 0; }
+  .art-hero:not(.no-cover) .eyebrow { color: #FFFFFF; opacity: 0.9; }
+  .art-body { max-width: 640px; margin: 0 auto; padding: 56px 0 80px; display: grid; grid-template-columns: minmax(0, 1fr); }
+  article p, article li { font-family: var(--serif); font-weight: 400; font-size: 21px; line-height: 1.6; color: #1C1C1A; }
+  article h2 { font-size: 25px; margin-top: 1.8em; }
+  article > p:first-child:not(:has(> strong:only-child))::first-letter { font-family: var(--serif); font-weight: 600; float: left; font-size: 3.4em; line-height: 0.82; margin: 0.08em 0.1em 0 0; color: var(--accent); }
+  .art-side { order: 10; margin-top: 48px; padding-top: 24px; border-top: 1px solid var(--rule); font-size: 15px; color: var(--ink-soft); }
+  .art-side .facts { font-family: var(--mono); font-size: 12.5px; margin: 0 0 6px; }
+  .art-side .facts a { color: var(--accent); }
+  .art-side .side-block { margin: 18px 0 0; padding-top: 14px; border-top: 1px solid var(--rule); }
+  .art-side .side-label { display: block; font-family: var(--mono); font-size: 11.5px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-soft); margin-bottom: 4px; }
+  .art-side .side-value { font-size: 15px; color: var(--ink); margin: 0; }
+  .art-side details summary { cursor: pointer; list-style: none; font-family: var(--mono); font-size: 11.5px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent); }
+  .art-side details summary::-webkit-details-marker { display: none; }
+  .art-side details summary::after { content: " +"; }
+  .art-side details[open] summary::after { content: " −"; }
+  .art-side details p { margin: 8px 0 0; font-size: 15px; line-height: 1.55; color: var(--ink); }
+  @media (min-width: 1100px) {
+    .art-body { max-width: none; grid-template-columns: 220px minmax(0, 640px); justify-content: center; column-gap: 72px; }
+    .art-body > * { grid-column: 2; }
+    .art-body > .art-side { grid-column: 1; grid-row: 1 / span 10; align-self: start; position: sticky; top: 32px; order: 0; margin-top: 6px; padding-top: 0; border-top: 0; }
+  }
+  /* Phones and small tablets: like Aeon on mobile, the photo sits on top at full brightness
+     and the title follows below it in dark text, aligned left. */
+  @media (max-width: 760px) {
+    .art-hero:not(.no-cover) { min-height: 0; align-items: start; background: none; }
+    .art-hero:not(.no-cover) > * { grid-area: auto; }
+    .art-hero:not(.no-cover) .cover { order: -1; height: auto; aspect-ratio: 16 / 10; filter: none; }
+    .art-hero:not(.no-cover) > div { color: var(--ink); text-align: left; text-shadow: none; max-width: none; margin: 0; padding: 28px clamp(20px, 5vw, 80px) 8px; }
+    .art-hero:not(.no-cover) h1 { color: var(--ink); font-size: clamp(32px, 9vw, 42px); line-height: 1.1; }
+    .art-hero:not(.no-cover) .subtitle { color: var(--ink); font-size: 19px; margin: 16px 0 18px; }
+    .art-hero:not(.no-cover) .meta { color: var(--ink-soft); font-size: 17px; }
+    .art-hero:not(.no-cover) .eyebrow { color: var(--accent); opacity: 1; }
+    .art-hero:not(.no-cover)::after { content: none; }
+    .art-body { padding-top: 32px; }
+  }
+  @media (max-width: 600px) {
+    article p, article li { font-size: 18.5px; }
+  }
   /* Research in nav (Dec 2026): short SEO label on small phones so four links fit on one line */
   .nav-long { display: inline; }
   @media (max-width: 480px) { .nav-long { display: none; } }
@@ -156,12 +207,17 @@
       <span class="eyebrow">esai pribadi</span>
       <h1>Tutur Nenek</h1>
       <p class="subtitle">Bromokoso, Fujinkai, dan cerita masa kecil Mbah di Ponorogo</p>
-      <p class="meta">Widi Ginanjar &middot; 7 November 2026 &middot; 4 menit baca</p>
+      <p class="meta"><span>Widi Ginanjar</span> &middot; <span>7 November 2026</span> &middot; <span>4 menit baca</span></p>
     </div>
     <img class="cover" src="/writing/img/tutur-nenek-cover.jpg" alt="" width="1200" height="630">
   </header>
 
   <div class="art-body">
+  <aside class="art-side" aria-label="Tentang esai ini">
+    <p class="facts">773 kata &middot; <a href="/writing/#esai-pribadi">esai pribadi</a></p>
+    <div class="side-block"><span class="side-label">Sumber</span><p class="side-value"><a href="#sumber">3 sumber, lihat daftarnya</a></p></div>
+    <div class="side-block"><details><summary>In English</summary><p lang="en">Reading Anne-Lot Hoek&#x27;s Merebut Bali reminded me of my grandmother&#x27;s stories about the Dutch and Japanese eras in Ponorogo, East Java.</p></details></div>
+  </aside>
   <article>
     <p>Belakangan ini aku sedang membaca <em>Merebut Bali</em>, karya Anne-Lot Hoek. Aku mulai mencari tahu tentang dia waktu UWRF bulan lalu, saat edisi bahasa Indonesianya diluncurkan, dan setelah itu namanya beberapa kali lewat di media sosialku. Hoek orang Belanda. Ia sudah meneliti sejarah Bali sejak 2011, dan bolak-balik ke sini. Aku sendiri baru pindah ke Bali Maret 2021. Dia jauh lebih lama "di Bali" daripada aku.</p>
     <p>Karena penasaran, akhirnya aku beli bukunya di <a href="https://penerbitpartikular.com">Partikular</a>, toko buku di Denpasar yang raknya berisi buku penerbit indie dan rajin bikin diskusi dengan narasumber dan topik macam-macam. Aku menyebutnya cool kalcer kodya. Aku sudah beberapa kali ke sana, tapi kali ini aku pesan lewat chat ke Putu Juli, salah satu pengelolanya. Ternyata pesananku baru bisa diurus setelah jam enam sore, karena tokonya memang baru buka jam segitu. Belakangan aku tahu Juli punya pekerjaan lain di siang hari, jadi toko itu ia urus setelah jam kerja. Apa tidak capek, ya.</p>
@@ -177,7 +233,7 @@
     <p>Belakangan aku perhatikan, buku Hoek ini juga memancing beberapa komunitas literasi bikin tulisan dan konten. Nadanya kurang lebih sama: selama ini sejarah kita ditulis dengan sudut pandang Jawa, padahal daerah di luar Jawa juga kena dampak kolonialisme yang besar. Semacam refleksi bersama. Ponorogo memang di Jawa. Tapi menurutku, sejarah biasanya juga cuma mencatat kota-kota besar yang dianggap penting. Kota kecil seperti Ponorogo jarang masuk, kecuali lewat cerita orang-orang seperti Mbah.</p>
     <p>Hoek mewawancarai lebih dari seratus saksi untuk bukunya. Aku punya satu, dan sudah mendengar ceritanya berkali-kali.</p>
     <hr />
-    <h3>Sumber</h3>
+    <h3 id="sumber">Sumber</h3>
     <ul>
     <li>Foto sampul: <a href="https://digitalcollections.universiteitleiden.nl/view/item/888133">kereta hias untuk ulang tahun ke-50 Ratu Wilhelmina, Yogyakarta, 1930</a>. Bukan di Ponorogo. Koleksi KITLV, Leiden University Libraries (public domain).</li>
     <li>Pierre van der Eng (2020), <a href="https://journal.ugm.ac.id/lembaran-sejarah/article/view/59909">Peraturan dan Pengendalian: Menjelaskan Penurunan Produksi Pangan di Jawa 1940-1946 dan Kelaparan 1944-1945</a>, Lembaran Sejarah, UGM</li>
