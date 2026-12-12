@@ -255,7 +255,8 @@ ARTICLE_TEMPLATE = HEAD_COMMON + """
   .art-side .side-topic { margin-top: 22px; }
   .art-side .side-topic a { font-family: var(--mono); font-size: 14px; color: var(--accent); text-decoration: underline; text-underline-offset: 4px; }
   @media (min-width: 1100px) {
-    .art-body { max-width: none; grid-template-columns: minmax(240px, 300px) minmax(0, 680px); justify-content: center; column-gap: clamp(48px, 6vw, 96px); }
+    .art-body { width: min(1180px, 86vw); max-width: none; grid-template-columns: minmax(240px, 300px) minmax(0, 760px); justify-content: space-between; column-gap: clamp(48px, 5vw, 96px); }
+    article p, article li { font-size: 19.5px; }
     .art-body > * { grid-column: 2; }
     .art-body > .art-side { grid-column: 1; grid-row: 1 / span 10; align-self: start; position: sticky; top: 32px; order: 0; margin-top: 4px; padding-top: 0; border-top: 0; }
   }
