@@ -248,6 +248,14 @@ ARTICLE_TEMPLATE = HEAD_COMMON + """
   .art-side { order: 10; margin-top: 48px; padding-top: 24px; border-top: 1px solid var(--rule); font-size: 15px; color: var(--ink-soft); }
   .art-side .facts { font-family: var(--mono); font-size: 12.5px; margin: 0 0 6px; }
   .art-side .facts a { color: var(--accent); }
+  .art-side .side-block { margin: 18px 0 0; padding-top: 14px; border-top: 1px solid var(--rule); }
+  .art-side .side-label { display: block; font-family: var(--mono); font-size: 11.5px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-soft); margin-bottom: 4px; }
+  .art-side .side-value { font-size: 15px; color: var(--ink); margin: 0; }
+  .art-side details summary { cursor: pointer; list-style: none; font-family: var(--mono); font-size: 11.5px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent); }
+  .art-side details summary::-webkit-details-marker { display: none; }
+  .art-side details summary::after { content: " +"; }
+  .art-side details[open] summary::after { content: " −"; }
+  .art-side details p { margin: 8px 0 0; font-size: 15px; line-height: 1.55; color: var(--ink); }
   @media (min-width: 1100px) {
     .art-body { max-width: none; grid-template-columns: 220px minmax(0, 640px); justify-content: center; column-gap: 72px; }
     .art-body > * { grid-column: 2; }
@@ -290,7 +298,7 @@ ARTICLE_TEMPLATE = HEAD_COMMON + """
   <div class="art-body">
   <aside class="art-side" aria-label="Tentang esai ini">
     <p class="facts">%%WORD_COUNT%% kata &middot; <a href="/writing/#%%TAG_SLUG%%">%%TAG%%</a></p>
-  </aside>
+%%SIDE_EXTRA%%  </aside>
   <article>
 %%CONTENT%%
   </article>
@@ -529,6 +537,23 @@ def build_article(post):
         post["_date_display"] = "Pertama terbit " + post["_date_display"]
     post["_read_time"] = reading_time(post["body_md"])
 
+    # Side column extras, each shown only when the essay has the data.
+    side_extra = ""
+    place = str(post.get("place") or "").strip()
+    if place:
+        side_extra += ('    <div class="side-block"><span class="side-label">Lokasi</span>'
+                       f'<p class="side-value">{html.escape(place)}</p></div>\n')
+    m = re.search(r"<h([23])>Sumber</h\1>\s*<(ol|ul)>(.*?)</\2>", body_html, re.S)
+    if m:
+        body_html = body_html.replace(m.group(0), m.group(0).replace(f"<h{m.group(1)}>Sumber", f'<h{m.group(1)} id="sumber">Sumber', 1), 1)
+        n_src = m.group(3).count("<li")
+        side_extra += ('    <div class="side-block"><span class="side-label">Sumber</span>'
+                       f'<p class="side-value"><a href="#sumber">{n_src} sumber, lihat daftarnya</a></p></div>\n')
+    en = str(post.get("description_en") or "").strip()
+    if en:
+        side_extra += ('    <div class="side-block"><details><summary>In English</summary>'
+                       f'<p lang="en">{html.escape(en)}</p></details></div>\n')
+
     page = fill(ARTICLE_TEMPLATE, {
         "GA_ID": GA_ID,
         "SITE_URL": SITE_URL,
@@ -548,6 +573,7 @@ def build_article(post):
         "TAG_SLUG": re.sub(r"[^a-z0-9]+", "-", str(post.get("tag", "tulisan")).lower()).strip("-"),
         "WORD_COUNT": f'{len(re.findall(r"\w+", post["body_md"])):,}'.replace(",", "."),
         "CONTENT": body_html,
+        "SIDE_EXTRA": side_extra,
         "NOTE_BLOCK": note_block,
         # Share text: the title and a tagged link, so shares show up in analytics.
         "WA_SHARE": "https://wa.me/?text=" + urllib.parse.quote(
