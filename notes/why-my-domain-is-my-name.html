@@ -274,12 +274,49 @@
   @media (max-width: 420px) { nav.top .nav-home, nav.top .nav-h1 a { font-size: 15px !important; gap: 8px; } nav.top .wg { width: 24px; height: 24px; font-size: 14px; } }
   @media (max-width: 420px) { nav.top .nav-links { flex-wrap: nowrap !important; gap: 10px !important; } nav.top .nav-links a { letter-spacing: 0.03em !important; white-space: nowrap; } }
   @media (max-width: 374px) { nav.top .nav-home .wg + *, nav.top .nav-name { display: none; } }
-  /* type system (Dec 2026, BRAND_GUIDE.md section 3): titles in Newsreader, all reading text in Inter */
-  article > p:not(.pull), article > ul > li, article > ol > li, article > blockquote p, main.content > p, main.content > ul > li, main.content > ol > li, main.content > .intro > p { font-family: var(--sans); font-weight: 400; font-size: 17px; line-height: 1.7; color: #111111; }
+  /* type system (Dec 2026, BRAND_GUIDE.md section 3): article text in Newsreader like Aeon, side notes and short text in Inter */
+  article > p:not(.pull), article > ul > li, article > ol > li, article > blockquote p, main.content > p, main.content > ul > li, main.content > ol > li, main.content > .intro > p { font-family: var(--serif); font-weight: 400; font-size: 18px; line-height: 1.7; color: #111111; }
   article > h2, main.content > h2 { font-family: var(--serif); font-weight: 600; font-size: 24px; line-height: 1.25; letter-spacing: -0.005em; }
   article > h3, main.content > h3 { font-family: var(--serif); font-weight: 600; font-size: 20px; line-height: 1.3; }
   article strong, main.content strong { font-weight: 600; }
   article p:has(> img) em { font-family: var(--sans); }
+  /* SEO pages (Dec 2026): the same look as essays and research. Photo header with the title on it,
+     plain mono sub-menu, borderless cards, and the call to action as one line under a black rule. */
+  nav.subnav { border-bottom: 1px solid var(--rule); }
+  nav.subnav a { font-family: var(--mono) !important; font-size: 12px !important; font-weight: 400 !important; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-soft) !important; }
+  nav.subnav a[aria-current] { color: var(--ink) !important; text-decoration: underline; text-underline-offset: 5px; }
+  .cta-box { background: none !important; border: 0 !important; border-top: 1px solid #111111 !important; border-radius: 0 !important; box-shadow: none !important; padding: 24px 0 8px !important; }
+  .cta-box > p:first-child { font-family: var(--serif); font-weight: 600; font-size: 26px; line-height: 1.2; letter-spacing: -0.01em; color: var(--ink); margin: 0 0 10px; }
+  .cta-box > p:first-child strong { font-weight: 600; }
+  .cta-box a { color: var(--ink); text-decoration: underline; text-underline-offset: 4px; }
+  .cta-box .cta-detail { font-family: var(--sans); font-size: 15px; color: var(--ink-soft); }
+  .band-cta { background: #FFFFFF !important; }
+  .diagnostic { background: none !important; border: 0 !important; border-top: 1px solid #111111 !important; border-radius: 0 !important; box-shadow: none !important; padding: 20px 0 0 !important; }
+  .svc-hero img { border-radius: 0; }
+  @media (min-width: 761px) {
+    .svc-hero { position: relative; display: grid; grid-template-columns: 1fr; width: 100vw; margin: 24px 0 0 calc(50% - 50vw); padding: 0; border: 0; min-height: min(70vh, 640px); align-items: end; overflow: hidden; background: #111111; gap: 0; }
+    .svc-hero > * { grid-area: 1 / 1; }
+    .svc-hero img { width: 100%; height: 100%; aspect-ratio: auto; object-fit: cover; filter: brightness(0.5) saturate(0.9); }
+    .svc-hero > div { position: relative; z-index: 2; color: #FFFFFF; text-align: center; max-width: 900px; margin: 0 auto; padding: 0 24px 56px; text-shadow: 0 1px 12px rgba(0, 0, 0, 0.45); }
+    .svc-hero h1 { color: #FFFFFF; font-size: clamp(36px, 4.4vw, 56px); line-height: 1.08; }
+    .svc-hero .lede { color: rgba(255, 255, 255, 0.92); max-width: 36em; margin: 14px auto 0; }
+    .svc-hero .eyebrow { color: #FFFFFF; opacity: 0.9; }
+  }
+  /* SEO Consulting overview page */
+  .band-hero { background: #FFFFFF !important; }
+  header.hero { display: block !important; padding: 40px 0 36px !important; border-bottom: 0 !important; }
+  header.hero .hero-left h1 { font-size: clamp(34px, 4vw, 52px) !important; line-height: 1.1 !important; max-width: 14em; }
+  header.hero .hero-left .eyebrow { display: none; }
+  header.hero .subhead { font-size: 18px !important; color: var(--ink) !important; max-width: 36em; }
+  header.hero .hero-right { border: 0 !important; padding: 0 !important; margin-top: 14px !important; max-width: 36em; }
+  header.hero .framing { font-size: 16px !important; color: var(--ink-soft) !important; }
+  .cards .card { border: 0 !important; background: none !important; box-shadow: none !important; border-radius: 0 !important; }
+  .cards .card .thumb { box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.08); }
+  .cards .card .card-body { padding: 22px 0 0 !important; }
+  .cards .card h2 { font-size: 27px !important; line-height: 1.15 !important; }
+  .cards .card .go-arrow { display: none !important; }
+  .cards .card .desc { font-size: 17px !important; color: var(--ink) !important; }
+  .svc-more section { border-top: 1px solid var(--rule) !important; }
   /* footer (Dec 2026): light grey with link columns, like Aeon */
   footer.sitefoot { display: block; padding: 0; margin: 0; border: 0; max-width: none; width: auto; background: #F4F4F4; color: #5C5C5C; font-family: var(--sans); font-size: 14px; line-height: 1.6; text-align: left; }
   .sitefoot-in { max-width: 1520px; margin: 0 auto; padding: 48px clamp(20px, 5vw, 80px) 32px; display: grid; grid-template-columns: repeat(3, minmax(0, 200px)); gap: 28px 32px; }
@@ -301,10 +338,74 @@
   .js-blur .feat img:not(.is-loaded), .js-blur .art-hero .cover:not(.is-loaded) { filter: blur(24px); transform: scale(1.04); }
   .js-blur .art-hero:not(.no-cover) .cover:not(.is-loaded) { filter: blur(24px) brightness(0.5) saturate(0.9); }
   @media (max-width: 600px) {
-    article > p:not(.pull), article > ul > li, article > ol > li, main.content > p, main.content > ul > li, main.content > ol > li, main.content > .intro > p { font-size: 16px; line-height: 1.65; }
+    article > p:not(.pull), article > ul > li, article > ol > li, main.content > p, main.content > ul > li, main.content > ol > li, main.content > .intro > p { font-size: 17px; line-height: 1.65; }
     article > h2, main.content > h2 { font-size: 21px; }
     article > h3, main.content > h3 { font-size: 18px; }
   }
+  /* SEO notes use the essay layout (Dec 2026): full-width cover with the title on it,
+     a side column on the left (topic, date, length, author), the text on the right,
+     and three more notes at the end. */
+  .art-hero:not(.no-cover) { position: relative; display: grid; grid-template-columns: 1fr; width: 100vw; margin: 0 0 0 calc(50% - 50vw); padding: 0; border: 0; min-height: min(78vh, 720px); align-items: end; overflow: hidden; background: #111111; gap: 0; }
+  .art-hero:not(.no-cover) > * { grid-area: 1 / 1; }
+  .art-hero:not(.no-cover) .cover { width: 100%; height: 100%; aspect-ratio: auto; border-radius: 0; object-fit: cover; margin: 0; filter: brightness(0.5) saturate(0.9); }
+  .art-hero:not(.no-cover) > div { position: relative; z-index: 3; color: #FFFFFF; text-align: center; max-width: 880px; margin: 0 auto; padding: 0 24px 64px; text-shadow: 0 1px 12px rgba(0, 0, 0, 0.45); }
+  .art-hero:not(.no-cover) h1 { color: #FFFFFF; }
+  .art-hero:not(.no-cover) .meta { color: rgba(255, 255, 255, 0.85); }
+  .art-hero:not(.no-cover) .eyebrow { color: #FFFFFF; opacity: 0.9; }
+  .art-hero.no-cover { display: block; padding: 56px 0 32px; border-bottom: 1px solid var(--rule); }
+  .art-hero h1 { font-family: var(--serif); font-weight: 600; letter-spacing: -0.01em; font-size: clamp(32px, 4.4vw, 52px); line-height: 1.1; }
+  .art-hero .meta { font-family: var(--sans); font-size: 15px; }
+  .art-body { max-width: 680px; margin: 0 auto; padding: 56px 0 72px; display: grid; grid-template-columns: minmax(0, 1fr); column-gap: 0; }
+  .art-body > .art-side { order: 10; margin-top: 48px; padding-top: 28px; border-top: 1px solid var(--rule); }
+  .art-side dl { margin: 0; }
+  .art-side dt { font-family: var(--mono); font-size: 11.5px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-soft); margin: 0 0 6px; }
+  .art-side dd { font-family: var(--sans); font-size: 15px; line-height: 1.55; color: var(--ink); margin: 0 0 22px; }
+  .art-side dd a { color: var(--ink); text-decoration: underline; text-decoration-color: #BDBDBD; text-underline-offset: 3px; }
+  .art-side .author-box { position: static; display: flex; flex-direction: column; gap: 12px; margin: 0; padding: 20px 0 0; border: 0; border-top: 1px solid var(--rule); border-radius: 0; background: none; box-shadow: none; }
+  .art-side .author-box .avatar { width: 40px; height: 40px; font-size: 22px; border-radius: 7px; padding-bottom: 3px; }
+  .art-side .author-box p { font-size: 14px; }
+  @media (min-width: 1100px) {
+    .art-hero:not(.no-cover), .art-body { column-gap: clamp(48px, 5vw, 96px); }
+    .art-body { width: min(1180px, 86vw); max-width: none; grid-template-columns: minmax(240px, 300px) minmax(0, 760px); justify-content: space-between; }
+    .art-body > * { grid-column: 2; }
+    .art-body > .art-side { grid-column: 1; grid-row: 1 / span 10; align-self: start; position: sticky; top: 32px; order: 0; margin-top: 4px; padding-top: 0; border-top: 0; }
+    .art-hero.no-cover { width: min(1180px, 86vw); margin: 0 auto; }
+    .art-hero.no-cover > div { width: min(760px, 100%); margin-left: auto; }
+  }
+  @media (max-width: 760px) {
+    .art-hero:not(.no-cover) { min-height: 0; align-items: start; background: none; }
+    .art-hero:not(.no-cover) > * { grid-area: auto; }
+    .art-hero:not(.no-cover) .cover { order: -1; height: auto; aspect-ratio: 16 / 9; filter: none; }
+    .art-hero:not(.no-cover) > div { color: var(--ink); text-align: left; text-shadow: none; max-width: none; margin: 0 clamp(20px, 5vw, 80px); padding: 28px 0 24px; }
+    .art-hero:not(.no-cover) h1 { color: var(--ink); font-size: 28px; line-height: 1.15; }
+    .art-hero:not(.no-cover) .meta { color: var(--ink-soft); }
+    .art-hero:not(.no-cover) .eyebrow { color: var(--ink); opacity: 1; }
+    .art-body { padding-top: 8px; }
+  }
+  /* nav over the cover photo, the same as essays (computer only) */
+  @media (min-width: 761px) {
+    body:has(.art-hero:not(.no-cover)) .navwrap { position: absolute !important; top: 0; left: 0; right: 0; background: transparent !important; box-shadow: none !important; clip-path: none !important; z-index: 60; }
+    body:has(.art-hero:not(.no-cover)) nav.top, body:has(.art-hero:not(.no-cover)) .subnav { background: transparent !important; box-shadow: none !important; border-bottom-color: rgba(255, 255, 255, 0.25) !important; }
+    body:has(.art-hero:not(.no-cover)) nav.top a, body:has(.art-hero:not(.no-cover)) .subnav a { color: #FFFFFF !important; }
+    body:has(.art-hero:not(.no-cover)) nav.top .wg { background: #FFFFFF; color: #111111; }
+    body:has(.art-hero:not(.no-cover)) nav.top .nav-social { border-left-color: rgba(255, 255, 255, 0.45); }
+    body:has(.art-hero:not(.no-cover)) nav.top .nav-links a[aria-current] { border-bottom-color: #FFFFFF !important; }
+    .art-hero:not(.no-cover)::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 200px; background: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0)); z-index: 2; pointer-events: none; }
+    .art-hero:not(.no-cover) { min-height: min(92vh, 880px); }
+    .art-hero:not(.no-cover) h1 { font-size: clamp(40px, 5vw, 64px); line-height: 1.06; }
+  }
+  /* More notes: three more notes at the end, the same cards as Baca juga on essays */
+  .related { width: min(1180px, 100%); margin: 0 auto; border-top: 1px solid #111111; padding: 24px 0 80px; }
+  .related-head { font-family: var(--mono); font-size: 13px; font-weight: 400; letter-spacing: 0.14em; text-transform: uppercase; color: var(--ink); margin: 0 0 28px; }
+  .related-cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 40px 32px; }
+  .r-card { display: flex; flex-direction: column; color: var(--ink); text-decoration: none; }
+  .r-card:hover { text-decoration: none; }
+  .r-card .thumb { display: block; width: 100%; aspect-ratio: 16 / 9; background: #F2F2F2 center / cover no-repeat; box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.08); margin-bottom: 20px; border: 0; }
+  .r-card .r-tag { font-family: var(--mono); font-size: 13px; letter-spacing: 0.02em; color: var(--ink); }
+  .r-card h3 { font-family: var(--serif); font-weight: 600; font-size: 24px; line-height: 1.15; letter-spacing: -0.01em; margin: 8px 0 10px; color: var(--ink); transition: color 0.2s ease; }
+  .r-card p { font-family: var(--sans); font-size: 16px; line-height: 1.5; color: var(--ink); margin: 0; }
+  @media (max-width: 1000px) { .related-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); } .r-card:nth-child(3) { display: none; } }
+  @media (max-width: 640px) { .related-cards { grid-template-columns: 1fr; gap: 36px; } .r-card:nth-child(3) { display: flex; } .r-card h3 { font-size: 22px; } }
 </style>
 </head>
 <body>
@@ -340,6 +441,24 @@
   </header>
 
   <div class="art-body">
+  <aside class="art-side" aria-label="About this note">
+    <dl>
+      <dt>Topic</dt><dd><a href="/notes/">practice notes</a></dd>
+      <dt>Published</dt><dd>July 16, 2026</dd>
+      <dt>Length</dt><dd>3 min read</dd>
+      <dt>Sources</dt><dd><a href="#sources">2 sources</a></dd>
+    </dl>
+    <div class="author-box">
+    <span class="avatar wg-mark" aria-hidden="true">wg</span>
+    <div>
+      <p class="author-label">written by</p>
+      <p><strong>Widi Ginanjar</strong> works on community programs and the applied research around them, mostly on sustainability, and helps a few organisations with SEO. These notes come from that SEO work.</p>
+      <a class="author-link" href="/about.html">About &rarr;</a>
+      <a class="author-link" href="https://linkedin.com/in/widiginanjar" target="_blank" rel="noopener noreferrer" onclick="gtag('event','contact_click',{'method':'linkedin','location':'notes_author_box'});">LinkedIn &rarr;</a>
+    </div>
+  </div>
+
+  </aside>
   <article>
 <p>A friend asked me recently why my portfolio sits at widiginanjar.com instead of something like balieseo.com. Fair question. A domain that matches what people actually type into Google sounds like it should win by default.</p>
 <p>For a while, it did. Google used to treat a domain name as a strong signal on its own. If someone searched "cheap car insurance" and a domain called cheapcarinsurancequotes.com existed, that domain could rank near the top almost automatically, regardless of whether the site behind it was actually any good. People noticed, and started buying up keyword-matching domains purely to exploit that shortcut, often slapping thin, low-effort content behind them. In 2012, Google specifically changed its algorithm to stop rewarding that trick. A domain matching the search term stopped being an automatic advantage.</p>
@@ -355,17 +474,7 @@
 </div>
   </article>
 
-  <div class="author-box">
-    <span class="avatar wg-mark" aria-hidden="true">wg</span>
-    <div>
-      <p class="author-label">written by</p>
-      <p><strong>Widi Ginanjar</strong> works on community programs and the applied research around them, mostly on sustainability, and helps a few organisations with SEO. These notes come from that SEO work.</p>
-      <a class="author-link" href="/about.html">About &rarr;</a>
-      <a class="author-link" href="https://linkedin.com/in/widiginanjar" target="_blank" rel="noopener noreferrer" onclick="gtag('event','contact_click',{'method':'linkedin','location':'notes_author_box'});">LinkedIn &rarr;</a>
-    </div>
-  </div>
-
-<div class="sources">
+<div class="sources" id="sources">
 <h2>Sources</h2>
 <ol>
 <li><a href="https://www.seoexamples.com/p/exact-match-domains-how-emds-still" target="_blank" rel="noopener noreferrer">Exact Match Domains: How EMDs still offer a ranking advantage in 2025</a>, SEO Examples</li>
@@ -377,6 +486,29 @@
     <a class="btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fwidiginanjar.com%2Fnotes%2Fwhy-my-domain-is-my-name.html%3Futm_source%3Dlinkedin%26utm_medium%3Dsocial%26utm_campaign%3Dshare_button" target="_blank" rel="noopener noreferrer" onclick="gtag('event','note_end_click',{'action':'share_linkedin'});">Share on LinkedIn</a>
   </div>
   </div>
+  <section class="related" aria-labelledby="related-title">
+    <h2 class="related-head" id="related-title">More notes</h2>
+    <div class="related-cards">
+      <a class="r-card" href="/notes/what-am-i-actually-selling.html" onclick="gtag('event','note_end_click',{'action':'related'});">
+        <span class="thumb" style="background-image:url(/notes/img/what-am-i-actually-selling.jpg)" aria-hidden="true"></span>
+        <span class="r-tag">practice notes</span>
+        <h3>Anyone Can Be an SEO Specialist Now. So What Am I Actually Selling?</h3>
+        <p>Anyone can list what&#x27;s broken on a page now. Here&#x27;s what that leaves for a human SEO consultant to actually be paid for.</p>
+      </a>
+      <a class="r-card" href="/notes/google-missing-word-serp-snippet.html" onclick="gtag('event','note_end_click',{'action':'related'});">
+        <span class="thumb" style="background-image:url(/notes/img/google-missing-word-serp-snippet.jpg)" aria-hidden="true"></span>
+        <span class="r-tag">practice notes</span>
+        <h3>The Small Grey Text Under a Google Result That Most People Skip</h3>
+        <p>A page ranking #1 was still getting a below-average click rate. The reason was sitting in plain sight, in small grey text most people scroll straight past.</p>
+      </a>
+      <a class="r-card" href="/notes/diy-half-of-seo.html" onclick="gtag('event','note_end_click',{'action':'related'});">
+        <span class="thumb" style="background-image:url(/notes/img/diy-half-of-seo.jpg)" aria-hidden="true"></span>
+        <span class="r-tag">practice notes</span>
+        <h3>You Can DIY Half of This. Here&#x27;s the Half You Can&#x27;t.</h3>
+        <p>AI can spot a missing meta description in seconds. It can&#x27;t tell you which broken thing is actually urgent versus which one just looks urgent.</p>
+      </a>
+    </div>
+  </section>
 </div>
 
 <a class="to-top" href="#" aria-label="Back to top">&uarr; Top</a>
