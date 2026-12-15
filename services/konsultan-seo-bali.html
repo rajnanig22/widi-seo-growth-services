@@ -273,6 +273,19 @@
   .sitefoot .sf-mark { display: inline-flex; align-items: center; gap: 10px; font-family: var(--serif); font-weight: 600; font-size: 17px; color: #111111; text-decoration: none; }
   .sitefoot .wg { display: inline-flex; align-items: center; justify-content: center; width: 26px; height: 26px; background: #111111; color: #FFFFFF; border-radius: 5px; font-family: var(--serif); font-weight: 600; font-size: 15px; line-height: 1; padding-bottom: 2px; box-sizing: border-box; }
   @media (max-width: 600px) { .sitefoot-in { grid-template-columns: 1fr 1fr; padding-top: 40px; } }
+  /* newsletter sign-up in the footer (Buttondown, username widiginanjar), like Aeon */
+  .sitefoot-in { grid-template-columns: repeat(3, minmax(0, 180px)) minmax(260px, 1fr) !important; }
+  .sitefoot .sf-news { max-width: 380px; justify-self: end; width: 100%; }
+  .sitefoot .sf-news-text { font-family: var(--serif); font-size: 18px; line-height: 1.35; color: #111111; margin: 0 0 14px; }
+  .sitefoot .sf-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  .sitefoot .sf-form { display: flex; gap: 8px; }
+  .sitefoot .sf-form input[type="email"] { flex: 1; min-width: 0; font: inherit; font-size: 15px; padding: 11px 12px; border: 1px solid #BDBDBD; border-radius: 0; background: #FFFFFF; color: #111111; }
+  .sitefoot .sf-form input[type="email"]:focus { outline: 2px solid #111111; outline-offset: 1px; border-color: #111111; }
+  .sitefoot .sf-form button { font-family: var(--sans); font-size: 15px; font-weight: 500; padding: 11px 16px; border: 0; border-radius: 0; background: #111111; color: #FFFFFF; cursor: pointer; white-space: nowrap; }
+  .sitefoot .sf-form button:hover { background: #000000; }
+  .sitefoot .sf-news-note { font-size: 12.5px; color: #6B6B6B; margin: 10px 0 0; }
+  @media (max-width: 900px) { .sitefoot-in { grid-template-columns: repeat(3, minmax(0, 1fr)) !important; } .sitefoot .sf-news { grid-column: 1 / -1; justify-self: start; max-width: 460px; } }
+  @media (max-width: 600px) { .sitefoot-in { grid-template-columns: 1fr 1fr !important; } }
   /* Aeon touches (Dec 2026): covers turn black and white on hover, hero photos sharpen from a blur on load */
   @media (hover: hover) {
     .w-card .thumb, .article-card .thumb, .case-card .thumb, .card .thumb, .r-card .thumb { transition: filter 0.35s ease; }
@@ -402,6 +415,17 @@
     <nav class="sf-col" aria-label="Writing"><p class="sf-h">Writing</p><a href="/writing/">Essays</a><a href="/research/">Research</a><a href="/notes/">SEO Notes</a></nav>
     <nav class="sf-col" aria-label="About"><p class="sf-h">About</p><a href="/about.html">About</a><a href="/services/">SEO Consulting</a><a href="/book.html">Book a call</a></nav>
     <nav class="sf-col" aria-label="Contact"><p class="sf-h">Contact</p><a href="mailto:hello@widiginanjar.com" onclick="gtag('event','contact_click',{'method':'email','location':'site_footer'});">Email</a><a href="https://linkedin.com/in/widiginanjar" target="_blank" rel="noopener noreferrer" onclick="gtag('event','contact_click',{'method':'linkedin','location':'site_footer'});">LinkedIn</a><a href="https://www.instagram.com/wdwynson/" target="_blank" rel="noopener noreferrer" onclick="gtag('event','contact_click',{'method':'instagram','location':'site_footer'});">Instagram</a></nav>
+    <div class="sf-news">
+      <p class="sf-h">Newsletter</p>
+      <p class="sf-news-text">New essays and field notes by email, in Bahasa Indonesia.</p>
+      <form class="sf-form" action="https://buttondown.com/api/emails/embed-subscribe/widiginanjar" method="post" target="_blank" onsubmit="gtag('event','newsletter_signup',{'location':'site_footer'});">
+        <label class="sf-label" for="bd-email">Email address</label>
+        <input type="email" name="email" id="bd-email" placeholder="Your email address" autocomplete="email" required>
+        <input type="hidden" name="embed" value="1">
+        <button type="submit">Subscribe <span aria-hidden="true">&rarr;</span></button>
+      </form>
+      <p class="sf-news-note">Sent through Buttondown. Unsubscribe from any email.</p>
+    </div>
     <div class="sf-end"><a class="sf-mark" href="/"><span class="wg" aria-hidden="true">wg</span>Widi Ginanjar</a><span>&copy; 2026</span></div>
   </div>
 </footer>
