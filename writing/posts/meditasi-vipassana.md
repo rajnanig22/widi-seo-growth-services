@@ -8,7 +8,7 @@ question: "Kenapa ikut retreat diam 10 hari, kalau bukan karena stres atau ingin
 republished: true
 title_en: "Meditation Is a Sneaky Trap"
 description_en: "Ten days of silent Vipassana retreat in Bogor, and an answer to people who ask why I went."
-note: "Esai ini pertama terbit di blog lamaku, Tracing Footsteps, pada 28 Juli 2019."
+note: "Esai ini pertama terbit di blog lamaku, Tracing Footsteps, pada 28 Juli 2019. Foto sampul: Kier in Sight Archives, Unsplash."
 image: img/meditasi-cover.jpg
 ---
 
