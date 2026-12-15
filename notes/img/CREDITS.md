@@ -7,6 +7,7 @@ Note covers are free photos from [Unsplash](https://unsplash.com), used under th
 | `15-organizations-paid-traffic-pattern` | https://images.unsplash.com/photo-1551288049-bebda4e38f71 |
 | `ai-overview-domain-vs-name` | https://images.unsplash.com/photo-1516382799247-87df95d790b7 |
 | `being-right-vs-being-responsible-ngo-comms` | https://images.unsplash.com/photo-1529078155058-5d716f45d604 |
+| `dr-5-to-38-zero-paid-links` | https://images.unsplash.com/photo-1637597384611-0c33cef6ec03 |
 | `diy-half-of-seo` | https://images.unsplash.com/photo-1426927308491-6380b6a9936f |
 | `fundraiser-map-peer-sharing-vs-search` | https://images.unsplash.com/photo-1760349748488-bd2a7ef25ea0 |
 | `google-missing-word-serp-snippet` | https://images.unsplash.com/photo-1586769852836-bc069f19e1b6 |
