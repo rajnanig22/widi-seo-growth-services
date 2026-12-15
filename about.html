@@ -325,6 +325,9 @@
     .about-hero { grid-template-columns: minmax(220px, 300px) minmax(0, 760px); column-gap: clamp(40px, 5vw, 96px); justify-content: start; align-items: end; padding: 48px 0 44px; }
     .about-hero .portrait { order: -1; }
     .about-hero h1 { font-size: clamp(40px, 4.6vw, 60px); }
+    /* Keep the short title block level with the middle of the portrait, not stuck to its top. */
+    .about-hero > div { align-self: center; }
+    .about-hero .subtitle { max-width: 36em; }
   }
   @media (min-width: 1100px) {
     .art-body { width: auto; max-width: none; margin: 0; grid-template-columns: minmax(220px, 300px) minmax(0, 760px); column-gap: clamp(40px, 5vw, 96px); justify-content: start; }
@@ -449,7 +452,7 @@
     <div>
       <span class="eyebrow">About</span>
       <h1>Hi, I'm Widi.</h1>
-      <p class="subtitle">Bamboo, villages, data, and the occasional SEO job.</p>
+      <p class="subtitle">Community programs, field research, and the occasional SEO job.</p>
       <p class="meta"><span>Updated December 2026</span></p>
     </div>
     <img class="portrait" src="/img/widi-ginanjar.jpg" alt="Widi Ginanjar" width="900" height="1125">
