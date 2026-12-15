@@ -332,6 +332,32 @@
   .glance dd.contact-icons { display: flex; gap: 18px; align-items: center; margin-top: 8px; }
   .glance dd.contact-icons a { display: inline-flex; color: var(--ink); text-decoration: none; }
   .glance dd.contact-icons a:hover { color: var(--accent); }
+  /* About, tablet and desktop (Dec 2026): the text sits in the same column as the title,
+     the facts stay beside it while scrolling, and the two columns are centred so the page
+     has equal space on both sides. */
+  @media (min-width: 761px) {
+    .about-hero, .art-body { grid-template-columns: minmax(200px, 300px) minmax(0, 760px); column-gap: clamp(40px, 5vw, 96px); justify-content: center; }
+    .art-body { display: grid; width: auto; max-width: none; margin: 0; padding: 48px 0 80px; }
+    .art-body > * { grid-column: 2; }
+    .art-body > .art-side { grid-column: 1; grid-row: 1 / span 10; align-self: start; position: sticky; top: 96px; order: 0; margin-top: 4px; padding-top: 0; border-top: 0; }
+  }
+  /* The "About" label and the title start at the top of the photo. */
+  @media (min-width: 761px) {
+    .about-hero { align-items: start; }
+    .about-hero .eyebrow { display: block; line-height: 1; margin: -1px 0 28px; }
+  }
+  @media (min-width: 761px) and (max-width: 1099px) {
+    .about-hero, .art-body { grid-template-columns: minmax(170px, 230px) minmax(0, 1fr); column-gap: 40px; }
+  }
+  /* From 1100px the columns use the same width and spacing as the essay and research pages. */
+  @media (min-width: 1100px) {
+    .about-hero, .art-body { width: min(1180px, 86vw); margin-left: auto; margin-right: auto; grid-template-columns: minmax(240px, 300px) minmax(0, 760px); justify-content: space-between; column-gap: 48px; }
+  }
+  /* Nav, editorial finish (Dec 2026): menu labels in spaced capitals, like the small labels
+     elsewhere on the site, and no rule under the nav. */
+  nav.top { border-bottom: 0; }
+  nav.top .nav-links a { font-family: var(--mono); font-size: 13px; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase; }
+  @media (max-width: 420px) { nav.top .nav-links { gap: 12px !important; } nav.top .nav-links a { font-size: 11px !important; letter-spacing: 0.06em; } }
 </style>
 </head>
 <body>
