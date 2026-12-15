@@ -511,7 +511,7 @@ INDEX_TEMPLATE = HEAD_COMMON + """
 <meta property="og:title" content="Esai dan Catatan Lapangan | Widi Ginanjar">
 <meta property="og:description" content="Esai pribadi dan catatan lapangan, dalam Bahasa Indonesia.">
 <meta property="og:url" content="%%SITE_URL%%/writing/">
-<meta property="og:image" content="%%SITE_URL%%/og-home.jpg">
+<meta property="og:image" content="%%SITE_URL%%/og-home.jpg?v=2">
 <meta property="og:locale" content="id_ID">
 <meta property="og:site_name" content="Widi Ginanjar">
 <meta name="twitter:card" content="summary_large_image">
@@ -922,7 +922,7 @@ def build_article(post):
     elif image:
         og_image = f"{SITE_URL}/writing/{image}"
     else:
-        og_image = f"{SITE_URL}/og-home.jpg"
+        og_image = f"{SITE_URL}/og-home.jpg?v=2"
     cover_src = og_image[len(SITE_URL):] if image else ""
     cover_block = f'    <img class="cover" src="{cover_src}" alt="" width="1200" height="630">\n' if cover_src else ""
 
