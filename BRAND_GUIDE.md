@@ -47,6 +47,7 @@ Black and white for everything the site draws itself. Colour comes only from pho
 - From 1000px down, the social icons are hidden in the nav (they stay in the footer). On phones "SEO Consulting" shortens to "SEO".
 - No border under the nav. White background, except on pages that open with a full-width photo (homepage, essays and case studies with a cover): from 761px up the nav sits on the photo in white, with a soft dark gradient behind it, like Aeon.
 - Footer: light grey (#F4F4F4) with three link columns (Writing, About, Contact) and the `wg` mark with the name at the bottom.
+- SEO pages (Services, service pages, SEO notes) follow the same layout as essays and research: photo header with the title on it, the side column on the left for notes, More notes at the end, and the call to action as one line under a black rule. Homepage `<title>` is just the name.
 
 ### 2.4 Homepage
 In order, top to bottom:
@@ -72,9 +73,9 @@ In order, top to bottom:
 ## 3. Fonts
 **Website:**
 - Headings and titles: `Newsreader`, 600 for titles and the name, 500 for list titles (SEO notes). Load it without the optical size axis (`family=Newsreader:ital,wght@...`), so large and small titles look like one font.
-- **The rule: titles in Newsreader, everything people read in Inter.**
-- Titles: page and essay titles, card titles, section headings inside long text (h2 600 at 24px, h3 600 at 20px), pull quotes and drop caps.
-- Reading text: `Inter` everywhere, including long essays, research case studies, About, SEO notes and service pages: 400, 17px, line height 1.7 (16px on phones). Also card summaries, intros, side notes, captions and meta lines.
+- **The rule (like Aeon): article text in Newsreader, side notes and short text in Inter.**
+- Newsreader: titles, card titles, section headings (h2 600 at 24px, h3 600 at 20px), pull quotes, drop caps, and the running text of essays, research case studies, About, SEO notes and service pages (400, 18px, line height 1.7; 17px on phones).
+- Inter: side notes (the left column on articles), card summaries, intros under page titles, captions, meta lines, buttons.
 - Labels, nav, tags, dates in lists: `IBM Plex Mono`
 
 **Documents (Word, PowerPoint, PDF): use safe Office-installed fonts instead:**
