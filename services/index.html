@@ -502,7 +502,9 @@
      Every section: heading on the left, content on the right, like the article side column. */
   .hero-right .subhead { margin: 0 0 12px; }
   @media (min-width: 1000px) {
-    body header.hero { display: grid !important; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); column-gap: 64px; align-items: end; padding: 56px 0 48px !important; }
+    body header.hero { display: grid !important; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); column-gap: 64px; align-items: start; padding: 48px 0 56px !important; }
+    body header.hero .hero-right { padding-top: 10px !important; }
+    body header.hero .hero-right .subhead { font-size: 18px !important; line-height: 1.55; }
     body header.hero .hero-left h1 { margin: 0 !important; }
     body header.hero .hero-right { margin: 0 !important; max-width: none; }
   }
