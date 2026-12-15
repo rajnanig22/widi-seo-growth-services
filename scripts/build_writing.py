@@ -465,7 +465,7 @@ ARTICLE_TEMPLATE = HEAD_COMMON + """
 %%CONTENT%%
   </article>
 %%NOTE_BLOCK%%
-  <p class="author-line">Widi Ginanjar bekerja di community programs dan applied research, terutama isu sustainability. Kini ia part-time di Bamboo Village Trust. <a href="/about.html">Tentang saya <span aria-hidden="true">&rarr;</span></a></p>
+  <p class="author-line">Widi Ginanjar bekerja di community programs dan applied research, terutama isu sustainability. Kini ia bekerja part-time di Bamboo Village Trust. <a href="/about.html">Tentang saya <span aria-hidden="true">&rarr;</span></a></p>
   <p class="reply-line">Punya cerita serupa, atau pendapat lain? Kirim lewat <a href="mailto:hello@widiginanjar.com?subject=%%REPLY_SUBJECT%%" onclick="gtag('event','essay_end_click',{'action':'reply_email'});">email</a> atau <a href="https://ig.me/m/wdwynson" target="_blank" rel="noopener noreferrer" onclick="gtag('event','essay_end_click',{'action':'reply_instagram'});">DM Instagram</a>.</p>
   <div class="end-actions">
     <a class="btn btn-primary" href="/writing/" onclick="gtag('event','essay_end_click',{'action':'more_essays'});">Baca esai lainnya <span aria-hidden="true">&rarr;</span></a>
