@@ -6,7 +6,7 @@ Guidance for Claude Code when working in this repository.
 
 The source for **widiginanjar.com**: a static personal site served by GitHub Pages (custom domain in `CNAME`). No framework, no CMS, no JavaScript build step. Plain HTML and CSS, plus Python scripts that turn Markdown into pages.
 
-- `/` homepage: name, newest essays (filled in automatically), a small strip linking to SEO consulting, and the 3 newest SEO notes (filled in automatically)
+- `/` homepage: the newest essay as a full-width hero, the next six as cards (all filled in automatically), then SEO consulting and the 3 newest SEO notes (filled in automatically)
 - `/writing/` Essays: field notes and essays, **in Bahasa Indonesia**
 - `/services/` SEO Consulting, **in English** (one exception: `/services/konsultan-seo-bali.html`, in Bahasa Indonesia, for local search in Bali)
 - `/notes/` SEO Notes, part of SEO Consulting, in English
@@ -15,7 +15,7 @@ The source for **widiginanjar.com**: a static personal site served by GitHub Pag
 
 | Source | Script | Output |
 |---|---|---|
-| `writing/posts/*.md` | `scripts/build_writing.py` | `writing/*.html`, `writing/index.html`, the cards between the `WRITING:START` and `WRITING:END` markers in `index.html` |
+| `writing/posts/*.md` | `scripts/build_writing.py` | `writing/*.html`, `writing/index.html`, the hero and cards between the `WRITING:START` and `WRITING:END` markers in `index.html` |
 | `notes/posts/*.md` | `scripts/build_notes.py` | `notes/*.html`, `notes/index.html`, the list between the `NOTES:START` and `NOTES:END` markers in `index.html` |
 | all of the above + static pages | `scripts/build_site_index.py` | `sitemap.xml`, `llms.txt` |
 | `notes/posts/*.md` without a cover | `scripts/make_note_covers.py` (fallback, run by hand, needs Playwright) | `notes/img/<slug>.jpg`, 1200x630 typographic cover |
@@ -43,7 +43,7 @@ python3 scripts/check_site.py   # same checks as on pull requests
 - **Brand:** colours (black and white, colour only from photos), fonts (Newsreader, Inter, IBM Plex Mono), the `wg` mark, and design guardrails are in `BRAND_GUIDE.md`. Follow its "avoid the AI look" rules: no icon-in-circle, no drop shadow on every card, no decorative accent bars.
 - **Mobile first:** check every layout change at 360px and 390px wide with no horizontal scroll.
 - **Note covers:** free Unsplash photos, 1200x630, in `notes/img/<slug>.jpg`, each listed in `notes/img/CREDITS.md`. No clear faces or brand logos.
-- **Images:** essay photos go in `writing/img/`, 4:5 crop around 900px wide, under about 300 KB. Covers for cards and link previews are 1200x630.
+- **Images:** essay photos go in `writing/img/`, 4:5 crop around 900px wide, under about 300 KB. Covers for cards, the homepage hero and link previews are 1200x630: a real photo or a black and white illustration, never an icon graphic.
 - **SEO notes** follow `writing_guide.md`, including its six official tags.
 - **Privacy:** don't name people from fieldwork without their consent. Never commit client data or credentials. API keys go in repository secrets.
 
@@ -65,7 +65,8 @@ republished: true     # optional, essay first published elsewhere: date shows as
 republished_date: 2026-12-11  # optional, with republished: orders the essay (lists, homepage, RSS) by when it came back here
 title_en: "..."       # optional, English title (llms.txt and search data only)
 description_en: "..." # optional, English summary for the homepage card and llms.txt
-question: "..."       # optional, guiding question in Indonesian, shown on essay cards
+question: "..."       # optional, guiding question in Indonesian, shown on essay cards and under the homepage hero title
+hero_text: below      # optional, title under the cover (not on it) when this essay leads the homepage and its cover is too light for white text
 note: "..."            # optional footer line
 ---
 ```
