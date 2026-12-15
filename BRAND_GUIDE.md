@@ -49,14 +49,14 @@ Black and white for everything the site draws itself. Colour comes only from pho
 
 ### 2.4 Homepage
 In order, top to bottom:
-1. **Hero: the newest essay.** Its cover photo, edge to edge across the whole window (the same as the research case studies), with the essay label, the Indonesian title (large, white, Newsreader 700), and its guiding question over a soft dark gradient at the bottom. If a cover is too light for white text, the title goes under the photo instead.
+1. **Hero: the newest essay.** Its cover photo, edge to edge across the whole window (the same as the research case studies), with the essay label, the Indonesian title (white, Newsreader 600, up to 46px), and its guiding question over a soft dark gradient at the bottom. If a cover is too light for white text, the title goes under the photo instead.
 2. **Six more essays** in a grid of three columns (one column on phones): cover, label, title, one-line English summary, reading time and language. Then "All essays" at the bottom right.
 3. **SEO consulting and SEO notes** under a thin black rule, in two columns: the one-sentence offer with its link on the left, the three newest notes on the right. No boxes.
 4. Black footer.
 
 ### 2.5 Essay cards (the Aeon proportions)
 - The cards line up with the nav: the same page margins as every other page (the `wrap`, at most 1520px, side padding 20 to 80px), so the `wg` mark never moves between pages. 3 columns, 32px between columns, 56px between rows.
-- Cover 16:9, square corners, no border, no shadow.
+- Cover 16:9, square corners, no shadow. A hairline inner edge (black at 8%) so white illustrations don't melt into the page.
 - Label (IBM Plex Mono, 13px, sentence case, black), title (Newsreader 600, about 27px), summary (Inter 17px, black), then reading time and language (Inter 16px, `Abu`). The publish date lives on the essay page and the Essays page, not on the card.
 
 ### 2.6 Covers and photos
@@ -66,7 +66,7 @@ In order, top to bottom:
 
 ## 3. Fonts
 **Website:**
-- Headings and titles: `Newsreader` (400 for large display, 600 for card titles and the name)
+- Headings and titles: `Newsreader`, 600 for titles and the name, 500 for list titles (SEO notes). Load it without the optical size axis (`family=Newsreader:ital,wght@...`), so large and small titles look like one font.
 - Body: `Inter`
 - Labels, nav, tags, dates in lists: `IBM Plex Mono`
 
