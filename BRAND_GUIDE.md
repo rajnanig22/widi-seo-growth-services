@@ -67,8 +67,9 @@ In order, top to bottom:
 ## 3. Fonts
 **Website:**
 - Headings and titles: `Newsreader`, 600 for titles and the name, 500 for list titles (SEO notes). Load it without the optical size axis (`family=Newsreader:ital,wght@...`), so large and small titles look like one font.
-- Long reading text (essays, research case studies, About, SEO notes, service pages): `Newsreader` 400, 18px, line height 1.7 (17px on phones). Section headings in the same text: `Newsreader` 600, 24px for h2 and 20px for h3.
-- Everything short and functional: `Inter` (card summaries, intros under page titles, buttons, captions, meta lines).
+- **The rule: titles in Newsreader, everything people read in Inter.**
+- Titles: page and essay titles, card titles, section headings inside long text (h2 600 at 24px, h3 600 at 20px), pull quotes and drop caps.
+- Reading text: `Inter` everywhere, including long essays, research case studies, About, SEO notes and service pages: 400, 17px, line height 1.7 (16px on phones). Also card summaries, intros, side notes, captions and meta lines.
 - Labels, nav, tags, dates in lists: `IBM Plex Mono`
 
 **Documents (Word, PowerPoint, PDF): use safe Office-installed fonts instead:**
