@@ -258,7 +258,7 @@
   article strong, main.content strong { font-weight: 600; }
   article p:has(> img) em { font-family: var(--sans); }
   /* footer (Dec 2026): light grey with link columns, like Aeon */
-  .sitefoot { background: #F4F4F4; color: #5C5C5C; font-family: var(--sans); font-size: 14px; line-height: 1.6; }
+  footer.sitefoot { display: block; padding: 0; margin: 0; border: 0; max-width: none; width: auto; background: #F4F4F4; color: #5C5C5C; font-family: var(--sans); font-size: 14px; line-height: 1.6; text-align: left; }
   .sitefoot-in { max-width: 1520px; margin: 0 auto; padding: 48px clamp(20px, 5vw, 80px) 32px; display: grid; grid-template-columns: repeat(3, minmax(0, 200px)); gap: 28px 32px; }
   .sitefoot .sf-col { display: flex; flex-direction: column; align-items: flex-start; }
   .sitefoot .sf-h { font-family: var(--mono); font-size: 11.5px; letter-spacing: 0.14em; text-transform: uppercase; color: #111111; margin: 0 0 12px; }
@@ -407,7 +407,7 @@
   <div class="sitefoot-in">
     <nav class="sf-col" aria-label="Writing"><p class="sf-h">Writing</p><a href="/writing/">Essays</a><a href="/research/">Research</a><a href="/notes/">SEO Notes</a></nav>
     <nav class="sf-col" aria-label="About"><p class="sf-h">About</p><a href="/about.html">About</a><a href="/services/">SEO Consulting</a><a href="/book.html">Book a call</a></nav>
-    <nav class="sf-col" aria-label="Contact"><p class="sf-h">Contact</p><a href="mailto:hello@widiginanjar.com" onclick="gtag('event','contact_click',{'method':'email','location':'site_footer'});">Email</a><a href="https://linkedin.com/in/widiginanjar" target="_blank" rel="noopener noreferrer" onclick="gtag('event','contact_click',{'method':'linkedin','location':'site_footer'});">LinkedIn</a><a href="https://www.instagram.com/wdwynson/" target="_blank" rel="noopener noreferrer" onclick="gtag('event','contact_click',{'method':'instagram','location':'site_footer'});">Instagram</a><a href="/writing/feed.xml">RSS</a></nav>
+    <nav class="sf-col" aria-label="Contact"><p class="sf-h">Contact</p><a href="mailto:hello@widiginanjar.com" onclick="gtag('event','contact_click',{'method':'email','location':'site_footer'});">Email</a><a href="https://linkedin.com/in/widiginanjar" target="_blank" rel="noopener noreferrer" onclick="gtag('event','contact_click',{'method':'linkedin','location':'site_footer'});">LinkedIn</a><a href="https://www.instagram.com/wdwynson/" target="_blank" rel="noopener noreferrer" onclick="gtag('event','contact_click',{'method':'instagram','location':'site_footer'});">Instagram</a></nav>
     <div class="sf-end"><a class="sf-mark" href="/"><span class="wg" aria-hidden="true">wg</span>Widi Ginanjar</a><span>&copy; 2026</span></div>
   </div>
 </footer>
