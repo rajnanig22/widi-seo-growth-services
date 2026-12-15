@@ -332,6 +332,18 @@
   .glance dd.contact-icons { display: flex; gap: 18px; align-items: center; margin-top: 8px; }
   .glance dd.contact-icons a { display: inline-flex; color: var(--ink); text-decoration: none; }
   .glance dd.contact-icons a:hover { color: var(--accent); }
+  /* About, tablet and desktop (Dec 2026): the text sits in the same column as the title,
+     the facts stay beside it while scrolling, and the two columns are centred so the page
+     has equal space on both sides. */
+  @media (min-width: 761px) {
+    .about-hero, .art-body { grid-template-columns: minmax(200px, 300px) minmax(0, 760px); column-gap: clamp(40px, 5vw, 96px); justify-content: center; }
+    .art-body { display: grid; width: auto; max-width: none; margin: 0; padding: 48px 0 80px; }
+    .art-body > * { grid-column: 2; }
+    .art-body > .art-side { grid-column: 1; grid-row: 1 / span 10; align-self: start; position: sticky; top: 96px; order: 0; margin-top: 4px; padding-top: 0; border-top: 0; }
+  }
+  @media (min-width: 761px) and (max-width: 1099px) {
+    .about-hero, .art-body { grid-template-columns: minmax(170px, 230px) minmax(0, 1fr); column-gap: 40px; }
+  }
 </style>
 </head>
 <body>
