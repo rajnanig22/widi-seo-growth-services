@@ -189,7 +189,7 @@ Header row `Abu muda` background with bold `Hitam` text. Alternate `Putih` and `
 ## 8. Where this has been applied so far
 - Website (widiginanjar.com): source of truth for the palette, web fonts, and canonical contact info
 - Homepage, two-door version (Oct 2026): name headline, Writing door with own field photo, SEO door with a small search-result illustration, newest essays fill in automatically. SEO content lives at /services/
-- Link preview image (og-home.jpg): name large, short label, one field photo. No domain text inside the image, no small details that vanish at chat size
+- Link preview images (Dec 2026), one system for all: 1200x630, white left side with the `wg` mark and name at the top, a short IBM Plex Mono label and a large Newsreader title at the bottom, one colour photo on the right (540px wide). Files: og-home.jpg (homepage, essays without a cover), og-writing.jpg, og-notes.jpg, og-services.jpg (also Book), research/img/og-research.jpg. No tagline, no domain text inside the image, no small details that vanish at chat size. Pages with their own cover (essays, notes, research, service pages) use that cover
 - CV / cover letters (docx): Cambria + Calibri, ink/accent colors only, no dark sections
 - Cothink proposal deck (pptx): full palette including dark-mode extension, Cambria + Calibri
 - Cothink proposal & quotation (docx): Cambria + Calibri, ink/accent/accent-soft only, canonical contact block on cover and closing, source of the §7 toolkit
