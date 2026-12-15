@@ -59,6 +59,10 @@ In order, top to bottom:
 - Cover 16:9, square corners, no shadow. A hairline inner edge (black at 8%) so white illustrations don't melt into the page.
 - Label (IBM Plex Mono, 13px, sentence case, black), title (Newsreader 600, about 27px), summary (Inter 17px, black), then reading time and language (Inter 16px, `Abu`). The publish date lives on the essay page and the Essays page, not on the card.
 
+- On hover (computer only), a card's cover turns black and white and its title fades to grey. Same on the Essays, Research, Notes and Services lists.
+- Hero photos (homepage and case studies) start blurred and sharpen once loaded, unless the reader asked for reduced motion.
+- Every essay ends with **Baca juga**: three more essays, same tag first, in the same card style.
+
 ### 2.6 Covers and photos
 - Essay covers: 1200x630, landscape, saved in `writing/img/`. A real photo is best. A black and white illustration is fine. An icon graphic (little people, chart icons, coloured symbols) is not.
 - For the hero, the bottom middle of the cover should be calm enough to carry a white title.

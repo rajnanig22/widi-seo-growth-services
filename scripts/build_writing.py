@@ -355,11 +355,32 @@ ARTICLE_TEMPLATE = HEAD_COMMON + """
   article > h3, main.content > h3 { font-family: var(--serif); font-weight: 600; font-size: 20px; line-height: 1.3; }
   article strong, main.content strong { font-weight: 600; }
   article p:has(> img) em { font-family: var(--sans); }
+  /* Aeon touches (Dec 2026): covers turn black and white on hover, hero photos sharpen from a blur on load */
+  @media (hover: hover) {
+    .w-card .thumb, .article-card .thumb, .case-card .thumb, .card .thumb, .r-card .thumb { transition: filter 0.35s ease; }
+    html .w-card:hover .thumb, html .article-card:hover .thumb, html .case-card:hover .thumb, html .card:hover .thumb, html .r-card:hover .thumb { filter: grayscale(1) contrast(1.08); }
+    html .w-card:hover h3, html .r-card:hover h3, html .article-card:hover h2, html .case-card:hover h2, html .card:hover h2 { color: #6B6B6B; text-decoration: none; }
+  }
+  .feat img, .art-hero .cover { transition: filter 0.9s ease, transform 0.9s ease; }
+  .js-blur .feat img:not(.is-loaded), .js-blur .art-hero .cover:not(.is-loaded) { filter: blur(24px); transform: scale(1.04); }
+  .js-blur .art-hero:not(.no-cover) .cover:not(.is-loaded) { filter: blur(24px) brightness(0.5) saturate(0.9); }
   @media (max-width: 600px) {
     article > p:not(.pull), article > ul > li, article > ol > li, main.content > p, main.content > ul > li, main.content > ol > li, main.content > .intro > p { font-size: 16px; line-height: 1.65; }
     article > h2, main.content > h2 { font-size: 21px; }
     article > h3, main.content > h3 { font-size: 18px; }
   }
+  /* Baca juga: three more essays at the end of every essay, the same cards as the homepage */
+  .related { width: min(1180px, 100%); margin: 0 auto; border-top: 1px solid #111111; padding: 24px 0 80px; }
+  .related-head { font-family: var(--mono); font-size: 13px; font-weight: 400; letter-spacing: 0.14em; text-transform: uppercase; color: var(--ink); margin: 0 0 28px; }
+  .related-cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 40px 32px; }
+  .r-card { display: flex; flex-direction: column; color: var(--ink); text-decoration: none; }
+  .r-card:hover { text-decoration: none; }
+  .r-card .thumb { display: block; width: 100%; aspect-ratio: 16 / 9; background: #F2F2F2 center / cover no-repeat; box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.08); margin-bottom: 20px; }
+  .r-card .r-tag { font-family: var(--mono); font-size: 13px; letter-spacing: 0.02em; color: var(--ink); }
+  .r-card h3 { font-family: var(--serif); font-weight: 600; font-size: 24px; line-height: 1.15; letter-spacing: -0.01em; margin: 8px 0 10px; color: var(--ink); transition: color 0.2s ease; }
+  .r-card p { font-family: var(--sans); font-size: 16px; line-height: 1.5; color: var(--ink); margin: 0; }
+  @media (max-width: 1000px) { .related-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); } .r-card:nth-child(3) { display: none; } }
+  @media (max-width: 640px) { .related-cards { grid-template-columns: 1fr; gap: 36px; } .r-card:nth-child(3) { display: flex; } .r-card h3 { font-size: 22px; } }
 </style>
 </head>
 <body>
@@ -386,7 +407,7 @@ ARTICLE_TEMPLATE = HEAD_COMMON + """
     <a class="btn" href="%%WA_SHARE%%" target="_blank" rel="noopener noreferrer" onclick="gtag('event','essay_end_click',{'action':'share_whatsapp'});">Bagikan ke WhatsApp</a>
   </div>
   </div>
-</div>
+%%RELATED%%</div>
 
 <a class="to-top" href="#" aria-label="Kembali ke atas">&uarr; Ke atas</a>
 <script>
@@ -402,6 +423,19 @@ ARTICLE_TEMPLATE = HEAD_COMMON + """
 </script>
 
 %%FOOTER%%
+<script>
+  /* hero photo: start blurred, sharpen once loaded (skipped for reduced motion) */
+  (function () {
+    if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    var imgs = document.querySelectorAll('.feat img, .art-hero .cover');
+    if (!imgs.length) return;
+    document.documentElement.classList.add('js-blur');
+    imgs.forEach(function (i) {
+      function done() { i.classList.add('is-loaded'); }
+      if (i.complete && i.naturalWidth) done(); else { i.addEventListener('load', done); i.addEventListener('error', done); }
+    });
+  })();
+</script>
 </body>
 </html>
 """
@@ -575,6 +609,15 @@ INDEX_TEMPLATE = HEAD_COMMON + """
   article > h3, main.content > h3 { font-family: var(--serif); font-weight: 600; font-size: 20px; line-height: 1.3; }
   article strong, main.content strong { font-weight: 600; }
   article p:has(> img) em { font-family: var(--sans); }
+  /* Aeon touches (Dec 2026): covers turn black and white on hover, hero photos sharpen from a blur on load */
+  @media (hover: hover) {
+    .w-card .thumb, .article-card .thumb, .case-card .thumb, .card .thumb, .r-card .thumb { transition: filter 0.35s ease; }
+    html .w-card:hover .thumb, html .article-card:hover .thumb, html .case-card:hover .thumb, html .card:hover .thumb, html .r-card:hover .thumb { filter: grayscale(1) contrast(1.08); }
+    html .w-card:hover h3, html .r-card:hover h3, html .article-card:hover h2, html .case-card:hover h2, html .card:hover h2 { color: #6B6B6B; text-decoration: none; }
+  }
+  .feat img, .art-hero .cover { transition: filter 0.9s ease, transform 0.9s ease; }
+  .js-blur .feat img:not(.is-loaded), .js-blur .art-hero .cover:not(.is-loaded) { filter: blur(24px); transform: scale(1.04); }
+  .js-blur .art-hero:not(.no-cover) .cover:not(.is-loaded) { filter: blur(24px) brightness(0.5) saturate(0.9); }
   @media (max-width: 600px) {
     article > p:not(.pull), article > ul > li, article > ol > li, main.content > p, main.content > ul > li, main.content > ol > li, main.content > .intro > p { font-size: 16px; line-height: 1.65; }
     article > h2, main.content > h2 { font-size: 21px; }
@@ -624,6 +667,19 @@ INDEX_TEMPLATE = HEAD_COMMON + """
 </script>
 
 %%FOOTER%%
+<script>
+  /* hero photo: start blurred, sharpen once loaded (skipped for reduced motion) */
+  (function () {
+    if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    var imgs = document.querySelectorAll('.feat img, .art-hero .cover');
+    if (!imgs.length) return;
+    document.documentElement.classList.add('js-blur');
+    imgs.forEach(function (i) {
+      function done() { i.classList.add('is-loaded'); }
+      if (i.complete && i.naturalWidth) done(); else { i.addEventListener('load', done); i.addEventListener('error', done); }
+    });
+  })();
+</script>
 </body>
 </html>
 """
@@ -698,6 +754,39 @@ def reading_time(text):
     """About 200 words per minute, minimum 1 minute."""
     words = re.findall(r"\w+", text)
     return f"{max(1, math.ceil(len(words) / 200))} menit baca"
+
+
+ALL_POSTS = []
+
+RELATED_CARD_TEMPLATE = """      <a class="r-card" href="/writing/%%SLUG%%.html" onclick="gtag('event','essay_end_click',{'action':'related'});">
+        %%THUMB%%
+        <span class="r-tag">%%TAG_LABEL%%</span>
+        <h3 lang="id">%%TITLE%%</h3>
+        <p lang="id">%%TEXT%%</p>
+      </a>"""
+
+
+def related_html(post, count=3):
+    """'Baca juga' at the end of an essay: essays with the same tag first, then the newest others."""
+    others = [p for p in ALL_POSTS if p["slug"] != post["slug"]]
+    if not others:
+        return ""
+    tag = str(post.get("tag", ""))
+    picked = [p for p in others if str(p.get("tag", "")) == tag][:count]
+    picked += [p for p in others if p not in picked][:count - len(picked)]
+    cards = []
+    for p in picked:
+        t = str(p.get("tag", "tulisan"))
+        cards.append(fill(RELATED_CARD_TEMPLATE, {
+            "SLUG": p["slug"],
+            "THUMB": thumb_html(p),
+            "TAG_LABEL": html.escape(t[:1].upper() + t[1:]),
+            "TITLE": html.escape(str(p.get("title", "")), quote=True),
+            "TEXT": html.escape(str(p.get("question") or p.get("description", "")), quote=True),
+        }))
+    return ('  <section class="related" aria-labelledby="related-title">\n'
+            '    <h2 class="related-head" id="related-title">Baca juga</h2>\n'
+            '    <div class="related-cards">\n' + "\n".join(cards) + '\n    </div>\n  </section>\n')
 
 
 def build_article(post):
@@ -790,6 +879,7 @@ def build_article(post):
         "FOOTER": FOOTER,
         "COVER_BLOCK": cover_block,
         "HERO_CLASS": "" if cover_block else " no-cover",
+        "RELATED": related_html(post),
     })
     out_path = os.path.join(OUTPUT_DIR, f"{slug}.html")
     with open(out_path, "w", encoding="utf-8") as f:
@@ -946,6 +1036,7 @@ def main():
     if not posts:
         print("No posts found in writing/posts/, nothing to build.")
         return
+    ALL_POSTS[:] = posts
     for post in posts:
         build_article(post)
     build_index(posts)
