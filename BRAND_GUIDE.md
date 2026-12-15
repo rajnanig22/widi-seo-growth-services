@@ -189,7 +189,7 @@ Header row `Abu muda` background with bold `Hitam` text. Alternate `Putih` and `
 ## 8. Where this has been applied so far
 - Website (widiginanjar.com): source of truth for the palette, web fonts, and canonical contact info
 - Homepage, two-door version (Oct 2026): name headline, Writing door with own field photo, SEO door with a small search-result illustration, newest essays fill in automatically. SEO content lives at /services/
-- Link preview image (og-home.jpg): name large, short label, one field photo. No domain text inside the image, no small details that vanish at chat size
+- Link preview image (og-home.jpg, Dec 2026): the lowercase `wg` mark in white Newsreader, centred on solid #111, nothing else (like Aeon's own preview). The app shows the page title, description and domain under it. Used by the homepage, Book, Essays, SEO Notes, SEO Consulting, Research, and essays without a cover. Essays, notes, research and service pages with their own cover use that cover
 - CV / cover letters (docx): Cambria + Calibri, ink/accent colors only, no dark sections
 - Cothink proposal deck (pptx): full palette including dark-mode extension, Cambria + Calibri
 - Cothink proposal & quotation (docx): Cambria + Calibri, ink/accent/accent-soft only, canonical contact block on cover and closing, source of the §7 toolkit
