@@ -40,7 +40,7 @@ python3 scripts/check_site.py   # same checks as on pull requests
 - **Never use em dashes or double hyphens** in visible text, copy, or commit messages. Use periods, commas, colons, or parentheses.
 - **Never overstate roles or claims.** Describe what Widi does, not titles. Every sentence on the site must be true today. See `BRAND_GUIDE.md` section 0.
 - **Language:** site frame, services, and notes in English. Essays in Bahasa Indonesia; keep their titles in Indonesian everywhere.
-- **Brand:** colors, fonts (IBM Plex Serif, Sans, Mono), and design guardrails are in `BRAND_GUIDE.md`. Follow its "avoid the AI look" rules: no icon-in-circle, no drop shadow on every card, no decorative accent bars.
+- **Brand:** colours (black and white, colour only from photos), fonts (Newsreader, Inter, IBM Plex Mono), the `wg` mark, and design guardrails are in `BRAND_GUIDE.md`. Follow its "avoid the AI look" rules: no icon-in-circle, no drop shadow on every card, no decorative accent bars.
 - **Mobile first:** check every layout change at 360px and 390px wide with no horizontal scroll.
 - **Note covers:** free Unsplash photos, 1200x630, in `notes/img/<slug>.jpg`, each listed in `notes/img/CREDITS.md`. No clear faces or brand logos.
 - **Images:** essay photos go in `writing/img/`, 4:5 crop around 900px wide, under about 300 KB. Covers for cards and link previews are 1200x630.
