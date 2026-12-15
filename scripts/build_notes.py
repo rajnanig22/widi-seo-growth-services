@@ -90,8 +90,9 @@ ARTICLE_TEMPLATE = """<!DOCTYPE html>
   "headline": {title_json},
   "author": {{
     "@type": "Person",
+    "@id": "https://widiginanjar.com/#person",
     "name": "Widi Ginanjar",
-    "url": "https://widiginanjar.com",
+    "url": "https://widiginanjar.com/about.html",
     "sameAs": ["https://linkedin.com/in/widiginanjar"],
     "jobTitle": "SEO & Growth Consultant"
   }},
