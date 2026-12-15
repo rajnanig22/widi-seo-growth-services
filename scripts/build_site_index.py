@@ -34,6 +34,7 @@ STATIC_PAGES = [
     ("/research/bambu-tabah-tabanan.html", "0.7", "yearly"),
     ("/research/garut-housing-market-study.html", "0.7", "yearly"),
     ("/research/bamboo-value-chain-bali-west-java.html", "0.7", "yearly"),
+    ("/research/village-waste-handover-framework.html", "0.7", "yearly"),
     ("/book.html", "0.6", "yearly"),
 ]
 
@@ -181,6 +182,7 @@ def build_llms(essays, notes):
 
     parts.append(line("Housing market survey for bamboo-frame homes in Garut", f"{SITE_URL}/research/garut-housing-market-study.html", "Survey coordination, data checks, conjoint analysis and reporting for the Bambu Baru consortium."))
     parts.append(line("Bamboo value chain study in Bali and West Java", f"{SITE_URL}/research/bamboo-value-chain-bali-west-java.html", "Data synthesis, a safeguards assessment and a bamboo supply model for a regional value chain study."))
+    parts.append(line("Handover and monitoring for village waste services in Bali", f"{SITE_URL}/research/village-waste-handover-framework.html", "Measurable handover criteria and field monitoring and evaluation after handover, for Delterra's Rethinking Recycling program."))
 
     parts.append("\n## Notes (technical write-ups and case studies)\n")
     parts.append(line("Notes index", f"{SITE_URL}/notes/", "Full archive of write-ups on SEO, growth, and AI search."))
