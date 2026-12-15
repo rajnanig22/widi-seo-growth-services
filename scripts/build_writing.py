@@ -347,6 +347,16 @@ ARTICLE_TEMPLATE = HEAD_COMMON + """
   @media (max-width: 420px) { nav.top .nav-home, nav.top .nav-h1 a { font-size: 15px !important; gap: 8px; } nav.top .wg { width: 24px; height: 24px; font-size: 14px; } }
   @media (max-width: 420px) { nav.top .nav-links { flex-wrap: nowrap !important; gap: 10px !important; } nav.top .nav-links a { letter-spacing: 0.03em !important; white-space: nowrap; } }
   @media (max-width: 374px) { nav.top .nav-home .wg + *, nav.top .nav-name { display: none; } }
+  /* bigger nav on computers (Dec 2026): the nav no longer looks lost over full-width photos */
+  @media (min-width: 1001px) {
+    nav.top { padding-top: 26px !important; padding-bottom: 26px !important; }
+    nav.top .nav-home, nav.top .nav-h1 a { font-size: 23px !important; gap: 12px !important; }
+    nav.top .wg { width: 34px; height: 34px; font-size: 19px; border-radius: 6px; }
+    nav.top .nav-links { gap: 32px !important; }
+    nav.top .nav-links a { font-size: 14.5px !important; letter-spacing: 0.14em !important; }
+    nav.top .nav-social { gap: 18px; padding-left: 28px; height: 20px; }
+    nav.top .nav-social svg { width: 19px; height: 19px; }
+  }
   /* type system (Dec 2026, BRAND_GUIDE.md section 3): article text in Newsreader like Aeon, side notes and short text in Inter */
   article > p:not(.pull), article > ul > li, article > ol > li, article > blockquote p, main.content > p, main.content > ul > li, main.content > ol > li, main.content > .intro > p { font-family: var(--serif); font-weight: 400; font-size: 18px; line-height: 1.7; color: #111111; }
   article > h2, main.content > h2 { font-family: var(--serif); font-weight: 600; font-size: 24px; line-height: 1.25; letter-spacing: -0.005em; }
@@ -403,6 +413,10 @@ ARTICLE_TEMPLATE = HEAD_COMMON + """
   .r-card p { font-family: var(--sans); font-size: 16px; line-height: 1.5; color: var(--ink); margin: 0; }
   @media (max-width: 1000px) { .related-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); } .r-card:nth-child(3) { display: none; } }
   @media (max-width: 640px) { .related-cards { grid-template-columns: 1fr; gap: 36px; } .r-card:nth-child(3) { display: flex; } .r-card h3 { font-size: 22px; } }
+  /* reply line at the end of an essay: readers answer by email or Instagram instead of a comment box */
+  .reply-line { font-family: var(--serif); font-size: 20px; line-height: 1.45; color: var(--ink); margin: 40px 0 0; padding-top: 28px; border-top: 1px solid var(--rule); }
+  .reply-line a { color: var(--ink); text-decoration: underline; text-underline-offset: 4px; }
+  .reply-line + .end-actions { margin-top: 24px; padding-top: 0; border-top: 0; }
 </style>
 </head>
 <body>
@@ -424,6 +438,7 @@ ARTICLE_TEMPLATE = HEAD_COMMON + """
 %%CONTENT%%
   </article>
 %%NOTE_BLOCK%%
+  <p class="reply-line">Punya cerita serupa, atau pendapat lain? Kirim lewat <a href="mailto:hello@widiginanjar.com?subject=%%REPLY_SUBJECT%%" onclick="gtag('event','essay_end_click',{'action':'reply_email'});">email</a> atau <a href="https://ig.me/m/wdwynson" target="_blank" rel="noopener noreferrer" onclick="gtag('event','essay_end_click',{'action':'reply_instagram'});">DM Instagram</a>.</p>
   <div class="end-actions">
     <a class="btn btn-primary" href="/writing/" onclick="gtag('event','essay_end_click',{'action':'more_essays'});">Baca esai lainnya <span aria-hidden="true">&rarr;</span></a>
     <a class="btn" href="%%WA_SHARE%%" target="_blank" rel="noopener noreferrer" onclick="gtag('event','essay_end_click',{'action':'share_whatsapp'});">Bagikan ke WhatsApp</a>
@@ -625,6 +640,16 @@ INDEX_TEMPLATE = HEAD_COMMON + """
   @media (max-width: 420px) { nav.top .nav-home, nav.top .nav-h1 a { font-size: 15px !important; gap: 8px; } nav.top .wg { width: 24px; height: 24px; font-size: 14px; } }
   @media (max-width: 420px) { nav.top .nav-links { flex-wrap: nowrap !important; gap: 10px !important; } nav.top .nav-links a { letter-spacing: 0.03em !important; white-space: nowrap; } }
   @media (max-width: 374px) { nav.top .nav-home .wg + *, nav.top .nav-name { display: none; } }
+  /* bigger nav on computers (Dec 2026): the nav no longer looks lost over full-width photos */
+  @media (min-width: 1001px) {
+    nav.top { padding-top: 26px !important; padding-bottom: 26px !important; }
+    nav.top .nav-home, nav.top .nav-h1 a { font-size: 23px !important; gap: 12px !important; }
+    nav.top .wg { width: 34px; height: 34px; font-size: 19px; border-radius: 6px; }
+    nav.top .nav-links { gap: 32px !important; }
+    nav.top .nav-links a { font-size: 14.5px !important; letter-spacing: 0.14em !important; }
+    nav.top .nav-social { gap: 18px; padding-left: 28px; height: 20px; }
+    nav.top .nav-social svg { width: 19px; height: 19px; }
+  }
   /* type system (Dec 2026, BRAND_GUIDE.md section 3): article text in Newsreader like Aeon, side notes and short text in Inter */
   article > p:not(.pull), article > ul > li, article > ol > li, article > blockquote p, main.content > p, main.content > ul > li, main.content > ol > li, main.content > .intro > p { font-family: var(--serif); font-weight: 400; font-size: 18px; line-height: 1.7; color: #111111; }
   article > h2, main.content > h2 { font-family: var(--serif); font-weight: 600; font-size: 24px; line-height: 1.25; letter-spacing: -0.005em; }
@@ -926,6 +951,7 @@ def build_article(post):
         "COVER_BLOCK": cover_block,
         "HERO_CLASS": "" if cover_block else " no-cover",
         "RELATED": related_html(post),
+        "REPLY_SUBJECT": urllib.parse.quote("Tentang esai: " + title_raw),
     })
     out_path = os.path.join(OUTPUT_DIR, f"{slug}.html")
     with open(out_path, "w", encoding="utf-8") as f:
