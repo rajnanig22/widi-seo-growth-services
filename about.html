@@ -341,8 +341,17 @@
     .art-body > * { grid-column: 2; }
     .art-body > .art-side { grid-column: 1; grid-row: 1 / span 10; align-self: start; position: sticky; top: 96px; order: 0; margin-top: 4px; padding-top: 0; border-top: 0; }
   }
+  /* The "About" label lines up with the top of the photo, the title block with its bottom. */
+  @media (min-width: 761px) {
+    .about-hero > div { align-self: stretch; display: flex; flex-direction: column; align-items: flex-start; }
+    .about-hero .eyebrow { margin: 0 0 auto; line-height: 1; }
+  }
   @media (min-width: 761px) and (max-width: 1099px) {
     .about-hero, .art-body { grid-template-columns: minmax(170px, 230px) minmax(0, 1fr); column-gap: 40px; }
+  }
+  /* From 1100px the columns use the same width and spacing as the essay and research pages. */
+  @media (min-width: 1100px) {
+    .about-hero, .art-body { width: min(1180px, 86vw); margin-left: auto; margin-right: auto; grid-template-columns: minmax(240px, 300px) minmax(0, 760px); justify-content: space-between; column-gap: 48px; }
   }
 </style>
 </head>

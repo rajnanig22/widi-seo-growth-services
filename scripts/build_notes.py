@@ -286,6 +286,15 @@ ARTICLE_TEMPLATE = """<!DOCTYPE html>
   .navwrap {{ position: sticky; top: 0; z-index: 50; background: var(--bg); box-shadow: 0 0 0 100vmax var(--bg); clip-path: inset(0 -100vmax); }}
   html {{ scroll-padding-top: 88px; }}
   .art-hero .eyebrow::before {{ content: ""; display: inline-block; width: 1em; height: 1em; margin-right: 0.5em; vertical-align: -0.15em; background: currentColor; -webkit-mask: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12.586%202.586A2%202%200%200%200%2011.172%202H4a2%202%200%200%200-2%202v7.172a2%202%200%200%200%20.586%201.414l8.704%208.704a2.426%202.426%200%200%200%203.42%200l6.58-6.58a2.426%202.426%200%200%200%200-3.42z%22/%3E%3Ccircle%20cx%3D%227.5%22%20cy%3D%227.5%22%20r%3D%221.5%22/%3E%3C/svg%3E") center / contain no-repeat; mask: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12.586%202.586A2%202%200%200%200%2011.172%202H4a2%202%200%200%200-2%202v7.172a2%202%200%200%200%20.586%201.414l8.704%208.704a2.426%202.426%200%200%200%203.42%200l6.58-6.58a2.426%202.426%200%200%200%200-3.42z%22/%3E%3Ccircle%20cx%3D%227.5%22%20cy%3D%227.5%22%20r%3D%221.5%22/%3E%3C/svg%3E") center / contain no-repeat; }}
+  /* Wide screens (Dec 2026): the text column lines up with the title, and the author box sits
+     beside it under the cover photo and stays in view while reading, so the right side of the
+     page is no longer empty. Below 1100px nothing changes. */
+  @media (min-width: 1100px) {{
+    .art-hero:not(.no-cover), .art-body {{ grid-template-columns: minmax(0, 46em) minmax(260px, 1fr); column-gap: 64px; }}
+    .art-body {{ display: grid; max-width: none; align-items: start; }}
+    .art-body > * {{ grid-column: 1; }}
+    .art-body > .author-box {{ grid-column: 2; grid-row: 1 / span 3; position: sticky; top: 150px; margin: 0; }}
+  }}
 </style>
 </head>
 <body>
