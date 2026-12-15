@@ -487,6 +487,46 @@
   .cards .card .go-arrow { display: none !important; }
   .cards .card .desc { font-size: 17px !important; color: var(--ink) !important; }
   .svc-more section { border-top: 1px solid var(--rule) !important; }
+  /* Services overview, compact (Dec 2026): two-column header, four services in one row,
+     steps side by side, the result as a big number, questions that open on click.
+     Every section: heading on the left, content on the right, like the article side column. */
+  .hero-right .subhead { margin: 0 0 12px; }
+  @media (min-width: 1000px) {
+    body header.hero { display: grid !important; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); column-gap: 64px; align-items: end; padding: 56px 0 48px !important; }
+    body header.hero .hero-left h1 { margin: 0 !important; }
+    body header.hero .hero-right { margin: 0 !important; max-width: none; }
+  }
+  @media (min-width: 1200px) {
+    body .cards { grid-template-columns: repeat(4, minmax(0, 1fr)) !important; gap: 32px !important; }
+    body .cards .card h2 { font-size: 22px !important; }
+    body .cards .card .desc { font-size: 15.5px !important; }
+  }
+  body .svc-more { max-width: none !important; padding: 24px 0 0 !important; }
+  body .svc-more section { display: grid; grid-template-columns: minmax(200px, 300px) minmax(0, 1fr); column-gap: clamp(48px, 5vw, 96px); padding: 32px 0 !important; border-top: 1px solid var(--rule) !important; }
+  body .svc-more section:first-child { border-top: 1px solid #111111 !important; }
+  .svc-more h2 { margin: 0 !important; }
+  .svc-more ol { list-style: none; padding: 0 !important; margin: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px; counter-reset: step; }
+  .svc-more ol li { counter-increment: step; padding: 0 !important; margin: 0 !important; font-family: var(--sans); font-size: 15.5px !important; line-height: 1.55; color: var(--ink-soft); }
+  .svc-more ol li::before { content: "0" counter(step); display: block; font-family: var(--mono); font-size: 12px; letter-spacing: 0.14em; color: var(--ink); margin-bottom: 10px; }
+  .svc-more ol li strong { display: block; font-family: var(--serif); font-weight: 600; font-size: 21px; line-height: 1.2; color: var(--ink); margin-bottom: 6px; }
+  .result { display: grid; grid-template-columns: auto 1fr; gap: 40px; align-items: center; }
+  .svc-more .result-num { font-family: var(--serif); font-weight: 600; font-size: clamp(56px, 7vw, 96px); line-height: 1; letter-spacing: -0.02em; white-space: nowrap; color: var(--ink); margin: 0 !important; }
+  .svc-more .result-num span { display: block; font-family: var(--mono); font-weight: 400; font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; margin-top: 10px; color: var(--ink-soft); }
+  .result p:not(.result-num) { font-family: var(--sans); font-size: 16px !important; margin: 0 0 10px !important; }
+  .faq details { border-top: 1px solid var(--rule); padding: 14px 0; }
+  .faq details:first-child { border-top: 0; padding-top: 0; }
+  .faq summary { cursor: pointer; list-style: none; font-family: var(--serif); font-weight: 600; font-size: 20px; line-height: 1.3; color: var(--ink); display: flex; justify-content: space-between; gap: 16px; }
+  .faq summary::-webkit-details-marker { display: none; }
+  .faq summary::after { content: "+"; font-family: var(--sans); font-weight: 400; color: var(--ink-soft); }
+  .faq details[open] summary::after { content: "\2212"; }
+  .faq details p { font-family: var(--sans); font-size: 15.5px !important; margin: 10px 0 0 !important; max-width: 40em; }
+  @media (max-width: 999px) {
+    body .svc-more section { display: block; }
+    .svc-more h2 { margin-bottom: 18px !important; }
+    .svc-more ol { grid-template-columns: 1fr; gap: 22px; }
+    .result { grid-template-columns: 1fr; gap: 16px; }
+    .faq summary { font-size: 18px; }
+  }
   /* footer (Dec 2026): light grey with link columns, like Aeon */
   footer.sitefoot { display: block; padding: 0; margin: 0; border: 0; max-width: none; width: auto; background: #F4F4F4; color: #5C5C5C; font-family: var(--sans); font-size: 14px; line-height: 1.6; text-align: left; }
   .sitefoot-in { max-width: 1520px; margin: 0 auto; padding: 48px clamp(20px, 5vw, 80px) 32px; display: grid; grid-template-columns: repeat(3, minmax(0, 200px)); gap: 28px 32px; }
@@ -544,9 +584,9 @@
       <div class="hero-left">
         <span class="eyebrow">seo consulting</span>
         <h1>I help good work get found, from Bali.</h1>
-        <p class="subhead">Technical audits and organic growth for NGOs, hospitality brands, and B2B firms, so the right people find you on Google and in AI answers. Based in Bali, working with teams anywhere.</p>
       </div>
       <div class="hero-right">
+        <p class="subhead">Technical audits and organic growth for NGOs, hospitality brands, and B2B firms, so the right people find you on Google and in AI answers. Based in Bali, working with teams anywhere.</p>
         <p class="framing">AI can list what's broken on a page in seconds. It can't tell you which fix actually matters. Pick the closest fit below, each with real, anonymised examples of what I found and fixed.</p>
       </div>
     </header>
@@ -621,22 +661,39 @@
 
       <section aria-labelledby="result-title">
         <h2 id="result-title">One result</h2>
-        <p>For an AI software product, I helped grow the site's Domain Rating from 5 to 38 in under two months through relationship-based outreach, with zero paid links.</p>
-        <p>Each service page above has more real, anonymised examples of what I found and fixed. I also write up what audits actually turn up in <a href="/notes/">SEO Notes</a>.</p>
+        <div class="result">
+          <p class="result-num" aria-hidden="true">5 &rarr; 38<span>Domain Rating, under 2 months</span></p>
+          <div>
+          <p>For an AI software product, I helped grow the site's Domain Rating from 5 to 38 in under two months through relationship-based outreach, with zero paid links.</p>
+          <p>Each service page above has more real, anonymised examples of what I found and fixed. I also write up what audits actually turn up in <a href="/notes/">SEO Notes</a>.</p>
+          </div>
+        </div>
       </section>
 
       <section aria-labelledby="faq-title">
         <h2 id="faq-title">Questions</h2>
-        <h3>How much does it cost?</h3>
-        <p>It depends on the size of the site and what you need. The free 30-minute look comes first, so you know what's worth fixing before we talk about scope.</p>
-        <h3>Do you only work with organisations in Bali?</h3>
-        <p>No. I'm based in Bali and work remotely with teams anywhere.</p>
-        <h3>We don't have a marketing team. Is this still useful?</h3>
-        <p>Yes. Many small organisations don't. I explain each fix in plain language, and many can be done by whoever updates your website. This <a href="/notes/seo-checklist-ngo-no-marketing-team.html">checklist for NGOs with no marketing team</a> is a good place to start.</p>
-        <h3>How is this different from an AI SEO tool?</h3>
-        <p>A tool can list what's broken. It can't tell you which fix matters for your audience and your goals. That judgment is the part you're paying for. <a href="/notes/what-am-i-actually-selling.html">More on that here</a>.</p>
-        <h3>What languages do you work in?</h3>
-        <p>English and Bahasa Indonesia. For hotels, restaurants, and foundations in Bali, there is also <a href="/services/konsultan-seo-bali.html" hreflang="id">a page in Bahasa Indonesia</a>.</p>
+        <div class="faq">
+          <details>
+            <summary>How much does it cost?</summary>
+            <p>It depends on the size of the site and what you need. The free 30-minute look comes first, so you know what's worth fixing before we talk about scope.</p>
+          </details>
+          <details>
+            <summary>Do you only work with organisations in Bali?</summary>
+            <p>No. I'm based in Bali and work remotely with teams anywhere.</p>
+          </details>
+          <details>
+            <summary>We don't have a marketing team. Is this still useful?</summary>
+            <p>Yes. Many small organisations don't. I explain each fix in plain language, and many can be done by whoever updates your website. This <a href="/notes/seo-checklist-ngo-no-marketing-team.html">checklist for NGOs with no marketing team</a> is a good place to start.</p>
+          </details>
+          <details>
+            <summary>How is this different from an AI SEO tool?</summary>
+            <p>A tool can list what's broken. It can't tell you which fix matters for your audience and your goals. That judgment is the part you're paying for. <a href="/notes/what-am-i-actually-selling.html">More on that here</a>.</p>
+          </details>
+          <details>
+            <summary>What languages do you work in?</summary>
+            <p>English and Bahasa Indonesia. For hotels, restaurants, and foundations in Bali, there is also <a href="/services/konsultan-seo-bali.html" hreflang="id">a page in Bahasa Indonesia</a>.</p>
+          </details>
+        </div>
       </section>
     </div>
   </div>
