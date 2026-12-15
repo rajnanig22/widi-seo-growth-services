@@ -11,14 +11,15 @@
 </script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#2F6F5E">
+<meta name="theme-color" content="#111111">
 <meta name="robots" content="index, follow">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>&#127793;</text></svg>">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Serif:wght@600;700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
-<noscript><link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Serif:wght@600;700&display=swap" rel="stylesheet"></noscript>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400&display=swap" rel="stylesheet"></noscript>
 
 <title>The SEO Checklist for NGOs With No Marketing Team | Widi Ginanjar</title>
 <meta name="description" content="A practical checklist for the person wearing five hats at a small NGO, written for someone with no SEO background and limited time.">
@@ -61,16 +62,16 @@
 
 <style>
   :root {
-    --bg: #FAFAF7;
+    --bg: #FFFFFF;
     --paper: #FFFFFF;
-    --ink: #1C1F1B;
-    --ink-soft: #565B54;
-    --accent: #2F6F5E;
-    --accent-soft: #E7F0EB;
-    --rule: #E1DED4;
+    --ink: #111111;
+    --ink-soft: #6B6B6B;
+    --accent: #111111;
+    --accent-soft: #F2F2F2;
+    --rule: #E4E4E4;
     --mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
-    --serif: 'IBM Plex Serif', Georgia, 'Times New Roman', serif;
-    --sans: 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    --serif: 'Newsreader', Georgia, 'Times New Roman', serif;
+    --sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
   }
   * { box-sizing: border-box; }
   body {
@@ -143,7 +144,7 @@
     border: 1px solid var(--rule); border-radius: 10px;
     display: flex; gap: 16px; align-items: flex-start;
   }
-  .author-box .avatar { width: 56px; height: 56px; border-radius: 50%; object-fit: cover; flex-shrink: 0; }
+  .author-box .avatar { width: 56px; height: 56px; flex-shrink: 0; display: inline-flex; align-items: center; justify-content: center; background: #111111; color: #FFFFFF; border-radius: 10px; font-family: var(--serif); font-weight: 600; font-size: 30px; line-height: 1; padding-bottom: 4px; box-sizing: border-box; }
   .author-box .author-link + .author-link { margin-left: 6px; }
   .cover { display: block; width: 100%; height: auto; aspect-ratio: 1200 / 630; object-fit: cover; border-radius: 10px; margin: 0 0 36px; }
   .author-box .author-label {
@@ -191,11 +192,11 @@
   .nav-links a { font-size: 15px; font-weight: 600; color: var(--ink); border-bottom: 2px solid transparent; padding-bottom: 3px; text-decoration: none; }
   .nav-links a:hover, .nav-home:hover { color: var(--accent); text-decoration: none; }
   .nav-links a:hover { border-bottom-color: var(--accent); }
-  .site-foot { background: #16302A; color: rgba(255,255,255,0.75); }
+  .site-foot { background: #111111; color: rgba(255,255,255,0.75); }
   .site-foot-in { max-width: 1520px; margin: 0 auto; padding: 28px clamp(20px, 5vw, 80px) 32px; display: flex; justify-content: space-between; align-items: center; gap: 12px 32px; flex-wrap: wrap; font-size: 13.5px; }
   .site-foot-in p { margin: 0; color: rgba(255,255,255,0.75); font-size: 13.5px; }
   .site-foot .links { display: flex; gap: 22px; }
-  .site-foot .links a { display: inline-flex; align-items: center; justify-content: center; min-width: 32px; min-height: 32px; color: #CFE5DA; }
+  .site-foot .links a { display: inline-flex; align-items: center; justify-content: center; min-width: 32px; min-height: 32px; color: #E4E4E4; }
   .site-foot .links a:hover { color: #FFFFFF; text-decoration: none; }
   @media (max-width: 760px) { .nav-home { display: none; } nav.top { justify-content: flex-end; } }
   @media (max-width: 420px) { .nav-links { gap: 14px; } .nav-links a { font-size: 13px; } }
@@ -215,7 +216,7 @@
   .btn { display: inline-flex; align-items: center; gap: 8px; padding: 12px 18px; border-radius: 10px; border: 1px solid var(--rule); background: var(--paper); color: var(--ink); font-size: 15px; font-weight: 600; text-decoration: none; }
   .btn:hover { border-color: var(--accent); color: var(--accent); text-decoration: none; }
   .btn-primary { background: var(--accent); border-color: var(--accent); color: #FFFFFF; }
-  .btn-primary:hover { background: #255A4C; color: #FFFFFF; }
+  .btn-primary:hover { background: #000000; color: #FFFFFF; }
   @media (max-width: 420px) { .end-actions .btn { flex: 1 1 100%; justify-content: center; } }
   .to-top { position: fixed; right: 16px; bottom: 16px; padding: 9px 14px; border-radius: 999px; background: var(--accent); color: #FFFFFF; font-size: 13.5px; font-weight: 600; text-decoration: none; opacity: 0; pointer-events: none; transition: opacity 0.2s ease; z-index: 10; }
   .to-top.show { opacity: 0.92; pointer-events: auto; }
@@ -258,19 +259,35 @@
   nav.top { border-bottom: 0; }
   nav.top .nav-links a { font-family: var(--mono); font-size: 13px; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase; }
   @media (max-width: 420px) { nav.top .nav-links { gap: 12px !important; } nav.top .nav-links a { font-size: 11px !important; letter-spacing: 0.06em; } }
+
+  /* rebrand Dec 2026: wg mark, black and white nav, social icons (see BRAND_GUIDE.md section 2) */
+  nav.top { display: flex !important; align-items: center !important; justify-content: space-between; flex-wrap: nowrap !important; gap: 16px; }
+  nav.top .nav-home, nav.top .nav-h1 a { display: inline-flex !important; align-items: center; gap: 10px; font-family: var(--serif) !important; font-weight: 600 !important; font-size: 19px !important; line-height: 1 !important; color: var(--ink); text-decoration: none; white-space: nowrap; }
+  nav.top .nav-h1 { margin: 0; font-size: inherit; line-height: 1; }
+  nav.top .wg { display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; flex-shrink: 0; background: #111111; color: #FFFFFF; border-radius: 5px; font-family: var(--serif); font-weight: 600; font-size: 16px; line-height: 1; letter-spacing: -0.01em; padding-bottom: 2px; box-sizing: border-box; }
+  nav.top .nav-links { display: flex; align-items: center; margin-left: auto; }
+  nav.top .nav-links a { line-height: 1; padding-bottom: 0 !important; }
+  nav.top .nav-social { display: flex; align-items: center; gap: 16px; padding-left: 24px; margin-left: 4px; border-left: 1px solid #E4E4E4; height: 18px; }
+  nav.top .nav-social a { display: flex; color: #111111; }
+  nav.top .nav-social a:hover { opacity: 0.6; }
+  @media (max-width: 1000px) { nav.top .nav-social { display: none; } }
+  @media (max-width: 420px) { nav.top .nav-home, nav.top .nav-h1 a { font-size: 15px !important; gap: 8px; } nav.top .wg { width: 24px; height: 24px; font-size: 14px; } }
+  @media (max-width: 420px) { nav.top .nav-links { flex-wrap: nowrap !important; gap: 10px !important; } nav.top .nav-links a { letter-spacing: 0.03em !important; white-space: nowrap; } }
+  @media (max-width: 374px) { nav.top .nav-home .wg + *, nav.top .nav-name { display: none; } }
 </style>
 </head>
 <body>
 
 <div class="navwrap">
   <nav class="top" aria-label="Main">
-    <a class="nav-home" href="/">Widi Ginanjar</a>
+    <a class="nav-home" href="/"><span class="wg" aria-hidden="true">wg</span><span class="nav-name">Widi Ginanjar</span></a>
     <div class="nav-links">
       <a href="/research/">Research</a>
       <a href="/writing/">Essays</a>
       <a href="/about.html">About</a>
       <a aria-current="page" href="/services/">SEO<span class="nav-long"> Consulting</span></a>
     </div>
+    <div class="nav-social"><a href="mailto:hello@widiginanjar.com" onclick="gtag('event','contact_click',{'method':'email','location':'nav'});" aria-label="Email" title="Email"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><path d="m22 6-10 7L2 6"/></svg></a><a href="https://linkedin.com/in/widiginanjar" target="_blank" rel="noopener noreferrer" onclick="gtag('event','contact_click',{'method':'linkedin','location':'nav'});" aria-label="LinkedIn" title="LinkedIn"><svg width="17" height="17" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.48-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45z"/></svg></a><a href="https://www.instagram.com/wdwynson/" target="_blank" rel="noopener noreferrer" onclick="gtag('event','contact_click',{'method':'instagram','location':'nav'});" aria-label="Instagram" title="Instagram"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.6" fill="currentColor"/></svg></a></div>
   </nav>
   <nav class="subnav" aria-label="SEO Consulting">
     <a href="/services/">Services</a>
@@ -316,7 +333,7 @@
   </article>
 
   <div class="author-box">
-    <img class="avatar" src="/img/widi-ginanjar-round.jpg" alt="" width="56" height="56" loading="lazy">
+    <span class="avatar wg-mark" aria-hidden="true">wg</span>
     <div>
       <p class="author-label">written by</p>
       <p><strong>Widi Ginanjar</strong> works on community programs and the applied research around them, mostly on sustainability, and helps a few organisations with SEO. These notes come from that SEO work.</p>
