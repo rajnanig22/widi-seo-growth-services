@@ -43,7 +43,7 @@
   "headline": "Dulu Ada yang Meminta Air",
   "alternativeHeadline": "Once, Someone Asked for Water",
   "inLanguage": "id",
-  "author": { "@type": "Person", "name": "Widi Ginanjar", "url": "https://widiginanjar.com" },
+  "author": { "@type": "Person", "@id": "https://widiginanjar.com/#person", "name": "Widi Ginanjar", "url": "https://widiginanjar.com/about.html" },
   "mainEntityOfPage": "https://widiginanjar.com/writing/dulu-ada-yang-meminta-air.html",
   "datePublished": "2026-10-31",
   "dateModified": "2026-10-31",
@@ -333,6 +333,9 @@
   /* reply line at the end of an essay: readers answer by email or Instagram instead of a comment box */
   .reply-line { font-family: var(--serif); font-size: 20px; line-height: 1.45; color: var(--ink); margin: 40px 0 0; padding-top: 28px; border-top: 1px solid var(--rule); }
   .reply-line a { color: var(--ink); text-decoration: underline; text-underline-offset: 4px; }
+  .author-line { font-family: var(--sans); font-size: 15px; line-height: 1.6; color: var(--ink-soft); margin: 40px 0 0; }
+  .author-line a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
+  .author-line + .reply-line { margin-top: 24px; }
   .reply-line + .end-actions { margin-top: 24px; padding-top: 0; border-top: 0; }
 </style>
 </head>
@@ -391,6 +394,7 @@
     </ul>
   </article>
 
+  <p class="author-line">Widi Ginanjar bekerja di community programs dan applied research, terutama isu sustainability. Kini ia bekerja part-time di Bamboo Village Trust. <a href="/about.html">Tentang saya <span aria-hidden="true">&rarr;</span></a></p>
   <p class="reply-line">Punya cerita serupa, atau pendapat lain? Kirim lewat <a href="mailto:hello@widiginanjar.com?subject=Tentang%20esai%3A%20Dulu%20Ada%20yang%20Meminta%20Air" onclick="gtag('event','essay_end_click',{'action':'reply_email'});">email</a> atau <a href="https://ig.me/m/wdwynson" target="_blank" rel="noopener noreferrer" onclick="gtag('event','essay_end_click',{'action':'reply_instagram'});">DM Instagram</a>.</p>
   <div class="end-actions">
     <a class="btn btn-primary" href="/writing/" onclick="gtag('event','essay_end_click',{'action':'more_essays'});">Baca esai lainnya <span aria-hidden="true">&rarr;</span></a>
