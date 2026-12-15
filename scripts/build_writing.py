@@ -326,6 +326,11 @@ ARTICLE_TEMPLATE = HEAD_COMMON + """
   /* Pull quote (":::" line in the Markdown): a sentence from the essay repeated large in green serif, like Aeon. */
   article p.pull { font-family: var(--serif); font-weight: 400; font-size: 30px; line-height: 1.25; color: var(--accent); margin: 1.4em 0 1.2em; padding: 0; letter-spacing: -0.005em; }
   @media (max-width: 600px) { article p.pull { font-size: 25px; line-height: 1.28; } }
+  /* Nav, editorial finish (Dec 2026): menu labels in spaced capitals, like the small labels
+     elsewhere on the site, and no rule under the nav. */
+  nav.top { border-bottom: 0; }
+  nav.top .nav-links a { font-family: var(--mono); font-size: 13px; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase; }
+  @media (max-width: 420px) { nav.top .nav-links { gap: 12px !important; } nav.top .nav-links a { font-size: 11px !important; letter-spacing: 0.06em; } }
 </style>
 </head>
 <body>
@@ -515,6 +520,11 @@ INDEX_TEMPLATE = HEAD_COMMON + """
   /* Pull quote (":::" line in the Markdown): a sentence from the essay repeated large in green serif, like Aeon. */
   article p.pull { font-family: var(--serif); font-weight: 400; font-size: 30px; line-height: 1.25; color: var(--accent); margin: 1.4em 0 1.2em; padding: 0; letter-spacing: -0.005em; }
   @media (max-width: 600px) { article p.pull { font-size: 25px; line-height: 1.28; } }
+  /* Nav, editorial finish (Dec 2026): menu labels in spaced capitals, like the small labels
+     elsewhere on the site, and no rule under the nav. */
+  nav.top { border-bottom: 0; }
+  nav.top .nav-links a { font-family: var(--mono); font-size: 13px; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase; }
+  @media (max-width: 420px) { nav.top .nav-links { gap: 12px !important; } nav.top .nav-links a { font-size: 11px !important; letter-spacing: 0.06em; } }
 </style>
 </head>
 <body>

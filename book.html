@@ -126,6 +126,11 @@
     .wrap > .eyebrow { justify-self: start; }
     .wrap > h1 { font-size: clamp(32px, 3vw, 44px); }
   }
+  /* Nav, editorial finish (Dec 2026): menu labels in spaced capitals, like the small labels
+     elsewhere on the site, and no rule under the nav. */
+  nav.top { border-bottom: 0; }
+  nav.top .nav-links a { font-family: var(--mono); font-size: 13px; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase; }
+  @media (max-width: 420px) { nav.top .nav-links { gap: 12px !important; } nav.top .nav-links a { font-size: 11px !important; letter-spacing: 0.06em; } }
 </style>
 </head>
 <body>
