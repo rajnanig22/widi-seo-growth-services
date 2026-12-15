@@ -45,14 +45,15 @@ Black and white for everything the site draws itself. Colour comes only from pho
 - Left: `wg` mark plus "Widi Ginanjar", linking home.
 - Right: Research, Essays, About, SEO Consulting, in IBM Plex Mono, uppercase, letter-spaced, black. Then a thin `Garis` divider and the email, LinkedIn, and Instagram icons in black.
 - From 1000px down, the social icons are hidden in the nav (they stay in the footer). On phones "SEO Consulting" shortens to "SEO".
-- No border under the nav. White background.
+- No border under the nav. White background, except on pages that open with a full-width photo (homepage, essays and case studies with a cover): from 761px up the nav sits on the photo in white, with a soft dark gradient behind it, like Aeon.
+- Footer: light grey (#F4F4F4) with three link columns (Writing, About, Contact) and the `wg` mark with the name at the bottom.
 
 ### 2.4 Homepage
 In order, top to bottom:
 1. **Hero: the newest essay.** Its cover photo, edge to edge across the whole window (the same as the research case studies), with the essay label, the Indonesian title (white, Newsreader 600, up to 46px), and its guiding question over a soft dark gradient at the bottom. If a cover is too light for white text, the title goes under the photo instead.
 2. **Six more essays** in a grid of three columns (one column on phones): cover, label, title, one-line English summary, reading time and language. Then "All essays" at the bottom right.
 3. **SEO consulting and SEO notes** under a thin black rule, in two columns: the one-sentence offer with its link on the left, the three newest notes on the right. No boxes.
-4. Black footer.
+4. Light grey footer with link columns.
 
 ### 2.5 Essay cards (the Aeon proportions)
 - The cards line up with the nav: the same page margins as every other page (the `wrap`, at most 1520px, side padding 20 to 80px), so the `wg` mark never moves between pages. 3 columns, 32px between columns, 56px between rows.
