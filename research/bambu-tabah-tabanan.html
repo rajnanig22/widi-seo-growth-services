@@ -85,7 +85,10 @@
   .btn-primary { background: var(--accent); border-color: var(--accent); color: #FFFFFF; }
   .btn-primary:hover { background: #000000; color: #FFFFFF; }
   @media (max-width: 420px) { .end-actions .btn { flex: 1 1 100%; justify-content: center; } }
-  article p a { color: var(--ink); text-decoration: underline; text-decoration-color: var(--accent); text-decoration-thickness: 1.5px; text-underline-offset: 3px; }
+  article a { color: var(--ink); text-decoration: underline; text-decoration-color: #B8B8B8; text-decoration-thickness: 1px; text-underline-offset: 4px; transition: text-decoration-color 0.15s ease; }
+  article a:hover { text-decoration-color: var(--ink); text-decoration-thickness: 2px; }
+  article a[href^="http"]:not([href*="widiginanjar.com"])::after { content: "↗"; display: inline-block; margin-left: 0.15em; font-size: 0.72em; line-height: 1; vertical-align: 0.2em; color: var(--ink-soft); text-decoration: none; }
+  article a[href^="http"]:not([href*="widiginanjar.com"]):hover::after { color: var(--ink); }
   .note { margin-top: 40px; padding-top: 20px; border-top: 1px solid var(--rule); font-size: 14px; color: var(--ink-soft); }
   @media (max-width: 600px) { article p, article li { font-size: 16px; } .facts { grid-template-columns: 1fr; gap: 0 0; } .facts dd { margin-bottom: 8px; } }
   /* Research in nav (Dec 2026): short SEO label on small phones so four links fit on one line */

@@ -220,8 +220,12 @@ ARTICLE_TEMPLATE = HEAD_COMMON + """
   article blockquote p { margin: 0 0 0.7em; font-size: inherit; color: inherit; }
     article blockquote p { margin: 0 0 0.7em; font-size: inherit; color: inherit; }
   article strong { color: var(--ink); }
-    article a { color: var(--ink); text-decoration: underline; text-decoration-color: var(--accent); text-decoration-thickness: 1.5px; text-underline-offset: 3px; background: linear-gradient(transparent 58%, #E4E4E4 58%); padding: 0 1px; transition: background 0.15s ease; }
-  article a:hover { background: #E4E4E4; text-decoration-thickness: 2px; }
+  /* Links: a thin grey underline that turns solid black on hover. Links that
+     leave the site get a small arrow, so readers know before they click. */
+  article a { color: var(--ink); text-decoration: underline; text-decoration-color: #B8B8B8; text-decoration-thickness: 1px; text-underline-offset: 4px; transition: text-decoration-color 0.15s ease; }
+  article a:hover { text-decoration-color: var(--ink); text-decoration-thickness: 2px; }
+  article a[href^="http"]:not([href*="widiginanjar.com"])::after { content: "↗"; display: inline-block; margin-left: 0.15em; font-size: 0.72em; line-height: 1; vertical-align: 0.2em; color: var(--ink-soft); text-decoration: none; }
+  article a[href^="http"]:not([href*="widiginanjar.com"]):hover::after { color: var(--ink); }
   .subtitle { font-family: var(--serif); font-size: 17px; color: var(--ink-soft); margin: 0 0 10px; }
   .subtitle { font-family: var(--serif); font-size: 17px; color: var(--ink-soft); margin: 0 0 10px; }
   article img { display: block; width: 100%; height: auto; border-radius: 8px; margin: 1.6em 0 8px; }
