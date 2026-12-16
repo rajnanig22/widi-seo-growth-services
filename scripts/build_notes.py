@@ -126,6 +126,11 @@ ARTICLE_TEMPLATE = """<!DOCTYPE html>
     -webkit-font-smoothing: antialiased;
   }}
   a {{ color: var(--accent); }}
+  /* Links in the note body: thin grey underline, black on hover; links that leave the site get a small arrow. */
+  article a {{ color: var(--ink); text-decoration: underline; text-decoration-color: #B8B8B8; text-decoration-thickness: 1px; text-underline-offset: 4px; transition: text-decoration-color 0.15s ease; }}
+  article a:hover {{ text-decoration-color: var(--ink); text-decoration-thickness: 2px; }}
+  article a[href^="http"]:not([href*="widiginanjar.com"])::after {{ content: "↗"; display: inline-block; margin-left: 0.15em; font-size: 0.72em; line-height: 1; vertical-align: 0.2em; color: var(--ink-soft); text-decoration: none; }}
+  article a[href^="http"]:not([href*="widiginanjar.com"]):hover::after {{ color: var(--ink); }}
   a:hover {{ text-decoration: underline; }}
   .wrap {{ max-width: 1520px; margin: 0 auto; padding: 0 clamp(20px, 5vw, 80px); }}
   .art-hero {{ display: grid; grid-template-columns: 1fr minmax(0, 0.8fr); gap: 56px; align-items: center; padding-bottom: 48px; border-bottom: 1px solid var(--rule); }}
