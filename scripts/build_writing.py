@@ -938,9 +938,10 @@ def build_article(post):
         post["_date_display"] = "Pertama terbit " + post["_date_display"]
     post["_read_time"] = reading_time(post["body_md"])
 
-    # Word count with Indonesian thousands separator (1.962). Kept outside the
-    # f-string: GitHub Actions runs Python 3.11, which rejects backslashes there.
-    word_count = "{:,}".format(len(re.findall(r"\w+", post["body_md"]))).replace(",", ".")
+    # Word count with an English thousands separator (1,962), to match the
+    # English side column. Kept outside the f-string: GitHub Actions runs
+    # Python 3.11, which rejects backslashes there.
+    word_count = "{:,}".format(len(re.findall(r"\w+", post["body_md"])))
 
     # Side column, Aeon-like: the English summary as an open paragraph (it plays
     # the part of Aeon's author bio), then plain lines, then the tag as a topic link.
@@ -952,12 +953,12 @@ def build_article(post):
     place = str(post.get("place") or "").strip()
     if place:
         side_extra += f'    <p class="side-line">{html.escape(place)}</p>\n'
-    side_extra += f'    <p class="side-line">{word_count} kata</p>\n'
+    side_extra += f'    <p class="side-line">{word_count} words</p>\n'
     m = re.search(r"<h([23])>Sumber</h\1>\s*<(ol|ul)>(.*?)</\2>", body_html, re.S)
     if m:
         body_html = body_html.replace(m.group(0), m.group(0).replace(f"<h{m.group(1)}>Sumber", f'<h{m.group(1)} id="sumber">Sumber', 1), 1)
         n_src = m.group(3).count("<li")
-        side_extra += f'    <p class="side-line"><a href="#sumber">{n_src} sumber</a></p>\n'
+        side_extra += f'    <p class="side-line"><a href="#sumber">{n_src} {"source" if n_src == 1 else "sources"}</a></p>\n'
     tag = str(post.get("tag", "tulisan"))
     topic_slug = re.sub(r"[^a-z0-9]+", "-", tag.lower()).strip("-")
     side_extra += f'    <p class="side-topic"><a href="/writing/#{topic_slug}">{html.escape(tag_en(tag, plural=True))}</a></p>\n'
