@@ -4,6 +4,7 @@ subtitle: "Koin, tape ketan, dan ibu yang baru kupahami setelah dewasa"
 seo_title: "Ibuku yang Aneh: Esai tentang Ibu Tunggal"
 description: "Koin yang dihitung di depan guru, tape ketan yang pulang tidak laku, dan almarhumah Ibu yang baru kupahami setelah dewasa."
 tag: esai pribadi
+topic: Family
 date: 2019-07-19
 slug: ibuku-yang-aneh
 question: "Apa yang baru kita pahami tentang orang tua setelah kita dewasa?"

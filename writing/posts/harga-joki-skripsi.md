@@ -4,6 +4,7 @@ subtitle: "Dulu hanya selembar kertas tempel di dekat fotokopian atau warnet are
 seo_title: "Harga Joki Skripsi 2026: Bab 4 Paling Mahal"
 description: "83 iklan joki skripsi dari Google dan Instagram: harga per bab, istilah yang dipakai, dan celah yang membuatnya tetap hidup."
 tag: riset kecil
+topic: Economy
 date: 2026-12-04
 slug: harga-joki-skripsi
 question: "Kenapa pasar joki skripsi bisa seterbuka ini?"

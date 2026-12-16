@@ -57,6 +57,7 @@ title: "..."
 subtitle: "..."        # optional
 description: "..."     # one line, under about 160 characters
 tag: catatan lapangan
+topic: Environment    # one of the essay topics below, shown above the title (like Aeon)
 date: 2026-10-30
 slug: ...
 image: img/cover.jpg   # optional
@@ -70,6 +71,8 @@ hero_text: below      # optional, title under the cover (not on it) when this es
 note: "..."            # optional footer line
 ---
 ```
+
+Essay topics (one per essay, in English, shown above the title on cards and on the essay page): Family, Rural life, Environment, Economy, Work, Knowledge, Culture, Mind. Reuse a topic before adding a new one; add one only when none fits. Once each topic has two or three essays, the Essays filter can switch from type to topic.
 
 Inline photo: `![alt text](/writing/img/photo.jpg)` with the caption in *italics* on the next line.
 
