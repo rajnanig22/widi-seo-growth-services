@@ -596,10 +596,12 @@ INDEX_TEMPLATE = HEAD_COMMON + """
   @media (max-width: 600px) { .article-card h2 { font-size: 21px; } }
   @media (max-width: 480px) { .nav-long { display: none; } }
   /* Tag filter (Dec 2026): shown only when JS runs; without JS every essay stays visible */
-  .tag-filter { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 28px; }
-  .tag-filter button { font-family: var(--mono); font-size: 13px; text-transform: lowercase; color: var(--ink-soft); background: transparent; border: 1px solid var(--rule); border-radius: 999px; padding: 7px 14px; min-height: 36px; cursor: pointer; }
-  .tag-filter button:hover { border-color: var(--accent); color: var(--accent); }
-  .tag-filter button[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: #FFFFFF; }
+  .tag-filter { display: flex; flex-wrap: wrap; gap: 4px 28px; margin: 0 0 32px; border-bottom: 1px solid var(--rule); }
+  .tag-filter button { font-family: var(--sans); font-size: 15px; font-weight: 500; color: var(--ink-soft); background: transparent; border: 0; border-bottom: 2px solid transparent; border-radius: 0; padding: 10px 0 12px; margin-bottom: -1px; min-height: 44px; cursor: pointer; }
+  .tag-filter button:hover { color: var(--ink); }
+  .tag-filter button[aria-pressed="true"] { color: var(--ink); border-bottom-color: var(--ink); }
+  @media (max-width: 480px) { .tag-filter { gap: 4px 16px; flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; } .tag-filter button { font-size: 14px; white-space: nowrap; } }
+  @media (max-width: 374px) { .tag-filter { gap: 4px 12px; } .tag-filter button { font-size: 13px; } }
   .tag-filter button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
   .tag-filter .count { opacity: 0.75; }
   .tag-filter[hidden], .article-card[hidden] { display: none; }
@@ -742,11 +744,11 @@ INDEX_TEMPLATE = HEAD_COMMON + """
 %%NAV%%
 <div class="wrap">
   <h1>Essays</h1>
-  <p class="subhead">Esai pribadi dan catatan lapangan tentang manusia dan komunitas, dalam Bahasa Indonesia.</p>
+  <p class="subhead">Personal essays and field notes about people and communities, written in Bahasa Indonesia.</p>
   <details class="feed-follow">
-    <summary>Ikuti lewat RSS</summary>
-    <p>Tempel alamat ini di aplikasi pembaca feed seperti Feedly, Inoreader, atau NetNewsWire.</p>
-    <div class="feed-url"><input type="text" readonly value="https://widiginanjar.com/writing/feed.xml" aria-label="RSS"><button type="button" onclick="var i=this.previousElementSibling;i.select();if(navigator.clipboard)navigator.clipboard.writeText(i.value);this.textContent='Tersalin';">Salin</button></div>
+    <summary>Follow by RSS</summary>
+    <p>Paste this address into a feed reader such as Feedly, Inoreader or NetNewsWire.</p>
+    <div class="feed-url"><input type="text" readonly value="https://widiginanjar.com/writing/feed.xml" aria-label="RSS"><button type="button" onclick="var i=this.previousElementSibling;i.select();if(navigator.clipboard)navigator.clipboard.writeText(i.value);this.textContent='Copied';">Copy</button></div>
   </details>
 
 %%FILTER%%
@@ -892,7 +894,7 @@ def related_html(post, count=3):
         cards.append(fill(RELATED_CARD_TEMPLATE, {
             "SLUG": p["slug"],
             "THUMB": thumb_html(p),
-            "TAG_LABEL": html.escape(t[:1].upper() + t[1:]),
+            "TAG_LABEL": card_label(p),
             "TITLE": html.escape(str(p.get("title", "")), quote=True),
             "TEXT": html.escape(str(p.get("question") or p.get("description", "")), quote=True),
         }))
@@ -958,7 +960,7 @@ def build_article(post):
         side_extra += f'    <p class="side-line"><a href="#sumber">{n_src} sumber</a></p>\n'
     tag = str(post.get("tag", "tulisan"))
     topic_slug = re.sub(r"[^a-z0-9]+", "-", tag.lower()).strip("-")
-    side_extra += f'    <p class="side-topic"><a href="/writing/#{topic_slug}">{html.escape(tag)}</a></p>\n'
+    side_extra += f'    <p class="side-topic"><a href="/writing/#{topic_slug}">{html.escape(tag_en(tag, plural=True))}</a></p>\n'
 
     page = fill(ARTICLE_TEMPLATE, {
         "GA_ID": GA_ID,
@@ -976,7 +978,7 @@ def build_article(post):
         "DATE_DISPLAY": post["_date_display"],
         "READ_TIME": post["_read_time"],
         "TAG": html.escape(str(post.get("tag", "tulisan"))),
-        "TAG_LABEL": html.escape(str(post.get("tag", "tulisan"))[:1].upper() + str(post.get("tag", "tulisan"))[1:]),
+        "TAG_LABEL": card_label(post),
         "TAG_SLUG": re.sub(r"[^a-z0-9]+", "-", str(post.get("tag", "tulisan")).lower()).strip("-"),
         "WORD_COUNT": word_count,
         "CONTENT": body_html,
@@ -1062,7 +1064,7 @@ def update_homepage(posts, limit=7):
         tag = str(p.get("tag", "tulisan"))
         return {
             "SLUG": p["slug"],
-            "TAG_LABEL": html.escape(tag[:1].upper() + tag[1:]),
+            "TAG_LABEL": card_label(p),
             "TITLE": html.escape(str(p.get("title", "")), quote=True),
             "READ_TIME": p["_read_time"].replace("menit baca", "min read"),
         }
@@ -1098,6 +1100,28 @@ def update_homepage(posts, limit=7):
     print(f"Updated {path}")
 
 
+# English labels for the essay types (the site frame is in English; essays stay in Bahasa Indonesia).
+TAG_EN = {
+    "esai pribadi": ("Personal essay", "Personal essays"),
+    "catatan lapangan": ("Field notes", "Field notes"),
+    "riset kecil": ("Small study", "Small studies"),
+}
+
+
+def tag_en(tag, plural=False):
+    t = str(tag or "tulisan")
+    pair = TAG_EN.get(t.lower())
+    if pair:
+        return pair[1] if plural else pair[0]
+    return t[:1].upper() + t[1:]
+
+
+def card_label(post):
+    """Label above a title, like Aeon's topic line: the essay's own topic if set, else its type in English."""
+    topic = str(post.get("topic") or "").strip()
+    return html.escape(topic or tag_en(post.get("tag")))
+
+
 def tag_slug(tag):
     """'catatan lapangan' -> 'catatan-lapangan', for data attributes and URL hashes."""
     return re.sub(r"[^a-z0-9]+", "-", str(tag).lower()).strip("-") or "tulisan"
@@ -1115,9 +1139,9 @@ def filter_html(posts):
     tags = sorted(counts, key=lambda t: (-counts[t], t))
     def btn(slug, label, n):
         return (f'    <button type="button" data-tag="{slug}" aria-pressed="false">'
-                f'{html.escape(label)} <span class="count">({n})</span></button>')
-    rows = [btn("semua", "semua", len(posts))] + [btn(tag_slug(t), t, counts[t]) for t in tags]
-    return ('  <div class="tag-filter" role="group" aria-label="Saring esai menurut jenis" hidden>\n'
+                f'{html.escape(label)}</button>')
+    rows = [btn("semua", "All", len(posts))] + [btn(tag_slug(t), tag_en(t, plural=True), counts[t]) for t in tags]
+    return ('  <div class="tag-filter" role="group" aria-label="Filter essays by type" hidden>\n'
             + "\n".join(rows) + "\n  </div>\n")
 
 
@@ -1126,8 +1150,8 @@ def build_index(posts):
         fill(CARD_TEMPLATE, {
             "SLUG": p["slug"],
             "THUMB": thumb_html(p),
-            "TAG": html.escape(str(p.get("tag", "tulisan"))),
-            "TAG_LABEL": html.escape(str(p.get("tag", "tulisan"))[:1].upper() + str(p.get("tag", "tulisan"))[1:]),
+            "TAG": card_label(p),
+            "TAG_LABEL": card_label(p),
             "TAG_SLUG": tag_slug(p.get("tag", "tulisan")),
             "TITLE": html.escape(str(p.get("title", "")), quote=True),
             "DESCRIPTION": html.escape(str(p.get("description", "")), quote=True),

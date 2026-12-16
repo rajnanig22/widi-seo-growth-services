@@ -3,6 +3,7 @@ title: "Yang Bergairah di Landih"
 subtitle: "Tentang kopi, jeruk, dan bambu yang tidak lagi ditunggu"
 description: "Di Landih, Bangli, kopi dan jeruk tampak bergairah, sementara bambu terdesak ke lereng dan tepi sungai."
 tag: catatan lapangan
+topic: Rural life
 place: "Landih, Bangli"
 date: 2026-10-30
 slug: yang-bergairah-di-landih

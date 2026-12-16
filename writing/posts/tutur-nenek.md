@@ -4,6 +4,7 @@ subtitle: "Bromokoso, Fujinkai, dan cerita masa kecil Mbah di Ponorogo"
 seo_title: "Tutur Nenek: Sejarah Lisan dari Ponorogo"
 description: "Membaca Merebut Bali karya Anne-Lot Hoek membuatku teringat Mbah, dan ceritanya tentang zaman Belanda dan Jepang di Ponorogo."
 tag: esai pribadi
+topic: Family
 date: 2026-11-07
 slug: tutur-nenek
 question: "Kenapa sejarah kota kecil seperti Ponorogo cuma tersimpan di cerita nenek?"

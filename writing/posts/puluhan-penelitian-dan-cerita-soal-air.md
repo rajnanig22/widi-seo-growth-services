@@ -3,6 +3,7 @@ title: "Puluhan Penelitian dan Cerita soal Air"
 subtitle: "Catatan dari dua hari merumuskan diskusi"
 description: "Satu bambu lokal sudah diteliti puluhan kali, tapi belum diambil industri. Dari pulau seberang, yang diceritakan justru air dan longsor."
 tag: catatan lapangan
+topic: Knowledge
 date: 2026-12-08
 slug: puluhan-penelitian-dan-cerita-soal-air
 image: img/puluhan-penelitian-cover.jpg
