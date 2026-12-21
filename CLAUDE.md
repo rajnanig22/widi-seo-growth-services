@@ -15,7 +15,7 @@ The source for **widiginanjar.com**: a static personal site served by GitHub Pag
 
 | Source | Script | Output |
 |---|---|---|
-| `writing/posts/*.md` | `scripts/build_writing.py` | `writing/*.html`, `writing/index.html`, the hero and cards between the `WRITING:START` and `WRITING:END` markers in `index.html` |
+| `writing/posts/*.md` (+ optional `writing/posts/en/*.md`) | `scripts/build_writing.py` | `writing/*.html`, optional `writing/en/*.html`, `writing/index.html`, the hero and cards between the `WRITING:START` and `WRITING:END` markers in `index.html` |
 | `notes/posts/*.md` | `scripts/build_notes.py` | `notes/*.html`, `notes/index.html`, the list between the `NOTES:START` and `NOTES:END` markers in `index.html` |
 | all of the above + static pages | `scripts/build_site_index.py` | `sitemap.xml`, `llms.txt` |
 | `notes/posts/*.md` without a cover | `scripts/make_note_covers.py` (fallback, run by hand, needs Playwright) | `notes/img/<slug>.jpg`, 1200x630 typographic cover |
@@ -68,6 +68,7 @@ title_en: "..."       # optional, English title (llms.txt and search data only)
 description_en: "..." # optional, English summary for the homepage card and llms.txt
 question: "..."       # optional, guiding question in Indonesian, shown on essay cards and under the homepage hero title
 hero_text: below      # optional, title under the cover (not on it) when this essay leads the homepage and its cover is too light for white text
+en_slug: ...           # optional, slug of matching English edition in writing/posts/en/<en_slug>.md
 note: "..."            # optional footer line
 ---
 ```

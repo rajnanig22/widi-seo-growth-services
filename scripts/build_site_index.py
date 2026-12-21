@@ -58,9 +58,12 @@ LLMS_HEADER = """# Widi Ginanjar
 """
 
 
-def load_posts(folder):
+def load_posts(folder, subfolder=""):
     posts = []
-    for path in glob.glob(os.path.join(ROOT, folder, "posts", "*.md")):
+    target = os.path.join(ROOT, folder, "posts", subfolder) if subfolder else os.path.join(ROOT, folder, "posts")
+    if not os.path.isdir(target):
+        return posts
+    for path in glob.glob(os.path.join(target, "*.md")):
         with open(path, "r", encoding="utf-8") as f:
             raw = f.read()
         match = re.match(r"^---\s*\n(.*?)\n---\s*\n", raw, re.DOTALL)
@@ -128,13 +131,14 @@ def static_lastmod(path, essays, notes):
     return max(dates) if dates else ""
 
 
-def build_sitemap(essays, notes):
+def build_sitemap(essays, en_essays, notes):
     blocks = [url_block(SITE_URL + path, pr, cf, static_lastmod(path, essays, notes))
               for path, pr, cf in STATIC_PAGES]
     blocks += [url_block(SITE_URL + path, "0.8", "monthly", static_lastmod(path, essays, notes))
                for path, _, _ in SERVICE_PAGES
                if os.path.exists(os.path.join(ROOT, path.lstrip("/")))]
     blocks += [url_block(f"{SITE_URL}/writing/{p['slug']}.html", "0.7", "yearly", p["date"]) for p in essays]
+    blocks += [url_block(f"{SITE_URL}/writing/en/{p['slug']}.html", "0.7", "yearly", p["date"]) for p in en_essays]
     blocks += [url_block(f"{SITE_URL}/notes/{p['slug']}.html", "0.7", "yearly", p["date"]) for p in notes]
     xml = ('<?xml version="1.0" encoding="UTF-8"?>\n'
            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
@@ -156,19 +160,24 @@ def essay_title(p):
     return f"{title} (English: {str(p['title_en']).strip()})" if p.get("title_en") else title
 
 
-def essay_desc(p):
-    """English summary first (llms.txt is read in English), then the Indonesian original."""
+def essay_desc(p, en_slug_set):
+    """English summary first (llms.txt is read in English), then the Indonesian original, plus English URL if available."""
     id_desc = str(p.get("description", "")).strip()
     en_desc = str(p.get("description_en") or "").strip()
-    return f"{en_desc} Indonesian: {id_desc}" if en_desc else id_desc
+    base = f"{en_desc} Indonesian: {id_desc}" if en_desc else id_desc
+    en_slug = str(p.get("en_slug") or "").strip()
+    if en_slug and en_slug in en_slug_set:
+        base += f" Full English edition: {SITE_URL}/writing/en/{en_slug}.html"
+    return base
 
 
-def build_llms(essays, notes):
+def build_llms(essays, en_essays, notes):
+    en_slug_set = {p["slug"] for p in en_essays}
     parts = [LLMS_HEADER]
 
-    parts.append("## Essays (field notes and essays, in Bahasa Indonesia)\n")
+    parts.append("## Essays (field notes and essays, in Bahasa Indonesia, selected essays also in English)\n")
     parts.append(line("Essays index", f"{SITE_URL}/writing/", "All essays and field notes."))
-    parts += [line(essay_title(p), f"{SITE_URL}/writing/{p['slug']}.html", essay_desc(p)) for p in essays]
+    parts += [line(essay_title(p), f"{SITE_URL}/writing/{p['slug']}.html", essay_desc(p, en_slug_set)) for p in essays]
 
     parts.append("\n## Services\n")
     parts.append(line("Services overview", f"{SITE_URL}/services/", "SEO consulting: services and booking."))
@@ -198,9 +207,10 @@ def build_llms(essays, notes):
 
 def main():
     essays = load_posts("writing")
+    en_essays = load_posts("writing", "en")
     notes = load_posts("notes")
-    build_sitemap(essays, notes)
-    build_llms(essays, notes)
+    build_sitemap(essays, en_essays, notes)
+    build_llms(essays, en_essays, notes)
 
 
 if __name__ == "__main__":

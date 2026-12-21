@@ -7,6 +7,7 @@ tag: riset kecil
 topic: Rural life
 date: 2026-12-11
 slug: bisa-tidak-petani-hidup-dari-bambu
+en_slug: can-farmers-make-a-living-from-bamboo
 question: "Kalau bambu sebegitu dibutuhkan, kenapa petani justru menebangnya?"
 title_en: "Can Farmers Make a Living from Bamboo?"
 description_en: "A rough one-hectare calculation of bamboo against coffee and citrus, and why farmers in Bali are cutting their bamboo down."
