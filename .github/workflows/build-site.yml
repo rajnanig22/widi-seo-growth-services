@@ -9,6 +9,7 @@ on:
     branches: [main]
     paths:
       - 'writing/posts/**.md'
+      - 'writing/posts/en/*.md'
       - 'notes/posts/**.md'
       - 'scripts/build_writing.py'
       - 'scripts/build_notes.py'
@@ -56,4 +57,4 @@ jobs:
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
           commit_message: "Auto-build site from markdown"
-          file_pattern: writing/*.html notes/*.html index.html sitemap.xml llms.txt writing/feed.xml notes/feed.xml
+          file_pattern: writing/*.html writing/en/*.html notes/*.html index.html sitemap.xml llms.txt writing/feed.xml notes/feed.xml
