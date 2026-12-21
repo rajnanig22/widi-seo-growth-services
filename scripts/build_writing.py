@@ -55,20 +55,26 @@ from rss import write_feed
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 POSTS_DIR = os.path.join(ROOT, "writing", "posts")
+EN_POSTS_DIR = os.path.join(POSTS_DIR, "en")
 OUTPUT_DIR = os.path.join(ROOT, "writing")
+EN_OUTPUT_DIR = os.path.join(OUTPUT_DIR, "en")
 SITE_URL = "https://widiginanjar.com"
 GA_ID = "G-XMWESDJT49"
 
-# Indonesian month names, so the script does not depend on the server locale.
+# Month names, so the script does not depend on the server locale.
 MONTHS_ID = [
     "Januari", "Februari", "Maret", "April", "Mei", "Juni",
     "Juli", "Agustus", "September", "Oktober", "November", "Desember",
+]
+MONTHS_EN = [
+    "January", "February", "March", "April", "May", "June",
+    "July", "August", "September", "October", "November", "December",
 ]
 
 # Shared <head> start (analytics, fonts). Placeholders use %%NAME%% tokens
 # so the CSS braces do not need escaping.
 HEAD_COMMON = """<!DOCTYPE html>
-<html lang="id">
+<html lang="%%HTML_LANG%%">
 <head>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=%%GA_ID%%"></script>
@@ -166,7 +172,7 @@ FOOTER = """<footer class="sitefoot">
 ARTICLE_TEMPLATE = HEAD_COMMON + """
 <title>%%SEO_TITLE%% | Widi Ginanjar</title>
 <meta name="description" content="%%DESCRIPTION%%">
-<link rel="canonical" href="%%CANONICAL%%">
+<link rel="canonical" href="%%CANONICAL%%">%%HREFLANG_LINKS%%
 <link rel="alternate" type="application/rss+xml" title="Esai Widi Ginanjar" href="/writing/feed.xml">
 
 <meta property="og:type" content="article">
@@ -174,7 +180,7 @@ ARTICLE_TEMPLATE = HEAD_COMMON + """
 <meta property="og:description" content="%%DESCRIPTION%%">
 <meta property="og:url" content="%%CANONICAL%%">
 <meta property="og:image" content="%%OG_IMAGE%%">
-<meta property="og:locale" content="id_ID">
+<meta property="og:locale" content="%%OG_LOCALE%%">
 <meta property="og:site_name" content="Widi Ginanjar">
 <meta name="twitter:card" content="summary_large_image">
 
@@ -184,7 +190,7 @@ ARTICLE_TEMPLATE = HEAD_COMMON + """
   "@type": "Article",
   "image": "%%OG_IMAGE%%",
   "headline": %%TITLE_JSON%%,%%ALT_HEADLINE%%
-  "inLanguage": "id",
+  "inLanguage": "%%IN_LANGUAGE%%",
   "author": { "@type": "Person", "@id": "https://widiginanjar.com/#person", "name": "Widi Ginanjar", "url": "https://widiginanjar.com/about.html" },
   "mainEntityOfPage": "%%CANONICAL%%",
   "datePublished": "%%DATE%%",
@@ -448,6 +454,12 @@ ARTICLE_TEMPLATE = HEAD_COMMON + """
   .author-line a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
   .author-line + .reply-line { margin-top: 24px; }
   .reply-line + .end-actions { margin-top: 24px; padding-top: 0; border-top: 0; }
+  /* optional language edition switcher in top byline and side column */
+  .art-hero .meta a.meta-lang { color: inherit; font-weight: 500; text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+  .art-hero:not(.no-cover) .meta a.meta-lang { color: #FFFFFF; }
+  @media (max-width: 760px) { .art-hero:not(.no-cover) .meta a.meta-lang { color: var(--ink); } }
+  .art-hero.no-cover .meta a.meta-lang { color: var(--ink); }
+  .art-side .side-en a { color: var(--ink); font-weight: 500; text-decoration: underline; text-underline-offset: 3px; }
 </style>
 </head>
 <body>
@@ -458,27 +470,27 @@ ARTICLE_TEMPLATE = HEAD_COMMON + """
     <div>
       <span class="eyebrow">%%TAG_LABEL%%</span>
       <h1>%%TITLE%%</h1>
-%%SUBTITLE_BLOCK%%      <p class="meta"><span>Widi Ginanjar</span> &middot; <span>%%DATE_DISPLAY%%</span> &middot; <span>%%READ_TIME%%</span></p>
+%%SUBTITLE_BLOCK%%      <p class="meta"><span>Widi Ginanjar</span> &middot; <span>%%DATE_DISPLAY%%</span> &middot; <span>%%READ_TIME%%</span>%%LANG_META%%</p>
     </div>
 %%COVER_BLOCK%%  </header>
 
   <div class="art-body">
-  <aside class="art-side" aria-label="Tentang esai ini">
+  <aside class="art-side" aria-label="%%SIDE_ARIA%%">
 %%SIDE_EXTRA%%  </aside>
   <article>
 %%CONTENT%%
   </article>
 %%NOTE_BLOCK%%
-  <p class="author-line">Widi Ginanjar bekerja di community programs dan applied research, terutama isu sustainability. Kini ia bekerja part-time di Bamboo Village Trust. <a href="/about.html">Tentang saya <span aria-hidden="true">&rarr;</span></a></p>
-  <p class="reply-line">Punya cerita serupa, atau pendapat lain? Kirim lewat <a href="mailto:hello@widiginanjar.com?subject=%%REPLY_SUBJECT%%" onclick="gtag('event','essay_end_click',{'action':'reply_email'});">email</a> atau <a href="https://ig.me/m/wdwynson" target="_blank" rel="noopener noreferrer" onclick="gtag('event','essay_end_click',{'action':'reply_instagram'});">DM Instagram</a>.</p>
+  <p class="author-line">%%AUTHOR_LINE%%</p>
+  <p class="reply-line">%%REPLY_LINE%%</p>
   <div class="end-actions">
-    <a class="btn btn-primary" href="/writing/" onclick="gtag('event','essay_end_click',{'action':'more_essays'});">Baca esai lainnya <span aria-hidden="true">&rarr;</span></a>
-    <a class="btn" href="%%WA_SHARE%%" target="_blank" rel="noopener noreferrer" onclick="gtag('event','essay_end_click',{'action':'share_whatsapp'});">Bagikan ke WhatsApp</a>
+    <a class="btn btn-primary" href="/writing/" onclick="gtag('event','essay_end_click',{'action':'more_essays'});">%%MORE_ESSAYS_LABEL%% <span aria-hidden="true">&rarr;</span></a>
+    <a class="btn" href="%%WA_SHARE%%" target="_blank" rel="noopener noreferrer" onclick="gtag('event','essay_end_click',{'action':'share_whatsapp'});">%%WA_LABEL%%</a>
   </div>
   </div>
 %%RELATED%%</div>
 
-<a class="to-top" href="#" aria-label="Kembali ke atas">&uarr; Ke atas</a>
+<a class="to-top" href="#" aria-label="%%TOP_ARIA%%">&uarr; %%TOP_LABEL%%</a>
 <script>
   (function () {
     var b = document.querySelector('.to-top');
@@ -831,9 +843,11 @@ def fill(template, values):
     return template
 
 
-def load_posts():
+def load_posts(folder=POSTS_DIR):
     posts = []
-    for path in sorted(glob.glob(os.path.join(POSTS_DIR, "*.md"))):
+    if not os.path.isdir(folder):
+        return posts
+    for path in sorted(glob.glob(os.path.join(folder, "*.md"))):
         with open(path, "r", encoding="utf-8") as f:
             raw = f.read()
         match = re.match(r"^---\s*\n(.*?)\n---\s*\n(.*)$", raw, re.DOTALL)
@@ -868,10 +882,39 @@ def format_date(date_value):
         return text
 
 
+def format_date_en(date_value):
+    """'2026-12-11' -> '11 December 2026'. Falls back to the raw string if unparseable."""
+    text = str(date_value)
+    try:
+        d = datetime.datetime.strptime(text[:10], "%Y-%m-%d")
+        return f"{d.day} {MONTHS_EN[d.month - 1]} {d.year}"
+    except ValueError:
+        return text
+
+
 def reading_time(text):
     """About 200 words per minute, minimum 1 minute."""
     words = re.findall(r"\w+", text)
     return f"{max(1, math.ceil(len(words) / 200))} menit baca"
+
+
+def reading_time_en(text):
+    """About 200 words per minute, minimum 1 minute."""
+    words = re.findall(r"\w+", text)
+    return f"{max(1, math.ceil(len(words) / 200))} min read"
+
+
+def hreflang_html(id_slug, en_slug):
+    """Bidirectional hreflang alternate links when an essay has both Indonesian and English editions."""
+    if not id_slug or not en_slug:
+        return ""
+    id_url = f"{SITE_URL}/writing/{html.escape(id_slug, quote=True)}.html"
+    en_url = f"{SITE_URL}/writing/en/{html.escape(en_slug, quote=True)}.html"
+    return (
+        f'\n<link rel="alternate" hreflang="id" href="{id_url}">'
+        f'\n<link rel="alternate" hreflang="en" href="{en_url}">'
+        f'\n<link rel="alternate" hreflang="x-default" href="{en_url}">'
+    )
 
 
 ALL_POSTS = []
@@ -907,12 +950,68 @@ def related_html(post, count=3):
             '    <div class="related-cards">\n' + "\n".join(cards) + '\n    </div>\n  </section>\n')
 
 
-def build_article(post):
+RELATED_EN_CARD_TEMPLATE = """      <a class="r-card" href="%%HREF%%" onclick="gtag('event','essay_end_click',{'action':'related'});">
+        %%THUMB%%
+        <span class="r-tag">%%TAG_LABEL%%</span>
+        <h3 lang="%%TITLE_LANG%%">%%TITLE%%</h3>
+        <p lang="%%TEXT_LANG%%">%%TEXT%%</p>
+      </a>"""
+
+
+def related_en_html(en_post, en_by_id_slug, count=3):
+    """'More essays' at the end of an English essay: other English editions first, then same tag, then newest."""
+    id_slug = str(en_post.get("id_slug") or "")
+    others = [p for p in ALL_POSTS if p["slug"] != id_slug and p["slug"] != en_post["slug"]]
+    if not others:
+        return ""
+    tag = str(en_post.get("tag", ""))
+    with_en = [p for p in others if p["slug"] in en_by_id_slug]
+    picked = with_en[:count]
+    picked += [p for p in others if p not in picked and str(p.get("tag", "")) == tag][:count - len(picked)]
+    picked += [p for p in others if p not in picked][:count - len(picked)]
+    cards = []
+    for p in picked:
+        ep = en_by_id_slug.get(p["slug"])
+        if ep:
+            href = f"/writing/en/{ep['slug']}.html"
+            title_txt = str(ep.get("title", ""))
+            title_lang = "en"
+            desc_txt = str(ep.get("description", ""))
+            text_lang = "en"
+            thumb = thumb_html(ep)
+            label = card_label(ep)
+        else:
+            href = f"/writing/{p['slug']}.html"
+            title_txt = str(p.get("title", ""))
+            title_lang = "id"
+            en_desc = str(p.get("description_en") or "").strip()
+            desc_txt = en_desc or str(p.get("question") or p.get("description", ""))
+            text_lang = "en" if en_desc else "id"
+            thumb = thumb_html(p)
+            label = card_label(p)
+        cards.append(fill(RELATED_EN_CARD_TEMPLATE, {
+            "HREF": html.escape(href, quote=True),
+            "THUMB": thumb,
+            "TAG_LABEL": label,
+            "TITLE_LANG": title_lang,
+            "TITLE": html.escape(title_txt, quote=True),
+            "TEXT_LANG": text_lang,
+            "TEXT": html.escape(desc_txt, quote=True),
+        }))
+    return ('  <section class="related" aria-labelledby="related-title">\n'
+            '    <h2 class="related-head" id="related-title">More essays</h2>\n'
+            '    <div class="related-cards">\n' + "\n".join(cards) + '\n    </div>\n  </section>\n')
+
+
+def build_article(post, en_by_slug=None):
     title_raw = str(post.get("title", "Tanpa judul"))
     description_raw = str(post.get("description", ""))
     slug = post["slug"]
     canonical = f"{SITE_URL}/writing/{slug}.html"
     date = str(post.get("date", ""))[:10]
+
+    en_slug = str(post.get("en_slug") or "").strip()
+    has_en = bool(en_slug and en_by_slug and en_slug in en_by_slug)
 
     body_html = markdown.markdown(post["body_md_article"], extensions=["extra", "sane_lists"])
     # Indent the generated body so the page source stays readable.
@@ -952,8 +1051,15 @@ def build_article(post):
     # Each line shows only when the essay has the data.
     side_extra = ""
     en = str(post.get("description_en") or "").strip()
-    if en:
+    en_href = f"/writing/en/{html.escape(en_slug, quote=True)}.html" if has_en else ""
+    if en and has_en:
+        side_extra += (f'    <p class="side-en" lang="en"><span class="side-en-label">In English.</span> '
+                       f'{html.escape(en)} <a href="{en_href}">Read in English &rarr;</a></p>\n')
+    elif en:
         side_extra += f'    <p class="side-en" lang="en"><span class="side-en-label">In English.</span> {html.escape(en)}</p>\n'
+    elif has_en:
+        side_extra += f'    <p class="side-en" lang="en"><a href="{en_href}">Read in English &rarr;</a></p>\n'
+
     place = str(post.get("place") or "").strip()
     if place:
         side_extra += f'    <p class="side-line">{html.escape(place)}</p>\n'
@@ -967,7 +1073,31 @@ def build_article(post):
     topic_slug = re.sub(r"[^a-z0-9]+", "-", tag.lower()).strip("-")
     side_extra += f'    <p class="side-topic"><a href="/writing/#{topic_slug}">{html.escape(tag_en(tag, plural=True))}</a></p>\n'
 
+    lang_meta = (f' &middot; <span><a class="meta-lang" href="{en_href}" lang="en">Read in English &rarr;</a></span>'
+                 if has_en else "")
+    reply_subject = urllib.parse.quote("Tentang esai: " + title_raw)
+    author_line = ('Widi Ginanjar bekerja di community programs dan applied research, terutama isu sustainability. '
+                   'Kini ia bekerja part-time di Bamboo Village Trust. '
+                   '<a href="/about.html">Tentang saya <span aria-hidden="true">&rarr;</span></a>')
+    reply_line = (f'Punya cerita serupa, atau pendapat lain? Kirim lewat '
+                  f'<a href="mailto:hello@widiginanjar.com?subject={reply_subject}" '
+                  f'onclick="gtag(\'event\',\'essay_end_click\',{{\'action\':\'reply_email\'}});">email</a> atau '
+                  f'<a href="https://ig.me/m/wdwynson" target="_blank" rel="noopener noreferrer" '
+                  f'onclick="gtag(\'event\',\'essay_end_click\',{{\'action\':\'reply_instagram\'}});">DM Instagram</a>.')
+
     page = fill(ARTICLE_TEMPLATE, {
+        "HTML_LANG": "id",
+        "OG_LOCALE": "id_ID",
+        "IN_LANGUAGE": "id",
+        "HREFLANG_LINKS": hreflang_html(slug, en_slug) if has_en else "",
+        "LANG_META": lang_meta,
+        "SIDE_ARIA": "Tentang esai ini",
+        "AUTHOR_LINE": author_line,
+        "REPLY_LINE": reply_line,
+        "MORE_ESSAYS_LABEL": "Baca esai lainnya",
+        "WA_LABEL": "Bagikan ke WhatsApp",
+        "TOP_ARIA": "Kembali ke atas",
+        "TOP_LABEL": "Ke atas",
         "GA_ID": GA_ID,
         "SITE_URL": SITE_URL,
         "TITLE": html.escape(title_raw, quote=True),
@@ -999,9 +1129,126 @@ def build_article(post):
         "COVER_BLOCK": cover_block,
         "HERO_CLASS": "" if cover_block else " no-cover",
         "RELATED": related_html(post),
-        "REPLY_SUBJECT": urllib.parse.quote("Tentang esai: " + title_raw),
     })
     out_path = os.path.join(OUTPUT_DIR, f"{slug}.html")
+    with open(out_path, "w", encoding="utf-8") as f:
+        f.write(page)
+    print(f"Built {out_path}")
+
+
+def build_en_article(post, id_by_slug, en_by_id_slug):
+    """Builds an optional English edition from writing/posts/en/<slug>.md to writing/en/<slug>.html."""
+    os.makedirs(EN_OUTPUT_DIR, exist_ok=True)
+    title_raw = str(post.get("title", "Untitled"))
+    description_raw = str(post.get("description", ""))
+    slug = post["slug"]
+    id_slug = str(post.get("id_slug") or "").strip()
+    id_post = id_by_slug.get(id_slug) if id_slug else None
+    canonical = f"{SITE_URL}/writing/en/{slug}.html"
+    date = str(post.get("date", ""))[:10]
+
+    body_html = markdown.markdown(post["body_md_article"], extensions=["extra", "sane_lists"])
+    body_html = "\n".join("    " + line if line else line for line in body_html.splitlines())
+
+    note = post.get("note")
+    note_block = f'\n  <p class="note">{html.escape(str(note), quote=True)}</p>' if note else ""
+
+    subtitle = post.get("subtitle")
+    subtitle_block = f'      <p class="subtitle">{html.escape(str(subtitle), quote=True)}</p>\n' if subtitle else ""
+
+    image = str(post.get("image") or "").strip()
+    if image.startswith("http"):
+        og_image = image
+    elif image.startswith("/"):
+        og_image = SITE_URL + image
+    elif image:
+        og_image = f"{SITE_URL}/writing/{image}"
+    else:
+        og_image = f"{SITE_URL}/og-home.jpg?v=2"
+    cover_src = og_image[len(SITE_URL):] if image else ""
+    cover_block = f'    <img class="cover" src="{cover_src}" alt="" width="1200" height="630">\n' if cover_src else ""
+
+    date_display = format_date_en(date)
+    if post.get("republished"):
+        date_display = "First published " + date_display
+    read_time = reading_time_en(post["body_md"])
+    word_count = "{:,}".format(len(re.findall(r"\w+", post["body_md"])))
+
+    side_extra = ""
+    if id_post:
+        id_href = f"/writing/{html.escape(id_slug, quote=True)}.html"
+        id_title = str(id_post.get("title") or id_slug)
+        side_extra += (f'    <p class="side-en">Originally published in Bahasa Indonesia as '
+                       f'<a href="{id_href}" lang="id">{html.escape(id_title)}</a>.</p>\n')
+    place = str(post.get("place") or "").strip()
+    if place:
+        side_extra += f'    <p class="side-line">{html.escape(place)}</p>\n'
+    side_extra += f'    <p class="side-line">{word_count} words</p>\n'
+    m = re.search(r"<h([23])>Sources</h\1>\s*<(ol|ul)>(.*?)</\2>", body_html, re.S)
+    if m:
+        body_html = body_html.replace(m.group(0), m.group(0).replace(f"<h{m.group(1)}>Sources", f'<h{m.group(1)} id="sources">Sources', 1), 1)
+        n_src = m.group(3).count("<li")
+        side_extra += f'    <p class="side-line"><a href="#sources">{n_src} {"source" if n_src == 1 else "sources"}</a></p>\n'
+    tag = str(post.get("tag", "tulisan"))
+    topic_slug = re.sub(r"[^a-z0-9]+", "-", tag.lower()).strip("-")
+    side_extra += f'    <p class="side-topic"><a href="/writing/#{topic_slug}">{html.escape(tag_en(tag, plural=True))}</a></p>\n'
+
+    lang_meta = (f' &middot; <span><a class="meta-lang" href="/writing/{html.escape(id_slug, quote=True)}.html" '
+                 f'lang="id">Baca dalam Bahasa Indonesia &rarr;</a></span>' if id_post else "")
+    reply_subject = urllib.parse.quote("On essay: " + title_raw)
+    author_line = ('Widi Ginanjar works on community programs and applied research, mostly on sustainability. '
+                   'He currently works part-time at Bamboo Village Trust. '
+                   '<a href="/about.html">About <span aria-hidden="true">&rarr;</span></a>')
+    reply_line = (f'Have a similar story, or a different take? Send a note by '
+                  f'<a href="mailto:hello@widiginanjar.com?subject={reply_subject}" '
+                  f'onclick="gtag(\'event\',\'essay_end_click\',{{\'action\':\'reply_email\'}});">email</a> or '
+                  f'<a href="https://ig.me/m/wdwynson" target="_blank" rel="noopener noreferrer" '
+                  f'onclick="gtag(\'event\',\'essay_end_click\',{{\'action\':\'reply_instagram\'}});">Instagram DM</a>.')
+
+    page = fill(ARTICLE_TEMPLATE, {
+        "HTML_LANG": "en",
+        "OG_LOCALE": "en_US",
+        "IN_LANGUAGE": "en",
+        "HREFLANG_LINKS": hreflang_html(id_slug, slug) if id_post else "",
+        "LANG_META": lang_meta,
+        "SIDE_ARIA": "About this essay",
+        "AUTHOR_LINE": author_line,
+        "REPLY_LINE": reply_line,
+        "MORE_ESSAYS_LABEL": "More essays",
+        "WA_LABEL": "Share on WhatsApp",
+        "TOP_ARIA": "Back to top",
+        "TOP_LABEL": "Top",
+        "GA_ID": GA_ID,
+        "SITE_URL": SITE_URL,
+        "TITLE": html.escape(title_raw, quote=True),
+        "TITLE_JSON": json.dumps(title_raw, ensure_ascii=False),
+        "ALT_HEADLINE": (f'\n  "alternativeHeadline": {json.dumps(str(id_post["title"]), ensure_ascii=False)},' if id_post and id_post.get("title") else ""),
+        "SEO_TITLE": html.escape(str(post.get("seo_title") or title_raw), quote=True),
+        "DESCRIPTION": html.escape(description_raw, quote=True),
+        "DESCRIPTION_JSON": json.dumps(description_raw, ensure_ascii=False),
+        "CANONICAL": canonical,
+        "DATE": date,
+        "DATE_MODIFIED": sort_date(post) or date,
+        "DATE_DISPLAY": date_display,
+        "READ_TIME": read_time,
+        "TAG": html.escape(tag),
+        "TAG_LABEL": card_label(post),
+        "TAG_SLUG": topic_slug,
+        "WORD_COUNT": word_count,
+        "CONTENT": body_html,
+        "SIDE_EXTRA": side_extra,
+        "NOTE_BLOCK": note_block,
+        "WA_SHARE": "https://wa.me/?text=" + urllib.parse.quote(
+            f"{title_raw} {canonical}?utm_source=whatsapp&utm_medium=social&utm_campaign=share_button"),
+        "SUBTITLE_BLOCK": subtitle_block,
+        "OG_IMAGE": og_image,
+        "NAV": NAV,
+        "FOOTER": FOOTER,
+        "COVER_BLOCK": cover_block,
+        "HERO_CLASS": "" if cover_block else " no-cover",
+        "RELATED": related_en_html(post, en_by_id_slug),
+    })
+    out_path = os.path.join(EN_OUTPUT_DIR, f"{slug}.html")
     with open(out_path, "w", encoding="utf-8") as f:
         f.write(page)
     print(f"Built {out_path}")
@@ -1166,7 +1413,7 @@ def build_index(posts):
         })
         for p in posts
     )
-    page = fill(INDEX_TEMPLATE, {"GA_ID": GA_ID, "SITE_URL": SITE_URL, "CARDS": cards, "FILTER": filter_html(posts), "NAV": NAV, "FOOTER": FOOTER})
+    page = fill(INDEX_TEMPLATE, {"HTML_LANG": "id", "GA_ID": GA_ID, "SITE_URL": SITE_URL, "CARDS": cards, "FILTER": filter_html(posts), "NAV": NAV, "FOOTER": FOOTER})
     out_path = os.path.join(OUTPUT_DIR, "index.html")
     with open(out_path, "w", encoding="utf-8") as f:
         f.write(page)
@@ -1174,13 +1421,20 @@ def build_index(posts):
 
 
 def main():
-    posts = load_posts()
+    posts = load_posts(POSTS_DIR)
     if not posts:
         print("No posts found in writing/posts/, nothing to build.")
         return
+    en_posts = load_posts(EN_POSTS_DIR)
+    id_by_slug = {p["slug"]: p for p in posts}
+    en_by_slug = {p["slug"]: p for p in en_posts}
+    en_by_id_slug = {str(p["id_slug"]).strip(): p for p in en_posts if p.get("id_slug")}
+
     ALL_POSTS[:] = posts
     for post in posts:
-        build_article(post)
+        build_article(post, en_by_slug=en_by_slug)
+    for en_post in en_posts:
+        build_en_article(en_post, id_by_slug=id_by_slug, en_by_id_slug=en_by_id_slug)
     build_index(posts)
     update_homepage(posts)
     build_feed(posts)

@@ -79,8 +79,12 @@ class PageParser(HTMLParser):
             self.links.append((a["href"], self.getpos()[0]))
         if tag in ("img", "source") and a.get("src"):
             self.links.append((a["src"], self.getpos()[0]))
-        if tag == "link" and a.get("rel") in ("stylesheet", "icon") and a.get("href"):
-            self.links.append((a["href"], self.getpos()[0]))
+        if tag == "link" and a.get("rel") in ("stylesheet", "icon", "alternate") and a.get("href"):
+            href = a["href"]
+            if href.startswith("https://widiginanjar.com/"):
+                href = href[len("https://widiginanjar.com"):]
+            if href.startswith("/"):
+                self.links.append((href, self.getpos()[0]))
         if tag == "meta":
             if a.get("name") == "description":
                 self.description = a.get("content", "")
@@ -185,6 +189,15 @@ def check_posts(folder, fields, kind):
         if kind == "note" and front.get("tag") and str(front["tag"]) not in NOTE_TAGS:
             report("error", name, f"tag \"{front['tag']}\" is not one of the six official tags in writing_guide.md.", 1)
 
+        if kind == "essay" and front.get("en_slug"):
+            en_md = os.path.join(ROOT, "writing", "posts", "en", f"{front['en_slug']}.md")
+            if not os.path.isfile(en_md):
+                report("error", name, f"en_slug \"{front['en_slug']}\" has no matching writing/posts/en/{front['en_slug']}.md.", 1)
+        if kind == "essay_en" and front.get("id_slug"):
+            id_md = os.path.join(ROOT, "writing", "posts", f"{front['id_slug']}.md")
+            if not os.path.isfile(id_md):
+                report("error", name, f"id_slug \"{front['id_slug']}\" has no matching writing/posts/{front['id_slug']}.md.", 1)
+
         for i, line in enumerate(raw.splitlines(), 1):
             if "—" in line or "–" in line or re.search(r"\s--\s", line):
                 report("error", name, "Em dash or double hyphen. Use a period, comma, colon, or parentheses.", i)
@@ -205,6 +218,8 @@ def check_images():
 
 def main():
     check_posts("writing/posts", ESSAY_FIELDS, "essay")
+    if os.path.isdir(os.path.join(ROOT, "writing", "posts", "en")):
+        check_posts("writing/posts/en", ESSAY_FIELDS, "essay_en")
     check_posts("notes/posts", NOTE_FIELDS, "note")
     check_pages()
     check_images()

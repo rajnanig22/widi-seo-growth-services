@@ -7,6 +7,7 @@ tag: riset kecil
 topic: Economy
 date: 2026-12-04
 slug: harga-joki-skripsi
+en_slug: thesis-ghostwriting-prices-indonesia
 question: "Kenapa pasar joki skripsi bisa seterbuka ini?"
 title_en: "Just Checking the Price of Thesis Ghostwriting"
 description_en: "83 thesis ghostwriting ads across 8 Indonesian cities: prices per chapter, the words sellers use, and the gaps that keep the market alive."

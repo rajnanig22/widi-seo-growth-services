@@ -341,6 +341,12 @@
   .author-line a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
   .author-line + .reply-line { margin-top: 24px; }
   .reply-line + .end-actions { margin-top: 24px; padding-top: 0; border-top: 0; }
+  /* optional language edition switcher in top byline and side column */
+  .art-hero .meta a.meta-lang { color: inherit; font-weight: 500; text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+  .art-hero:not(.no-cover) .meta a.meta-lang { color: #FFFFFF; }
+  @media (max-width: 760px) { .art-hero:not(.no-cover) .meta a.meta-lang { color: var(--ink); } }
+  .art-hero.no-cover .meta a.meta-lang { color: var(--ink); }
+  .art-side .side-en a { color: var(--ink); font-weight: 500; text-decoration: underline; text-underline-offset: 3px; }
 </style>
 </head>
 <body>
