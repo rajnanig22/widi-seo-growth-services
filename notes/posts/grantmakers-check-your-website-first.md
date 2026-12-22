@@ -26,15 +26,15 @@ I audited a membership-based impact network whose work was genuinely strong. Rea
 
 <figure>
   <svg viewBox="0 0 600 190" xmlns="http://www.w3.org/2000/svg">
-    <text x="0" y="20" font-family="IBM Plex Mono, monospace" font-size="11" fill="#5C615A">search traffic share, per 100 visitors</text>
-    <text x="0" y="60" font-family="Inter, sans-serif" font-size="13" fill="#1C1F1B">This organisation</text>
-    <rect x="0" y="70" width="196" height="22" rx="4" fill="#E7F0EB"/>
-    <rect x="0" y="70" width="70" height="22" rx="4" fill="#2F6F5E"/>
-    <text x="78" y="86" font-family="IBM Plex Mono, monospace" font-size="12" fill="#1C1F1B">14</text>
-    <text x="0" y="130" font-family="Inter, sans-serif" font-size="13" fill="#1C1F1B">Comparable organisations</text>
-    <rect x="0" y="140" width="392" height="22" rx="4" fill="#E7F0EB"/>
-    <rect x="0" y="140" width="200" height="22" rx="4" fill="#2F6F5E"/>
-    <text x="208" y="156" font-family="IBM Plex Mono, monospace" font-size="12" fill="#1C1F1B">40</text>
+    <text x="0" y="20" font-family="IBM Plex Mono, monospace" font-size="11" fill="#6B6B6B">search traffic share, per 100 visitors</text>
+    <text x="0" y="60" font-family="Inter, sans-serif" font-size="13" fill="#111111">This organisation</text>
+    <rect x="0" y="70" width="196" height="22" rx="4" fill="#F2F2F2"/>
+    <rect x="0" y="70" width="70" height="22" rx="4" fill="#111111"/>
+    <text x="78" y="86" font-family="IBM Plex Mono, monospace" font-size="12" fill="#111111">14</text>
+    <text x="0" y="130" font-family="Inter, sans-serif" font-size="13" fill="#111111">Comparable organisations</text>
+    <rect x="0" y="140" width="392" height="22" rx="4" fill="#F2F2F2"/>
+    <rect x="0" y="140" width="200" height="22" rx="4" fill="#111111"/>
+    <text x="208" y="156" font-family="IBM Plex Mono, monospace" font-size="12" fill="#111111">40</text>
   </svg>
   <figcaption>Same sector, same relative credibility. One canonical tag was the difference.</figcaption>
 </figure>
@@ -43,18 +43,18 @@ The cause wasn't a lack of content or credibility. It was a canonical tag, quiet
 
 <figure>
   <svg viewBox="0 0 600 200" xmlns="http://www.w3.org/2000/svg">
-    <rect x="20" y="30" width="160" height="110" rx="8" fill="#FAFAF7" stroke="#E1DED4" stroke-width="1.5"/>
-    <text x="100" y="70" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" fill="#1C1F1B">Real page</text>
-    <text x="100" y="90" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" fill="#5C615A">full programme detail</text>
-    <path d="M180 85 C 260 85, 260 85, 340 85" stroke="#2F6F5E" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
-    <text x="260" y="70" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10.5" fill="#2F6F5E">canonical points here</text>
-    <rect x="340" y="30" width="160" height="110" rx="8" fill="#FAFAF7" stroke="#E1DED4" stroke-width="1.5"/>
-    <text x="420" y="70" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" fill="#1C1F1B">Thin page</text>
-    <text x="420" y="90" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" fill="#5C615A">little real content</text>
-    <text x="300" y="175" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" fill="#1C1F1B">Search engines index and rank the thin page. The real one stays invisible.</text>
+    <rect x="20" y="30" width="160" height="110" rx="8" fill="#FFFFFF" stroke="#E4E4E4" stroke-width="1.5"/>
+    <text x="100" y="70" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" fill="#111111">Real page</text>
+    <text x="100" y="90" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" fill="#6B6B6B">full programme detail</text>
+    <path d="M180 85 C 260 85, 260 85, 340 85" stroke="#111111" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+    <text x="260" y="70" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10.5" fill="#111111">canonical points here</text>
+    <rect x="340" y="30" width="160" height="110" rx="8" fill="#F2F2F2" stroke="#111111" stroke-width="1.5"/>
+    <text x="420" y="70" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" fill="#111111">Thin page</text>
+    <text x="420" y="90" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" fill="#6B6B6B">little real content</text>
+    <text x="300" y="175" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" fill="#111111">Search engines index and rank the thin page. The real one stays invisible.</text>
     <defs>
       <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
-        <path d="M0,0 L8,4 L0,8 Z" fill="#2F6F5E"/>
+        <path d="M0,0 L8,4 L0,8 Z" fill="#111111"/>
       </marker>
     </defs>
   </svg>

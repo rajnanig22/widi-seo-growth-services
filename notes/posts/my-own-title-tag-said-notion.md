@@ -25,22 +25,22 @@ This isn't a rare mistake. [Analysis of 40,000 sites by SE Ranking](https://sera
 
 <figure>
   <svg viewBox="0 0 600 170" xmlns="http://www.w3.org/2000/svg">
-    <text x="0" y="20" font-family="IBM Plex Mono, monospace" font-size="11" fill="#5C615A">what a non-rendering crawler actually saw</text>
-    <rect x="0" y="35" width="600" height="50" rx="6" fill="#FAEEDA" stroke="#E1DED4" stroke-width="1.5"/>
-    <text x="16" y="55" font-family="IBM Plex Mono, monospace" font-size="12" fill="#1C1F1B">&lt;title&gt;</text>
-    <text x="80" y="55" font-family="Inter, sans-serif" font-size="12" fill="#1C1F1B">Notion</text>
-    <text x="16" y="73" font-family="IBM Plex Mono, monospace" font-size="11" fill="#5C615A">Notion's own generic product description, unrelated to my content</text>
-    <rect x="0" y="100" width="600" height="50" rx="6" fill="#E7F0EB" stroke="#E1DED4" stroke-width="1.5"/>
-    <text x="16" y="120" font-family="IBM Plex Mono, monospace" font-size="12" fill="#1C1F1B">&lt;title&gt;</text>
-    <text x="80" y="120" font-family="Inter, sans-serif" font-size="12" fill="#1C1F1B">Widi Ginanjar | SEO &amp; Growth Services</text>
-    <text x="16" y="138" font-family="IBM Plex Mono, monospace" font-size="11" fill="#2F6F5E">specific, accurate, written for this page and no other</text>
+    <text x="0" y="20" font-family="IBM Plex Mono, monospace" font-size="11" fill="#6B6B6B">what a non-rendering crawler actually saw</text>
+    <rect x="0" y="35" width="600" height="50" rx="6" fill="#FFFFFF" stroke="#E4E4E4" stroke-width="1.5"/>
+    <text x="16" y="55" font-family="IBM Plex Mono, monospace" font-size="12" fill="#111111">&lt;title&gt;</text>
+    <text x="80" y="55" font-family="Inter, sans-serif" font-size="12" fill="#111111">Notion</text>
+    <text x="16" y="73" font-family="IBM Plex Mono, monospace" font-size="11" fill="#6B6B6B">Notion's own generic product description, unrelated to my content</text>
+    <rect x="0" y="100" width="600" height="50" rx="6" fill="#F2F2F2" stroke="#111111" stroke-width="1.5"/>
+    <text x="16" y="120" font-family="IBM Plex Mono, monospace" font-size="12" fill="#111111">&lt;title&gt;</text>
+    <text x="80" y="120" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#111111">Widi Ginanjar | SEO Consulting</text>
+    <text x="16" y="138" font-family="IBM Plex Mono, monospace" font-size="11" fill="#111111">specific, accurate, written for this page and no other</text>
   </svg>
   <figcaption>Same content, two very different first impressions to anything that doesn't run JavaScript</figcaption>
 </figure>
 
 ## The fix, and the more useful lesson
 
-The fix itself was straightforward: move the front door of the portfolio to a plain static HTML page I fully control, with hand-written title tags, meta descriptions, and structured data. That's what this site is now. The detailed case studies still live on Notion, but the page people actually land on first, and the one crawlers see, is one I built by hand.
+The fix itself was straightforward: move the front door of the portfolio to a plain static HTML page I fully control, with hand-written title tags, meta descriptions, and structured data. That's what this site is now. At first I kept the detailed notes on Notion before moving everything onto this site, while making sure the front door crawlers actually see was one I built by hand.
 
 The more useful lesson is the order I did things in. I'd been telling myself the portfolio was "done" because it looked right in a browser. I hadn't checked what it looked like to anything else. That's an easy mistake to make precisely because it's invisible from the inside: everything about the experience of visiting your own site feels fine, right up until you look at it the way a machine does.
 
