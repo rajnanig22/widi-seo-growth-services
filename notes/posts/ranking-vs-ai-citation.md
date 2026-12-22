@@ -22,16 +22,16 @@ Then I scrolled up to the AI Overview sitting above those results, for the exact
 
 <figure>
   <svg viewBox="0 0 600 210" xmlns="http://www.w3.org/2000/svg">
-    <text x="0" y="20" font-family="IBM Plex Mono, monospace" font-size="11" fill="#6B6B6B">same search, two different outcomes</text>
-    <rect x="0" y="40" width="280" height="150" rx="8" fill="#F2F2F2" stroke="#E4E4E4" stroke-width="1.5"/>
-    <text x="140" y="68" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10.5" fill="#6B6B6B">google organic results</text>
-    <text x="140" y="100" text-anchor="middle" font-family="Inter, sans-serif" font-size="13" fill="#111111">#1 LinkedIn</text>
-    <text x="140" y="124" text-anchor="middle" font-family="Inter, sans-serif" font-size="13" fill="#111111" font-weight="600">#2 widiginanjar.com</text>
-    <text x="140" y="148" text-anchor="middle" font-family="Inter, sans-serif" font-size="13" fill="#111111">#3 other profiles</text>
-    <rect x="320" y="40" width="280" height="150" rx="8" fill="#F2F2F2" stroke="#E4E4E4" stroke-width="1.5"/>
-    <text x="460" y="68" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10.5" fill="#6B6B6B">ai overview, sources cited</text>
-    <text x="460" y="110" text-anchor="middle" font-family="Inter, sans-serif" font-size="13" fill="#111111">LinkedIn</text>
-    <text x="460" y="140" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="11" fill="#6B6B6B">(nothing else cited)</text>
+    <text x="0" y="20" font-family="IBM Plex Mono, monospace" font-size="11" fill="#6B665E">same search, two different outcomes</text>
+    <rect x="0" y="40" width="280" height="150" rx="8" fill="#F2EFE9" stroke="#E4DFD7" stroke-width="1.5"/>
+    <text x="140" y="68" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10.5" fill="#6B665E">google organic results</text>
+    <text x="140" y="100" text-anchor="middle" font-family="Inter, sans-serif" font-size="13" fill="#1C1B18">#1 LinkedIn</text>
+    <text x="140" y="124" text-anchor="middle" font-family="Inter, sans-serif" font-size="13" fill="#1C1B18" font-weight="600">#2 widiginanjar.com</text>
+    <text x="140" y="148" text-anchor="middle" font-family="Inter, sans-serif" font-size="13" fill="#1C1B18">#3 other profiles</text>
+    <rect x="320" y="40" width="280" height="150" rx="8" fill="#F2EFE9" stroke="#E4DFD7" stroke-width="1.5"/>
+    <text x="460" y="68" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10.5" fill="#6B665E">ai overview, sources cited</text>
+    <text x="460" y="110" text-anchor="middle" font-family="Inter, sans-serif" font-size="13" fill="#1C1B18">LinkedIn</text>
+    <text x="460" y="140" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="11" fill="#6B665E">(nothing else cited)</text>
   </svg>
   <figcaption>Ranking #2 organically didn't translate into being cited at all</figcaption>
 </figure>

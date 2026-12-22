@@ -43,7 +43,7 @@ SERVICE_PAGES = []
 
 LLMS_HEADER = """# Widi Ginanjar
 
-> Works on community programs and the applied research around them, mostly on sustainability, in Indonesia. Writes field notes and essays in Bahasa Indonesia, and takes on occasional technical SEO and search-structure work on the side. Background in community-based development (Delterra, YCAB, BIDUK) and in SEO and growth marketing (BetterPic, Runflow).
+> Applied sustainability research, field notes, and public-data essays from Indonesia, with occasional plain-language SEO audits and website structure reviews on the side. Background in community-based sustainability programs (Bamboo Village Trust, Delterra, YCAB, BIDUK) and search growth (BetterPic, Runflow).
 """
 
 
@@ -169,7 +169,7 @@ def build_llms(essays, en_essays, notes):
     parts += [line(essay_title(p), f"{SITE_URL}/writing/{p['slug']}.html", essay_desc(p, en_slug_set)) for p in essays]
 
     parts.append("\n## Services\n")
-    parts.append(line("SEO Consulting", f"{SITE_URL}/services/", "Select technical SEO, search-architecture, and AI-citability diagnostics alongside sustainability programs and applied research."))
+    parts.append(line("SEO Consulting", f"{SITE_URL}/services/", "Plain-language technical SEO audits and website structure reviews alongside sustainability programs and applied research."))
     parts += [line(t, SITE_URL + path, d) for path, t, d in SERVICE_PAGES
               if os.path.exists(os.path.join(ROOT, path.lstrip("/")))]
     parts.append(line("About", f"{SITE_URL}/about.html", "Background, approach, and career history."))

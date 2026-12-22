@@ -16,19 +16,19 @@ Second search: my name, Widi Ginanjar. No domain, just the name. The AI Overview
 
 <figure>
 <svg viewBox="0 0 640 220" xmlns="http://www.w3.org/2000/svg">
-  <rect x="0" y="0" width="300" height="220" rx="10" fill="#F2F2F2" stroke="#111111" stroke-width="1.5"/>
-  <text x="150" y="34" text-anchor="middle" font-family="ui-monospace, monospace" font-size="12" fill="#111111">search: widiginanjar.com</text>
-  <text x="150" y="70" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="#111111">Correctly describes</text>
-  <text x="150" y="92" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="#111111">what the site covers</text>
-  <text x="150" y="130" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#6B6B6B">source: widiginanjar.com</text>
+  <rect x="0" y="0" width="300" height="220" rx="10" fill="#F2EFE9" stroke="#1C1B18" stroke-width="1.5"/>
+  <text x="150" y="34" text-anchor="middle" font-family="ui-monospace, monospace" font-size="12" fill="#1C1B18">search: widiginanjar.com</text>
+  <text x="150" y="70" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="#1C1B18">Correctly describes</text>
+  <text x="150" y="92" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="#1C1B18">what the site covers</text>
+  <text x="150" y="130" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#6B665E">source: widiginanjar.com</text>
 
-  <rect x="340" y="0" width="300" height="220" rx="10" fill="#FFFFFF" stroke="#E4E4E4" stroke-width="1.5"/>
-  <text x="490" y="34" text-anchor="middle" font-family="ui-monospace, monospace" font-size="12" fill="#6B6B6B">search: widi ginanjar</text>
-  <text x="490" y="70" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="#111111">Only describes the</text>
-  <text x="490" y="92" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="#111111">LinkedIn job history</text>
-  <text x="490" y="130" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#6B6B6B">source: linkedin.com</text>
-  <text x="490" y="160" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" fill="#6B6B6B">+ a disclaimer about</text>
-  <text x="490" y="176" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" fill="#6B6B6B">a different person</text>
+  <rect x="340" y="0" width="300" height="220" rx="10" fill="#FAF8F5" stroke="#E4DFD7" stroke-width="1.5"/>
+  <text x="490" y="34" text-anchor="middle" font-family="ui-monospace, monospace" font-size="12" fill="#6B665E">search: widi ginanjar</text>
+  <text x="490" y="70" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="#1C1B18">Only describes the</text>
+  <text x="490" y="92" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="#1C1B18">LinkedIn job history</text>
+  <text x="490" y="130" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#6B665E">source: linkedin.com</text>
+  <text x="490" y="160" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" fill="#6B665E">+ a disclaimer about</text>
+  <text x="490" y="176" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" fill="#6B665E">a different person</text>
 </svg>
 <figcaption>Same person, two queries, two very different answers.</figcaption>
 </figure>

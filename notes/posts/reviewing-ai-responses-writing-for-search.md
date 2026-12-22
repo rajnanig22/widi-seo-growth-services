@@ -23,15 +23,15 @@ This isn't a coincidence, and it isn't unique to whatever system I was reviewing
 
 <figure>
   <svg viewBox="0 0 640 210" xmlns="http://www.w3.org/2000/svg">
-    <text x="0" y="20" font-family="IBM Plex Mono, monospace" font-size="11" fill="#6B6B6B">same fact, ordered two different ways</text>
-    <rect x="0" y="35" width="640" height="65" rx="6" fill="#FFFFFF" stroke="#E4E4E4" stroke-width="1.5"/>
-    <text x="16" y="58" font-family="Inter, sans-serif" font-size="12" fill="#111111">"While there are exceptions for syndicated content,</text>
-    <text x="16" y="76" font-family="Inter, sans-serif" font-size="12" fill="#111111">canonical tags generally redirect authority to the original page."</text>
-    <text x="16" y="93" font-family="IBM Plex Mono, monospace" font-size="10.5" fill="#6B6B6B">cut after the first clause &rarr; leaves an unresolved "while," no claim</text>
-    <rect x="0" y="115" width="640" height="65" rx="6" fill="#F2F2F2" stroke="#111111" stroke-width="1.5"/>
-    <text x="16" y="138" font-family="Inter, sans-serif" font-size="12" fill="#111111">"Canonical tags redirect authority to the original page,</text>
-    <text x="16" y="156" font-family="Inter, sans-serif" font-size="12" fill="#111111">though exceptions apply for syndicated content."</text>
-    <text x="16" y="173" font-family="IBM Plex Mono, monospace" font-size="10.5" fill="#111111">cut after the first clause &rarr; the claim already stands on its own</text>
+    <text x="0" y="20" font-family="IBM Plex Mono, monospace" font-size="11" fill="#6B665E">same fact, ordered two different ways</text>
+    <rect x="0" y="35" width="640" height="65" rx="6" fill="#FAF8F5" stroke="#E4DFD7" stroke-width="1.5"/>
+    <text x="16" y="58" font-family="Inter, sans-serif" font-size="12" fill="#1C1B18">"While there are exceptions for syndicated content,</text>
+    <text x="16" y="76" font-family="Inter, sans-serif" font-size="12" fill="#1C1B18">canonical tags generally redirect authority to the original page."</text>
+    <text x="16" y="93" font-family="IBM Plex Mono, monospace" font-size="10.5" fill="#6B665E">cut after the first clause &rarr; leaves an unresolved "while," no claim</text>
+    <rect x="0" y="115" width="640" height="65" rx="6" fill="#F2EFE9" stroke="#1C1B18" stroke-width="1.5"/>
+    <text x="16" y="138" font-family="Inter, sans-serif" font-size="12" fill="#1C1B18">"Canonical tags redirect authority to the original page,</text>
+    <text x="16" y="156" font-family="Inter, sans-serif" font-size="12" fill="#1C1B18">though exceptions apply for syndicated content."</text>
+    <text x="16" y="173" font-family="IBM Plex Mono, monospace" font-size="10.5" fill="#1C1B18">cut after the first clause &rarr; the claim already stands on its own</text>
   </svg>
   <figcaption>Same information, but only one version survives being lifted out mid-sentence</figcaption>
 </figure>
