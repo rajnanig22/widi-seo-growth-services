@@ -90,7 +90,7 @@
   .article-card .card-body { display: flex; flex-direction: column; flex: 1; padding: 18px 20px 20px; min-width: 0; }
   .article-card .card-meta { margin-top: auto !important; padding-top: 14px; }
   .article-card-top { display: flex; align-items: center; justify-content: space-between; }
-  .article-card .tag { font-family: var(--mono); font-size: 10.5px; color: var(--accent); text-transform: lowercase; letter-spacing: 0.02em; }
+  .article-card .tag { font-family: var(--mono); font-size: 10.5px; color: var(--accent); text-transform: none; letter-spacing: 0.02em; }
   .article-card .go-arrow { font-family: var(--mono); font-size: 15px; color: var(--ink-soft); transition: color 0.15s ease, transform 0.15s ease; }
   .article-card:hover .go-arrow { color: var(--accent); transform: translateX(2px); }
   .article-card h2 { font-family: var(--serif); font-size: 18px; font-weight: 600; margin: 8px 0 6px; color: var(--ink); }
@@ -313,137 +313,137 @@
     <div class="feed-url"><input type="text" readonly value="https://widiginanjar.com/writing/feed.xml" aria-label="RSS"><button type="button" onclick="var i=this.previousElementSibling;i.select();if(navigator.clipboard)navigator.clipboard.writeText(i.value);this.textContent='Copied';">Copy</button></div>
   </details>
 
-  <div class="tag-filter" role="group" aria-label="Filter essays by type" hidden>
+  <div class="tag-filter" role="group" aria-label="Filter essays by topic" hidden>
     <button type="button" data-tag="semua" aria-pressed="false">All</button>
-    <button type="button" data-tag="esai-pribadi" aria-pressed="false">Personal essays</button>
-    <button type="button" data-tag="catatan-lapangan" aria-pressed="false">Field notes</button>
-    <button type="button" data-tag="riset-kecil" aria-pressed="false">Small studies</button>
+    <button type="button" data-tag="environment" aria-pressed="false">Environment</button>
+    <button type="button" data-tag="economy-work" aria-pressed="false">Economy &amp; Work</button>
+    <button type="button" data-tag="society-culture" aria-pressed="false">Society &amp; Culture</button>
   </div>
 
   <div class="article-list">
-    <a class="article-card" href="/writing/bisa-tidak-petani-hidup-dari-bambu.html" data-tag="riset-kecil">
+    <a class="article-card" href="/writing/bisa-tidak-petani-hidup-dari-bambu.html" data-tag="environment">
       <span class="thumb" style="background-image:url(/writing/img/bambu-petani-cover.jpg)" aria-hidden="true"></span>
       <div class="card-body">
         <div class="article-card-top">
-          <span class="tag">Rural life</span>
+          <span class="tag">Environment &middot; Bamboo &amp; Agroforestry</span>
           <span class="go-arrow">&rarr;</span>
         </div>
         <h2>Bisa Tidak Petani Hidup dari Bambu?</h2>
         <p class="card-q" lang="id">Kalau bambu sebegitu dibutuhkan, kenapa petani justru menebangnya?</p>
         <p class="card-desc">Hitungan kasar satu hektar bambu dibanding kopi dan jeruk, dan kenapa petani di Bali memilih menebang bambunya.</p>
-        <p class="card-meta">11 Desember 2026 &middot; 10 menit baca</p>
+        <p class="card-meta">Small study &middot; 11 Desember 2026 &middot; 10 menit baca</p>
       </div>
     </a>
 
-    <a class="article-card" href="/writing/ibuku-yang-aneh.html" data-tag="esai-pribadi">
+    <a class="article-card" href="/writing/ibuku-yang-aneh.html" data-tag="society-culture">
       <span class="thumb" style="background-image:url(/writing/img/ibu-cover-koin.jpg)" aria-hidden="true"></span>
       <div class="card-body">
         <div class="article-card-top">
-          <span class="tag">Family</span>
+          <span class="tag">Society &amp; Culture &middot; Family &amp; Household</span>
           <span class="go-arrow">&rarr;</span>
         </div>
         <h2>Ibuku yang Aneh</h2>
         <p class="card-q" lang="id">Apa yang baru kita pahami tentang orang tua setelah kita dewasa?</p>
         <p class="card-desc">Koin yang dihitung di depan guru, tape ketan yang pulang tidak laku, dan almarhumah Ibu yang baru kupahami setelah dewasa.</p>
-        <p class="card-meta">Pertama terbit 19 Juli 2019 &middot; 4 menit baca</p>
+        <p class="card-meta">Personal essay &middot; Pertama terbit 19 Juli 2019 &middot; 4 menit baca</p>
       </div>
     </a>
 
-    <a class="article-card" href="/writing/atasan-yang-ingin-memutuskan-semuanya.html" data-tag="esai-pribadi">
+    <a class="article-card" href="/writing/atasan-yang-ingin-memutuskan-semuanya.html" data-tag="economy-work">
       <span class="thumb" style="background-image:url(/writing/img/atasan-memutuskan-cover.jpg)" aria-hidden="true"></span>
       <div class="card-body">
         <div class="article-card-top">
-          <span class="tag">Work</span>
+          <span class="tag">Economy &amp; Work &middot; Management &amp; Organizations</span>
           <span class="go-arrow">&rarr;</span>
         </div>
         <h2>Atasan yang Ingin Memutuskan Semuanya</h2>
         <p class="card-q" lang="id">Kenapa organisasi yang semua urusannya lewat satu orang justru tidak punya pemimpin?</p>
         <p class="card-desc">Ciri atasan yang micromanage, rasanya terjepit di tengah, kapan resign itu wajar, dan satu telepon yang tidak jadi aku lakukan.</p>
-        <p class="card-meta">10 Desember 2026 &middot; 4 menit baca</p>
+        <p class="card-meta">Personal essay &middot; 10 Desember 2026 &middot; 4 menit baca</p>
       </div>
     </a>
 
-    <a class="article-card" href="/writing/puluhan-penelitian-dan-cerita-soal-air.html" data-tag="catatan-lapangan">
+    <a class="article-card" href="/writing/puluhan-penelitian-dan-cerita-soal-air.html" data-tag="environment">
       <span class="thumb" style="background-image:url(/writing/img/puluhan-penelitian-cover.jpg)" aria-hidden="true"></span>
       <div class="card-body">
         <div class="article-card-top">
-          <span class="tag">Knowledge</span>
+          <span class="tag">Environment &middot; Water &amp; Field Research</span>
           <span class="go-arrow">&rarr;</span>
         </div>
         <h2>Puluhan Penelitian dan Cerita soal Air</h2>
         <p class="card-q" lang="id">Apa yang ikut hilang ketika diskusi panjang diringkas menjadi beberapa butir rumusan?</p>
         <p class="card-desc">Satu bambu lokal sudah diteliti puluhan kali, tapi belum diambil industri. Dari pulau seberang, yang diceritakan justru air dan longsor.</p>
-        <p class="card-meta">8 Desember 2026 &middot; 4 menit baca</p>
+        <p class="card-meta">Field notes &middot; 8 Desember 2026 &middot; 4 menit baca</p>
       </div>
     </a>
 
-    <a class="article-card" href="/writing/harga-joki-skripsi.html" data-tag="riset-kecil">
+    <a class="article-card" href="/writing/harga-joki-skripsi.html" data-tag="economy-work">
       <span class="thumb" style="background-image:url(/writing/img/harga-joki-flyer.jpg)" aria-hidden="true"></span>
       <div class="card-body">
         <div class="article-card-top">
-          <span class="tag">Economy</span>
+          <span class="tag">Economy &amp; Work &middot; Higher Education</span>
           <span class="go-arrow">&rarr;</span>
         </div>
         <h2>Iseng Cek Harga Joki Skripsi</h2>
         <p class="card-q" lang="id">Kenapa pasar joki skripsi bisa seterbuka ini?</p>
         <p class="card-desc">83 iklan joki skripsi dari Google dan Instagram: harga per bab, istilah yang dipakai, dan celah yang membuatnya tetap hidup.</p>
-        <p class="card-meta">4 Desember 2026 &middot; 13 menit baca</p>
+        <p class="card-meta">Small study &middot; 4 Desember 2026 &middot; 13 menit baca</p>
       </div>
     </a>
 
-    <a class="article-card" href="/writing/tutur-nenek.html" data-tag="esai-pribadi">
+    <a class="article-card" href="/writing/tutur-nenek.html" data-tag="society-culture">
       <span class="thumb" style="background-image:url(/writing/img/tutur-nenek-cover.jpg)" aria-hidden="true"></span>
       <div class="card-body">
         <div class="article-card-top">
-          <span class="tag">Family</span>
+          <span class="tag">Society &amp; Culture &middot; Indonesian History</span>
           <span class="go-arrow">&rarr;</span>
         </div>
         <h2>Tutur Nenek</h2>
         <p class="card-q" lang="id">Kenapa sejarah kota kecil seperti Ponorogo cuma tersimpan di cerita nenek?</p>
         <p class="card-desc">Membaca Merebut Bali karya Anne-Lot Hoek membuatku teringat Mbah, dan ceritanya tentang zaman Belanda dan Jepang di Ponorogo.</p>
-        <p class="card-meta">7 November 2026 &middot; 4 menit baca</p>
+        <p class="card-meta">Personal essay &middot; 7 November 2026 &middot; 4 menit baca</p>
       </div>
     </a>
 
-    <a class="article-card" href="/writing/dulu-ada-yang-meminta-air.html" data-tag="catatan-lapangan">
+    <a class="article-card" href="/writing/dulu-ada-yang-meminta-air.html" data-tag="environment">
       <span class="thumb" style="background-image:url(/writing/img/meminta-air-cover.jpg)" aria-hidden="true"></span>
       <div class="card-body">
         <div class="article-card-top">
-          <span class="tag">Environment</span>
+          <span class="tag">Environment &middot; Water Resources</span>
           <span class="go-arrow">&rarr;</span>
         </div>
         <h2>Dulu Ada yang Meminta Air</h2>
         <p class="card-q" lang="id">Kenapa desa yang dekat danau terbesar di Bali harus membeli air?</p>
         <p class="card-desc">Catatan lapangan soal kekeringan di Bangli: air tangki Rp250 ribu per truk, sumur bor 80 meter tanpa air, dan legenda kutukan air dekat Danau Batur.</p>
-        <p class="card-meta">31 Oktober 2026 &middot; 3 menit baca</p>
+        <p class="card-meta">Field notes &middot; 31 Oktober 2026 &middot; 3 menit baca</p>
       </div>
     </a>
 
-    <a class="article-card" href="/writing/yang-bergairah-di-landih.html" data-tag="catatan-lapangan">
+    <a class="article-card" href="/writing/yang-bergairah-di-landih.html" data-tag="environment">
       <span class="thumb" style="background-image:url(/writing/img/landih-cover-kopi.jpg)" aria-hidden="true"></span>
       <div class="card-body">
         <div class="article-card-top">
-          <span class="tag">Rural life</span>
+          <span class="tag">Environment &middot; Smallholder Agriculture</span>
           <span class="go-arrow">&rarr;</span>
         </div>
         <h2>Yang Bergairah di Landih</h2>
         <p class="card-q" lang="id">Kenapa di desa yang dikenal karena bambunya, yang tumbuh subur justru kopi dan jeruk?</p>
         <p class="card-desc">Di Landih, Bangli, kopi dan jeruk tampak bergairah, sementara bambu terdesak ke lereng dan tepi sungai.</p>
-        <p class="card-meta">30 Oktober 2026 &middot; 5 menit baca</p>
+        <p class="card-meta">Field notes &middot; 30 Oktober 2026 &middot; 5 menit baca</p>
       </div>
     </a>
 
-    <a class="article-card" href="/writing/meditasi-vipassana.html" data-tag="esai-pribadi">
+    <a class="article-card" href="/writing/meditasi-vipassana.html" data-tag="society-culture">
       <span class="thumb" style="background-image:url(/writing/img/meditasi-cover.jpg)" aria-hidden="true"></span>
       <div class="card-body">
         <div class="article-card-top">
-          <span class="tag">Mind</span>
+          <span class="tag">Society &amp; Culture &middot; Meditation</span>
           <span class="go-arrow">&rarr;</span>
         </div>
         <h2>Meditasi adalah: Sebuah jebakan betmen</h2>
         <p class="card-q" lang="id">Kenapa ikut retreat diam 10 hari, kalau bukan karena stres atau ingin jadi biksu?</p>
         <p class="card-desc">Cerita 10 hari silent retreat Vipassana di Bogor, dan jawaban untuk pertanyaan orang soal kenapa aku ikut.</p>
-        <p class="card-meta">Pertama terbit 28 Juli 2019 &middot; 12 menit baca</p>
+        <p class="card-meta">Personal essay &middot; Pertama terbit 28 Juli 2019 &middot; 12 menit baca</p>
       </div>
     </a>
   </div>

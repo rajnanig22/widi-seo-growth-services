@@ -43,7 +43,7 @@ SERVICE_PAGES = []
 
 LLMS_HEADER = """# Widi Ginanjar
 
-> Applied sustainability research, field notes, and public-data essays from Indonesia, with occasional plain-language SEO audits and website structure reviews on the side. Background in community-based sustainability programs (Bamboo Village Trust, Delterra, YCAB, BIDUK) and search growth (BetterPic, Runflow).
+> Works on community programs and the applied research around them, mostly on sustainability, in Indonesia. Writes field notes and essays in Bahasa Indonesia, and takes on occasional technical SEO and search-structure work on the side. Background in community-based development (Delterra, YCAB, BIDUK) and in SEO and growth marketing (BetterPic, Runflow).
 """
 
 
@@ -150,10 +150,13 @@ def essay_title(p):
 
 
 def essay_desc(p, en_slug_set):
-    """English summary first (llms.txt is read in English), then the Indonesian original, plus English URL if available."""
+    """Topic/Subtopic prefix + English summary first (llms.txt is read in English), then Indonesian original + English URL."""
+    topic = str(p.get("topic") or "").strip()
+    subtopic = str(p.get("subtopic") or "").strip()
+    prefix = f"[{topic} / {subtopic}] " if (topic and subtopic) else (f"[{topic}] " if topic else "")
     id_desc = str(p.get("description", "")).strip()
     en_desc = str(p.get("description_en") or "").strip()
-    base = f"{en_desc} Indonesian: {id_desc}" if en_desc else id_desc
+    base = prefix + (f"{en_desc} Indonesian: {id_desc}" if en_desc else id_desc)
     en_slug = str(p.get("en_slug") or "").strip()
     if en_slug and en_slug in en_slug_set:
         base += f" Full English edition: {SITE_URL}/writing/en/{en_slug}.html"
@@ -169,7 +172,7 @@ def build_llms(essays, en_essays, notes):
     parts += [line(essay_title(p), f"{SITE_URL}/writing/{p['slug']}.html", essay_desc(p, en_slug_set)) for p in essays]
 
     parts.append("\n## Services\n")
-    parts.append(line("SEO Consulting", f"{SITE_URL}/services/", "Plain-language technical SEO audits and website structure reviews alongside sustainability programs and applied research."))
+    parts.append(line("SEO Consulting", f"{SITE_URL}/services/", "Select technical SEO, search-architecture, and AI-citability diagnostics alongside sustainability programs and applied research."))
     parts += [line(t, SITE_URL + path, d) for path, t, d in SERVICE_PAGES
               if os.path.exists(os.path.join(ROOT, path.lstrip("/")))]
     parts.append(line("About", f"{SITE_URL}/about.html", "Background, approach, and career history."))
