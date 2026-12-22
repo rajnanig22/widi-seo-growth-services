@@ -25,15 +25,15 @@ This isn't a rare mistake. [Analysis of 40,000 sites by SE Ranking](https://sera
 
 <figure>
   <svg viewBox="0 0 600 170" xmlns="http://www.w3.org/2000/svg">
-    <text x="0" y="20" font-family="IBM Plex Mono, monospace" font-size="11" fill="#6B6B6B">what a non-rendering crawler actually saw</text>
-    <rect x="0" y="35" width="600" height="50" rx="6" fill="#FFFFFF" stroke="#E4E4E4" stroke-width="1.5"/>
-    <text x="16" y="55" font-family="IBM Plex Mono, monospace" font-size="12" fill="#111111">&lt;title&gt;</text>
-    <text x="80" y="55" font-family="Inter, sans-serif" font-size="12" fill="#111111">Notion</text>
-    <text x="16" y="73" font-family="IBM Plex Mono, monospace" font-size="11" fill="#6B6B6B">Notion's own generic product description, unrelated to my content</text>
-    <rect x="0" y="100" width="600" height="50" rx="6" fill="#F2F2F2" stroke="#111111" stroke-width="1.5"/>
-    <text x="16" y="120" font-family="IBM Plex Mono, monospace" font-size="12" fill="#111111">&lt;title&gt;</text>
-    <text x="80" y="120" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#111111">Widi Ginanjar | SEO Consulting</text>
-    <text x="16" y="138" font-family="IBM Plex Mono, monospace" font-size="11" fill="#111111">specific, accurate, written for this page and no other</text>
+    <text x="0" y="20" font-family="IBM Plex Mono, monospace" font-size="11" fill="#6B665E">what a non-rendering crawler actually saw</text>
+    <rect x="0" y="35" width="600" height="50" rx="6" fill="#FAF8F5" stroke="#E4DFD7" stroke-width="1.5"/>
+    <text x="16" y="55" font-family="IBM Plex Mono, monospace" font-size="12" fill="#1C1B18">&lt;title&gt;</text>
+    <text x="80" y="55" font-family="Inter, sans-serif" font-size="12" fill="#1C1B18">Notion</text>
+    <text x="16" y="73" font-family="IBM Plex Mono, monospace" font-size="11" fill="#6B665E">Notion's own generic product description, unrelated to my content</text>
+    <rect x="0" y="100" width="600" height="50" rx="6" fill="#F2EFE9" stroke="#1C1B18" stroke-width="1.5"/>
+    <text x="16" y="120" font-family="IBM Plex Mono, monospace" font-size="12" fill="#1C1B18">&lt;title&gt;</text>
+    <text x="80" y="120" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#1C1B18">Widi Ginanjar | SEO Consulting</text>
+    <text x="16" y="138" font-family="IBM Plex Mono, monospace" font-size="11" fill="#1C1B18">specific, accurate, written for this page and no other</text>
   </svg>
   <figcaption>Same content, two very different first impressions to anything that doesn't run JavaScript</figcaption>
 </figure>

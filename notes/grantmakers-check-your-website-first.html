@@ -11,7 +11,7 @@
 </script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#111111">
+<meta name="theme-color" content="#FAF8F5">
 <meta name="robots" content="index, follow">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -435,6 +435,170 @@
   .r-card p { font-family: var(--sans); font-size: 16px; line-height: 1.5; color: var(--ink); margin: 0; }
   @media (max-width: 1000px) { .related-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); } .r-card:nth-child(3) { display: none; } }
   @media (max-width: 640px) { .related-cards { grid-template-columns: 1fr; gap: 36px; } .r-card:nth-child(3) { display: flex; } .r-card h3 { font-size: 22px; } }
+
+  /* Editorial Field Notebook v2 (Dec 2026, BRAND_GUIDE.md): Warm Paper #FAF8F5, Charcoal Ink #1C1B18,
+     5% Bata Terracotta #A64B2A accent, and open editorial colophon wg. */
+  :root {
+    --bg: #FAF8F5;
+    --paper: #FAF8F5;
+    --paper-soft: #F2EFE9;
+    --ink: #1C1B18;
+    --ink-soft: #6B665E;
+    --accent: #A64B2A;
+    --accent-soft: #F5EBE6;
+    --rule: #E4DFD7;
+    --forest: #1C1B18;
+    --mint: #B8B2A8;
+  }
+  body { background: var(--bg); color: var(--ink); }
+  a { color: var(--ink); }
+  nav.top .nav-links a:hover, nav.top .nav-home:hover, nav.top .nav-h1 a:hover { color: var(--ink); }
+  nav.top .nav-links a:hover, nav.top .nav-links a[aria-current] { color: var(--ink); border-bottom-color: var(--accent); }
+  nav.top .nav-social { border-left-color: var(--rule); }
+  nav.top .nav-social a { color: var(--ink); }
+  nav.top .wg, .sitefoot .wg {
+    display: inline-flex !important;
+    align-items: baseline !important;
+    justify-content: flex-start !important;
+    width: auto !important;
+    height: auto !important;
+    background: transparent !important;
+    color: var(--ink) !important;
+    border-radius: 0 !important;
+    padding: 0 !important;
+    font-family: var(--serif) !important;
+    font-weight: 600 !important;
+    font-size: 22px !important;
+    letter-spacing: -0.02em !important;
+    line-height: 1 !important;
+  }
+  nav.top .wg::after, .sitefoot .wg::after {
+    content: ".";
+    color: var(--accent);
+  }
+  .sitefoot .wg { font-size: 20px !important; }
+  @media (min-width: 1001px) {
+    nav.top .wg { font-size: 26px !important; width: auto !important; height: auto !important; border-radius: 0 !important; }
+  }
+  @media (max-width: 420px) {
+    nav.top .wg { font-size: 18px !important; width: auto !important; height: auto !important; }
+  }
+  @media (min-width: 761px) {
+    body:has(.art-hero:not(.no-cover)) nav.top .wg, body:has(.feat) nav.top .wg {
+      background: transparent !important;
+      color: #FFFFFF !important;
+    }
+    body:has(.art-hero:not(.no-cover)) nav.top .wg::after, body:has(.feat) nav.top .wg::after {
+      color: #E58B6B !important;
+    }
+  }
+  /* Prose, drop caps, pull quotes & links: 95% charcoal ink, 5% terracotta rule/underline */
+  article > p:not(.pull), article > ul > li, article > ol > li, article > blockquote p,
+  main.content > p, main.content > ul > li, main.content > ol > li, main.content > .intro > p,
+  article p, article li {
+    color: var(--ink);
+  }
+  article a, main.content a, .about-text a {
+    color: var(--ink);
+    text-decoration: underline;
+    text-decoration-color: var(--accent);
+    text-decoration-thickness: 1.5px;
+    text-underline-offset: 3px;
+    background: none;
+  }
+  article a:hover, main.content a:hover, .about-text a:hover {
+    color: var(--accent);
+    background: var(--accent-soft);
+    text-decoration-thickness: 2px;
+  }
+  article > p:first-child:not(:has(> strong:only-child))::first-letter {
+    color: var(--ink) !important;
+  }
+  article p.pull {
+    color: var(--ink) !important;
+    border-left: 2.5px solid var(--accent);
+    padding-left: 20px !important;
+  }
+  article blockquote, blockquote {
+    border-left: 2px solid var(--accent) !important;
+    color: var(--ink-soft);
+  }
+  /* Cards, buttons, author stamp & footer on warm paper */
+  .w-card .thumb, .article-card .thumb, .case-card .thumb {
+    background-color: var(--paper-soft);
+  }
+  .w-card .tag, .article-card .tag, .case-card .tag, .eyebrow {
+    color: var(--accent);
+  }
+  .art-hero:not(.no-cover) .eyebrow {
+    color: #FFFFFF !important;
+  }
+  @media (hover: hover) {
+    html .w-card:hover h3, html .r-card:hover h3, html .article-card:hover h2, html .case-card:hover h2, html .card:hover h2 {
+      color: var(--ink-soft);
+    }
+  }
+  .seo-strip:hover .seo-go, .all-essays:hover, .home-notes li a:hover span:first-child {
+    color: var(--accent);
+    text-decoration-color: var(--accent);
+  }
+  .btn-primary, .to-top, .feed-url button {
+    background: var(--ink) !important;
+    border-color: var(--ink) !important;
+    color: #FAF8F5 !important;
+  }
+  .btn-primary:hover, .feed-url button:hover {
+    background: #000000 !important;
+    color: #FFFFFF !important;
+  }
+  .cta-box {
+    background: var(--paper-soft) !important;
+    border: 1px solid var(--rule);
+  }
+  .author-box .avatar {
+    background: var(--paper) !important;
+    color: var(--ink) !important;
+    border: 1px solid #CFC9BE !important;
+    border-radius: 2px !important;
+    letter-spacing: -0.02em;
+  }
+  .author-box .avatar::after {
+    content: ".";
+    color: var(--accent);
+  }
+  .author-box .author-link {
+    color: var(--ink) !important;
+    background: var(--paper-soft) !important;
+  }
+  .author-box .author-link:hover {
+    color: var(--accent) !important;
+  }
+  footer.sitefoot {
+    background: var(--paper-soft) !important;
+    color: var(--ink-soft) !important;
+    border-top: 1px solid var(--rule) !important;
+  }
+  .sitefoot .sf-h, .sitefoot .sf-mark, .sitefoot .sf-news-text {
+    color: var(--ink) !important;
+  }
+  .sitefoot .sf-col a { color: var(--ink-soft) !important; }
+  .sitefoot .sf-col a:hover { color: var(--ink) !important; text-decoration-color: var(--accent) !important; }
+  .sitefoot .sf-end { border-top-color: var(--rule) !important; }
+  .sitefoot .sf-form input[type="email"] {
+    background: var(--paper) !important;
+    border-color: #CFC9BE !important;
+    color: var(--ink) !important;
+  }
+  .sitefoot .sf-form input[type="email"]:focus {
+    outline-color: var(--accent) !important;
+    border-color: var(--accent) !important;
+  }
+  .sitefoot .sf-form button {
+    background: var(--ink) !important;
+    color: #FAF8F5 !important;
+  }
+  .sitefoot .sf-form button:hover { background: #000000 !important; }
+  .sitefoot .sf-news-note { color: var(--ink-soft) !important; }
 </style>
 </head>
 <body>
@@ -495,15 +659,15 @@
 <p>I audited a membership-based impact network whose work was genuinely strong. Real partnerships, real reach, a track record that held up under scrutiny. But their search traffic told a strange story: only 14 in every 100 visitors were arriving through search, compared to 40 in every 100 for organisations doing comparable work in the same space.</p>
 <figure>
   <svg viewBox="0 0 600 190" xmlns="http://www.w3.org/2000/svg">
-    <text x="0" y="20" font-family="IBM Plex Mono, monospace" font-size="11" fill="#6B6B6B">search traffic share, per 100 visitors</text>
-    <text x="0" y="60" font-family="Inter, sans-serif" font-size="13" fill="#111111">This organisation</text>
-    <rect x="0" y="70" width="196" height="22" rx="4" fill="#F2F2F2"/>
-    <rect x="0" y="70" width="70" height="22" rx="4" fill="#111111"/>
-    <text x="78" y="86" font-family="IBM Plex Mono, monospace" font-size="12" fill="#111111">14</text>
-    <text x="0" y="130" font-family="Inter, sans-serif" font-size="13" fill="#111111">Comparable organisations</text>
-    <rect x="0" y="140" width="392" height="22" rx="4" fill="#F2F2F2"/>
-    <rect x="0" y="140" width="200" height="22" rx="4" fill="#111111"/>
-    <text x="208" y="156" font-family="IBM Plex Mono, monospace" font-size="12" fill="#111111">40</text>
+    <text x="0" y="20" font-family="IBM Plex Mono, monospace" font-size="11" fill="#6B665E">search traffic share, per 100 visitors</text>
+    <text x="0" y="60" font-family="Inter, sans-serif" font-size="13" fill="#1C1B18">This organisation</text>
+    <rect x="0" y="70" width="196" height="22" rx="4" fill="#F2EFE9"/>
+    <rect x="0" y="70" width="70" height="22" rx="4" fill="#A64B2A"/>
+    <text x="78" y="86" font-family="IBM Plex Mono, monospace" font-size="12" font-weight="600" fill="#A64B2A">14</text>
+    <text x="0" y="130" font-family="Inter, sans-serif" font-size="13" fill="#1C1B18">Comparable organisations</text>
+    <rect x="0" y="140" width="392" height="22" rx="4" fill="#F2EFE9"/>
+    <rect x="0" y="140" width="200" height="22" rx="4" fill="#1C1B18"/>
+    <text x="208" y="156" font-family="IBM Plex Mono, monospace" font-size="12" fill="#1C1B18">40</text>
   </svg>
   <figcaption>Same sector, same relative credibility. One canonical tag was the difference.</figcaption>
 </figure>
@@ -511,18 +675,18 @@
 <p>The cause wasn't a lack of content or credibility. It was a canonical tag, quietly telling search engines that several of their most substantive pages weren't the "real" version of themselves. Search engines were deferring to a different page entirely, one with far less information. The organisation's actual work was there. It just wasn't the version anyone browsing or crawling was being pointed to.</p>
 <figure>
   <svg viewBox="0 0 600 200" xmlns="http://www.w3.org/2000/svg">
-    <rect x="20" y="30" width="160" height="110" rx="8" fill="#FFFFFF" stroke="#E4E4E4" stroke-width="1.5"/>
-    <text x="100" y="70" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" fill="#111111">Real page</text>
-    <text x="100" y="90" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" fill="#6B6B6B">full programme detail</text>
-    <path d="M180 85 C 260 85, 260 85, 340 85" stroke="#111111" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
-    <text x="260" y="70" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10.5" fill="#111111">canonical points here</text>
-    <rect x="340" y="30" width="160" height="110" rx="8" fill="#F2F2F2" stroke="#111111" stroke-width="1.5"/>
-    <text x="420" y="70" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" fill="#111111">Thin page</text>
-    <text x="420" y="90" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" fill="#6B6B6B">little real content</text>
-    <text x="300" y="175" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" fill="#111111">Search engines index and rank the thin page. The real one stays invisible.</text>
+    <rect x="20" y="30" width="160" height="110" rx="8" fill="#FAF8F5" stroke="#E4DFD7" stroke-width="1.5"/>
+    <text x="100" y="70" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" fill="#1C1B18">Real page</text>
+    <text x="100" y="90" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" fill="#6B665E">full programme detail</text>
+    <path d="M180 85 C 260 85, 260 85, 340 85" stroke="#1C1B18" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+    <text x="260" y="70" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10.5" fill="#1C1B18">canonical points here</text>
+    <rect x="340" y="30" width="160" height="110" rx="8" fill="#F2EFE9" stroke="#1C1B18" stroke-width="1.5"/>
+    <text x="420" y="70" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" fill="#1C1B18">Thin page</text>
+    <text x="420" y="90" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" fill="#6B665E">little real content</text>
+    <text x="300" y="175" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" fill="#1C1B18">Search engines index and rank the thin page. The real one stays invisible.</text>
     <defs>
       <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
-        <path d="M0,0 L8,4 L0,8 Z" fill="#111111"/>
+        <path d="M0,0 L8,4 L0,8 Z" fill="#1C1B18"/>
       </marker>
     </defs>
   </svg>

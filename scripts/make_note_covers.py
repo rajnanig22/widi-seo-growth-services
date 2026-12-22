@@ -33,13 +33,13 @@ IMG_DIR = os.path.join(ROOT, "notes", "img")
 
 # Category -> (label, background, text colour, small text colour)
 STYLES = {
-    "practice notes": ("practice notes", "#2F6F5E", "#FFFFFF", "#CFE5DA"),
-    "mission-driven": ("mission-driven & ngo", "#E7F0EB", "#1C1F1B", "#2F6F5E"),
-    "ngo": ("mission-driven & ngo", "#E7F0EB", "#1C1F1B", "#2F6F5E"),
-    "ai search": ("ai & search", "#1C1F1B", "#FAFAF7", "#9CC7B5"),
-    "ai & tech": ("ai & search", "#1C1F1B", "#FAFAF7", "#9CC7B5"),
+    "practice notes": ("practice notes", "#FAF8F5", "#1C1B18", "#A64B2A"),
+    "mission-driven": ("mission-driven & ngo", "#FAF8F5", "#1C1B18", "#A64B2A"),
+    "ngo": ("mission-driven & ngo", "#FAF8F5", "#1C1B18", "#A64B2A"),
+    "ai search": ("ai & search", "#1C1B18", "#FAF8F5", "#E58B6B"),
+    "ai & tech": ("ai & search", "#1C1B18", "#FAF8F5", "#E58B6B"),
 }
-DEFAULT_STYLE = ("seo notes", "#FAFAF7", "#1C1F1B", "#2F6F5E")
+DEFAULT_STYLE = ("seo notes", "#FAF8F5", "#1C1B18", "#A64B2A")
 
 
 def font_faces():

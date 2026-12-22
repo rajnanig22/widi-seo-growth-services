@@ -11,7 +11,7 @@
 </script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#111111">
+<meta name="theme-color" content="#FAF8F5">
 <meta name="robots" content="index, follow">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -435,6 +435,170 @@
   .r-card p { font-family: var(--sans); font-size: 16px; line-height: 1.5; color: var(--ink); margin: 0; }
   @media (max-width: 1000px) { .related-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); } .r-card:nth-child(3) { display: none; } }
   @media (max-width: 640px) { .related-cards { grid-template-columns: 1fr; gap: 36px; } .r-card:nth-child(3) { display: flex; } .r-card h3 { font-size: 22px; } }
+
+  /* Editorial Field Notebook v2 (Dec 2026, BRAND_GUIDE.md): Warm Paper #FAF8F5, Charcoal Ink #1C1B18,
+     5% Bata Terracotta #A64B2A accent, and open editorial colophon wg. */
+  :root {
+    --bg: #FAF8F5;
+    --paper: #FAF8F5;
+    --paper-soft: #F2EFE9;
+    --ink: #1C1B18;
+    --ink-soft: #6B665E;
+    --accent: #A64B2A;
+    --accent-soft: #F5EBE6;
+    --rule: #E4DFD7;
+    --forest: #1C1B18;
+    --mint: #B8B2A8;
+  }
+  body { background: var(--bg); color: var(--ink); }
+  a { color: var(--ink); }
+  nav.top .nav-links a:hover, nav.top .nav-home:hover, nav.top .nav-h1 a:hover { color: var(--ink); }
+  nav.top .nav-links a:hover, nav.top .nav-links a[aria-current] { color: var(--ink); border-bottom-color: var(--accent); }
+  nav.top .nav-social { border-left-color: var(--rule); }
+  nav.top .nav-social a { color: var(--ink); }
+  nav.top .wg, .sitefoot .wg {
+    display: inline-flex !important;
+    align-items: baseline !important;
+    justify-content: flex-start !important;
+    width: auto !important;
+    height: auto !important;
+    background: transparent !important;
+    color: var(--ink) !important;
+    border-radius: 0 !important;
+    padding: 0 !important;
+    font-family: var(--serif) !important;
+    font-weight: 600 !important;
+    font-size: 22px !important;
+    letter-spacing: -0.02em !important;
+    line-height: 1 !important;
+  }
+  nav.top .wg::after, .sitefoot .wg::after {
+    content: ".";
+    color: var(--accent);
+  }
+  .sitefoot .wg { font-size: 20px !important; }
+  @media (min-width: 1001px) {
+    nav.top .wg { font-size: 26px !important; width: auto !important; height: auto !important; border-radius: 0 !important; }
+  }
+  @media (max-width: 420px) {
+    nav.top .wg { font-size: 18px !important; width: auto !important; height: auto !important; }
+  }
+  @media (min-width: 761px) {
+    body:has(.art-hero:not(.no-cover)) nav.top .wg, body:has(.feat) nav.top .wg {
+      background: transparent !important;
+      color: #FFFFFF !important;
+    }
+    body:has(.art-hero:not(.no-cover)) nav.top .wg::after, body:has(.feat) nav.top .wg::after {
+      color: #E58B6B !important;
+    }
+  }
+  /* Prose, drop caps, pull quotes & links: 95% charcoal ink, 5% terracotta rule/underline */
+  article > p:not(.pull), article > ul > li, article > ol > li, article > blockquote p,
+  main.content > p, main.content > ul > li, main.content > ol > li, main.content > .intro > p,
+  article p, article li {
+    color: var(--ink);
+  }
+  article a, main.content a, .about-text a {
+    color: var(--ink);
+    text-decoration: underline;
+    text-decoration-color: var(--accent);
+    text-decoration-thickness: 1.5px;
+    text-underline-offset: 3px;
+    background: none;
+  }
+  article a:hover, main.content a:hover, .about-text a:hover {
+    color: var(--accent);
+    background: var(--accent-soft);
+    text-decoration-thickness: 2px;
+  }
+  article > p:first-child:not(:has(> strong:only-child))::first-letter {
+    color: var(--ink) !important;
+  }
+  article p.pull {
+    color: var(--ink) !important;
+    border-left: 2.5px solid var(--accent);
+    padding-left: 20px !important;
+  }
+  article blockquote, blockquote {
+    border-left: 2px solid var(--accent) !important;
+    color: var(--ink-soft);
+  }
+  /* Cards, buttons, author stamp & footer on warm paper */
+  .w-card .thumb, .article-card .thumb, .case-card .thumb {
+    background-color: var(--paper-soft);
+  }
+  .w-card .tag, .article-card .tag, .case-card .tag, .eyebrow {
+    color: var(--accent);
+  }
+  .art-hero:not(.no-cover) .eyebrow {
+    color: #FFFFFF !important;
+  }
+  @media (hover: hover) {
+    html .w-card:hover h3, html .r-card:hover h3, html .article-card:hover h2, html .case-card:hover h2, html .card:hover h2 {
+      color: var(--ink-soft);
+    }
+  }
+  .seo-strip:hover .seo-go, .all-essays:hover, .home-notes li a:hover span:first-child {
+    color: var(--accent);
+    text-decoration-color: var(--accent);
+  }
+  .btn-primary, .to-top, .feed-url button {
+    background: var(--ink) !important;
+    border-color: var(--ink) !important;
+    color: #FAF8F5 !important;
+  }
+  .btn-primary:hover, .feed-url button:hover {
+    background: #000000 !important;
+    color: #FFFFFF !important;
+  }
+  .cta-box {
+    background: var(--paper-soft) !important;
+    border: 1px solid var(--rule);
+  }
+  .author-box .avatar {
+    background: var(--paper) !important;
+    color: var(--ink) !important;
+    border: 1px solid #CFC9BE !important;
+    border-radius: 2px !important;
+    letter-spacing: -0.02em;
+  }
+  .author-box .avatar::after {
+    content: ".";
+    color: var(--accent);
+  }
+  .author-box .author-link {
+    color: var(--ink) !important;
+    background: var(--paper-soft) !important;
+  }
+  .author-box .author-link:hover {
+    color: var(--accent) !important;
+  }
+  footer.sitefoot {
+    background: var(--paper-soft) !important;
+    color: var(--ink-soft) !important;
+    border-top: 1px solid var(--rule) !important;
+  }
+  .sitefoot .sf-h, .sitefoot .sf-mark, .sitefoot .sf-news-text {
+    color: var(--ink) !important;
+  }
+  .sitefoot .sf-col a { color: var(--ink-soft) !important; }
+  .sitefoot .sf-col a:hover { color: var(--ink) !important; text-decoration-color: var(--accent) !important; }
+  .sitefoot .sf-end { border-top-color: var(--rule) !important; }
+  .sitefoot .sf-form input[type="email"] {
+    background: var(--paper) !important;
+    border-color: #CFC9BE !important;
+    color: var(--ink) !important;
+  }
+  .sitefoot .sf-form input[type="email"]:focus {
+    outline-color: var(--accent) !important;
+    border-color: var(--accent) !important;
+  }
+  .sitefoot .sf-form button {
+    background: var(--ink) !important;
+    color: #FAF8F5 !important;
+  }
+  .sitefoot .sf-form button:hover { background: #000000 !important; }
+  .sitefoot .sf-news-note { color: var(--ink-soft) !important; }
 </style>
 </head>
 <body>
@@ -494,28 +658,28 @@
 <figure>
   <svg viewBox="0 0 680 340" xmlns="http://www.w3.org/2000/svg">
     <defs>
-      <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M2 1L8 5L2 9" fill="none" stroke="#6B6B6B" stroke-width="1.5"/></marker>
+      <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M2 1L8 5L2 9" fill="none" stroke="#6B665E" stroke-width="1.5"/></marker>
     </defs>
-    <text x="40" y="28" font-family="IBM Plex Mono, monospace" font-size="12" fill="#6B6B6B">what a crawler actually extracts</text>
-    <rect x="40" y="45" width="280" height="255" rx="12" fill="#FFFFFF" stroke="#E4E4E4" stroke-width="1.5"/>
-    <text x="60" y="75" font-family="Inter, sans-serif" font-size="14" font-weight="600" fill="#111111">60-page PDF report</text>
-    <line x1="60" y1="88" x2="300" y2="88" stroke="#E4E4E4" stroke-width="1"/>
-    <text x="60" y="112" font-family="Inter, sans-serif" font-size="12" fill="#6B6B6B">No crawlable heading hierarchy</text>
-    <text x="60" y="136" font-family="Inter, sans-serif" font-size="12" fill="#6B6B6B">No readable meta description</text>
-    <text x="60" y="160" font-family="Inter, sans-serif" font-size="12" fill="#6B6B6B">Internal links rarely followed</text>
-    <text x="60" y="184" font-family="Inter, sans-serif" font-size="12" fill="#6B6B6B">Text often locked in page images</text>
-    <text x="60" y="220" font-family="Inter, sans-serif" font-size="12" fill="#6B6B6B">Result: findings buried,</text>
-    <text x="60" y="238" font-family="Inter, sans-serif" font-size="12" fill="#6B6B6B">hard to surface or cite</text>
-    <rect x="360" y="45" width="280" height="255" rx="12" fill="#F2F2F2" stroke="#111111" stroke-width="1.5"/>
-    <text x="380" y="75" font-family="Inter, sans-serif" font-size="14" font-weight="600" fill="#111111">Short HTML article</text>
-    <line x1="380" y1="88" x2="620" y2="88" stroke="#111111" stroke-width="1"/>
-    <text x="380" y="112" font-family="Inter, sans-serif" font-size="12" fill="#111111">Clear H1/H2 structure</text>
-    <text x="380" y="136" font-family="Inter, sans-serif" font-size="12" fill="#111111">Real, specific meta description</text>
-    <text x="380" y="160" font-family="Inter, sans-serif" font-size="12" fill="#111111">Internal links carry weight</text>
-    <text x="380" y="184" font-family="Inter, sans-serif" font-size="12" fill="#111111">Findings sit in plain, indexable text</text>
-    <text x="380" y="220" font-family="Inter, sans-serif" font-size="12" fill="#111111">Result: specific, citable</text>
-    <text x="380" y="238" font-family="Inter, sans-serif" font-size="12" fill="#111111">findings</text>
-    <line x1="322" y1="172" x2="356" y2="172" stroke="#6B6B6B" stroke-width="1.5" marker-end="url(#arrow)"/>
+    <text x="40" y="28" font-family="IBM Plex Mono, monospace" font-size="12" fill="#6B665E">what a crawler actually extracts</text>
+    <rect x="40" y="45" width="280" height="255" rx="12" fill="#FAF8F5" stroke="#E4DFD7" stroke-width="1.5"/>
+    <text x="60" y="75" font-family="Inter, sans-serif" font-size="14" font-weight="600" fill="#1C1B18">60-page PDF report</text>
+    <line x1="60" y1="88" x2="300" y2="88" stroke="#E4DFD7" stroke-width="1"/>
+    <text x="60" y="112" font-family="Inter, sans-serif" font-size="12" fill="#6B665E">No crawlable heading hierarchy</text>
+    <text x="60" y="136" font-family="Inter, sans-serif" font-size="12" fill="#6B665E">No readable meta description</text>
+    <text x="60" y="160" font-family="Inter, sans-serif" font-size="12" fill="#6B665E">Internal links rarely followed</text>
+    <text x="60" y="184" font-family="Inter, sans-serif" font-size="12" fill="#6B665E">Text often locked in page images</text>
+    <text x="60" y="220" font-family="Inter, sans-serif" font-size="12" fill="#6B665E">Result: findings buried,</text>
+    <text x="60" y="238" font-family="Inter, sans-serif" font-size="12" fill="#6B665E">hard to surface or cite</text>
+    <rect x="360" y="45" width="280" height="255" rx="12" fill="#F2EFE9" stroke="#1C1B18" stroke-width="1.5"/>
+    <text x="380" y="75" font-family="Inter, sans-serif" font-size="14" font-weight="600" fill="#1C1B18">Short HTML article</text>
+    <line x1="380" y1="88" x2="620" y2="88" stroke="#1C1B18" stroke-width="1"/>
+    <text x="380" y="112" font-family="Inter, sans-serif" font-size="12" fill="#1C1B18">Clear H1/H2 structure</text>
+    <text x="380" y="136" font-family="Inter, sans-serif" font-size="12" fill="#1C1B18">Real, specific meta description</text>
+    <text x="380" y="160" font-family="Inter, sans-serif" font-size="12" fill="#1C1B18">Internal links carry weight</text>
+    <text x="380" y="184" font-family="Inter, sans-serif" font-size="12" fill="#1C1B18">Findings sit in plain, indexable text</text>
+    <text x="380" y="220" font-family="Inter, sans-serif" font-size="12" fill="#1C1B18">Result: specific, citable</text>
+    <text x="380" y="238" font-family="Inter, sans-serif" font-size="12" fill="#1C1B18">findings</text>
+    <line x1="322" y1="172" x2="356" y2="172" stroke="#6B665E" stroke-width="1.5" marker-end="url(#arrow)"/>
   </svg>
   <figcaption>Same underlying work, two very different outcomes for anything that isn't a human reading the file directly</figcaption>
 </figure>

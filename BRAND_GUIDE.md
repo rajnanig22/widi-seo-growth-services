@@ -1,198 +1,129 @@
-# Brand Guide: Widi Ginanjar
-Reference doc for keeping colours, fonts, voice, and identity consistent across the website, documents (CV, decks, proposals), and any other external comms. Paste this into a new chat when starting a new document or deck, so Claude (or future-me) doesn't have to rediscover it each time.
+# Brand Guide: Widi Ginanjar (v2, Editorial Field Notebook)
 
-**The feel in one line:** humble, smart, classy. Black and white, with real photos as the only colour. Someone who sees it should remember it is Widi's.
+Reference document for keeping colours, typography, voice, tables, and visual identity consistent across `widiginanjar.com`, research reports and CVs (Word, PowerPoint, PDF), and `@wdwynson` public data visuals. Paste this guide into a new chat when starting a document, deck, or visual asset so every output stays grounded in one system.
 
-## 0. Positioning (how the site introduces me)
-- **Who:** community programs and the applied research around them, mostly on sustainability. I write field notes and essays in Bahasa Indonesia. On the side, I help organisations get found on Google and in AI answers.
-- **Homepage leads with the work, not with me.** The newest essay is the first thing on the page (see §2.4). No name headline (the name is already in the nav), no portrait, no tagline.
-- **Say what I do, not what I am.** No self-given titles ("community researcher", "expert"), no slogans that try to sound deep, no bragging numbers on the homepage.
-- **Every line must be true today.** If a sentence describes writing I haven't published yet, it doesn't go on the site.
-- **Language:** the site frame (nav, homepage, services) is in English. Essays are in Bahasa Indonesia, and their titles stay in Indonesian everywhere. One exception: /services/konsultan-seo-bali.html is a service page in Bahasa Indonesia for local search in Bali (nav stays in English).
-- **No hometown or location in the bio or in the essay signature.** Location appears only in the footer contact details, structured data, and the SEO service pages (/services/ and /services/hospitality.html mention Bali for local search).
-- **My photo appears only on the About page.** Nowhere else on the site: not the homepage, not the nav, not the author box under notes (that uses the `wg` mark, §2.1).
+**The feel in one line:** humble, sharp, grounded. Warm field-notebook paper (`#FAF8F5`) and deep charcoal ink (`#1C1B18`), real field photos in full colour, and one restrained 5% signature accent (`#A64B2A`) reserved strictly for the `wg.` colophon and key data insights.
 
-## 1. Colours
-Black and white for everything the site draws itself. Colour comes only from photos.
+## 0. Positioning and Channel Architecture
 
-| Name | Hex | Use |
-|---|---|---|
-| Hitam (black) | `#111111` | Text, headings, the `wg` mark, buttons, footer background, title slides |
-| Abu (grey) | `#6B6B6B` | Captions, dates, reading time, secondary text |
-| Garis (line) | `#E4E4E4` | Borders, dividers, table lines |
-| Abu muda (light grey) | `#F2F2F2` | Quiet fills: callouts, table headers, hover |
-| Putih (white) | `#FFFFFF` | Page and slide background |
+- **Core work:** sustainability programs and the applied field research around them in Indonesia. I write field notes, reflective essays, and public-data investigations in Bahasa Indonesia (with selected English editions), and on the side I review website structure and search visibility for organisations doing real-world work.
+- **One shared voice across two doors:**
+  - **Institutional and written home (`Widi Ginanjar` at `widiginanjar.com`):** research case studies (`/research/`), personal and public-data essays (`/writing/` and `/writing/en/`), technical search notes (`/notes/`), and a single plain-English overview of occasional website and SEO reviews (`/services/`).
+  - **Public commentary and video (`Widi Wynson` / `@wdwynson` on Instagram, TikTok, Threads, and YouTube):** short-form commentary on work, economics, history, and everyday reality (*bicara seperti ngobrol biasa, bukan seperti di ruang rapat*), plus 4K walking vlogs in Bali.
+- **Optional one-line bridge descriptor (when context helps first-time visitors on bios, fellowship profiles, or an editorial header strip):**
+  `Applied sustainability research, field notes, and public-data essays from Indonesia.`
+- **Homepage leads with the work, not with me.** The newest essay opens the homepage. No large name banner, no portrait on the homepage, no self-given titles ("expert", "thought leader", "community researcher"), and no unverified claims. Every sentence on the site must be true today.
+- **Selective bilingual architecture:** `/`, `/writing/index.html`, and `/writing/feed.xml` stay 100% Bahasa Indonesia. Essays with international research or journalism relevance carry paired English editions at `/writing/en/<en-slug>.html`, linked via bidirectional `hreflang` tags and a quiet top byline link.
+- **Location and photo restraint:** Location (`Bali, Indonesia`) appears only in footer contact metadata, structured data, canonical document contact blocks, and local Bali search context where relevant, never as a lifestyle bio hook. My portrait appears only on `/about.html`.
 
-- **No brand colour.** The old greens (`#2F6F5E`, `#E7F0EB`, `#1F3D33` and family) and the cream background (`#FAFAF7`) are retired. Don't bring them back, and don't add a new accent "just for links".
-- **No AI-typical colours:** no green or brass on cream, no purple gradients, no teal highlights.
-- **Status colours** (done, pending, critical): don't reach for red, amber or green. Use weight, wording, or a filled versus outlined marker in black.
-- **Photos stay in full colour.** Never put a grayscale or tint filter on a photo to match the palette. The black and white frame is what makes the photos stand out.
-- **Illustrations** made for the site (covers, inline drawings) are black and white or grey, so they sit with the frame instead of competing with photos.
+## 1. Colours (95% Warm Monochrome + 5% Signature Accent)
 
-## 2. Identity
-### 2.1 The `wg` mark
-- Lowercase **wg**, no dot, no line drawings, no animal, no contour lines.
-- Set in Newsreader, weight 600, white on a black (`Hitam`) rounded square. Corner radius about 18% of the square's width.
-- Used in: the nav (left of the name), the author box under notes, the favicon, and the essay-end signature.
-- Clear space around it at least half the square's width. Minimum size 16px on screen.
-- Don't stretch, recolour, outline, or put it on a photo.
+Website pages and social data cards sit on warm archival paper rather than glaring pure white (`#FFFFFF`), reducing eye fatigue on long essays while making full-colour field photography feel tactile and editorial.
 
-### 2.2 Name
-- The name is set in Newsreader, weight 600, next to the `wg` mark, both vertically centred on one line.
-- **No tagline** under or next to the name, anywhere.
+| Name | Hex | Role and Usage |
+| :--- | :--- | :--- |
+| Kertas Hangat (Warm Paper) | `#FAF8F5` | Primary page background on `widiginanjar.com` and `@wdwynson` data cards |
+| Kertas Teduh (Soft Paper) | `#F2EFE9` | Quiet fills: `TL;DR` callouts, footer background, subtle card hover surfaces |
+| Arang Tinta (Charcoal Ink) | `#1C1B18` | Primary body text, headings, `wg` letters in the colophon, primary table rules |
+| Batu Hangat (Warm Stone) | `#6B665E` | Captions, dates, reading time, chart baseline bars, secondary metadata |
+| Garis Halus (Hairline) | `#E4DFD7` | Thin borders, dividers, subtle chart gridlines |
+| Bata Terracotta (5% Accent) | `#A64B2A` | Period dot in `wg.`, the single key insight bar in charts, 2px pull-quote rule, hover underline |
+| Bata Lembut (Accent Tint) | `#F5EBE6` | Rare soft highlight fill behind a single callout badge when needed |
 
-### 2.3 Nav
-- Left: `wg` mark plus "Widi Ginanjar", linking home.
-- Right: Research, Essays, About, SEO Consulting, in IBM Plex Mono, uppercase, letter-spaced, black. Then a thin `Garis` divider and the email, LinkedIn, and Instagram icons in black.
-- From 1000px down, the social icons are hidden in the nav (they stay in the footer). On phones "SEO Consulting" shortens to "SEO".
-- No border under the nav. White background, except on pages that open with a full-width photo (homepage, essays and case studies with a cover): from 761px up the nav sits on the photo in white, with a soft dark gradient behind it, like Aeon.
-- Footer: light grey (#F4F4F4) with three link columns (Writing, About, Contact) and the `wg` mark with the name at the bottom.
-- SEO pages (Services, service pages, SEO notes) follow the same layout as essays and research: photo header with the title on it, the side column on the left for notes, More notes at the end, and the call to action as one line under a black rule. Homepage `<title>` is just the name.
+- **Alternative cool-ink accent (if a formal navy register is preferred over terracotta):** **Indigo Tinta Pena (`#1F3A5F`, soft tint `#E8EEF5`)**. Never mix both `#A64B2A` and `#1F3A5F` in the same site or deck; pick one signature accent and keep everything else neutral.
+- **The strict 5% accent rule:** Never use the accent colour for full section backgrounds, navigation bars, large buttons, or decorative stripes. At least 95% of every non-photo surface stays in `Kertas Hangat`, `Arang Tinta`, `Batu Hangat`, and `Garis Halus`.
+- **Print and Office paper exception:** Word documents (`.docx`), CVs, and formal printable reports keep `#FFFFFF` as the page canvas so office printers never lay down background toner, while using `#1C1B18` ink, `#6B665E` secondary text, and `#A64B2A` (or pure black in academic tables) for single data highlights.
+- **Retired and excluded palettes:** Old forest greens (`#2F6F5E`, `#1F3D33`), brass-on-cream combinations, purple/teal gradients, and red/amber/green traffic-light status badges stay retired. Express status through clear wording, weight, or filled versus outlined markers.
+- **Photos stay in full natural colour.** Never apply sepia, colour tints, or permanent grayscale filters to field photos.
 
-### 2.4 Homepage
-In order, top to bottom:
-1. **Hero: the newest essay.** Its cover photo, edge to edge across the whole window (the same as the research case studies), with the essay label, the Indonesian title (white, Newsreader 600, up to 46px), and its guiding question over a soft dark gradient at the bottom. If a cover is too light for white text, the title goes under the photo instead.
-2. **Six more essays** in a grid of three columns (one column on phones): cover, label, title, one-line English summary, reading time and language. Then "All essays" at the bottom right.
-3. **SEO consulting and SEO notes** under a thin black rule, in two columns: the one-sentence offer with its link on the left, the three newest notes on the right. No boxes.
-4. Light grey footer with link columns.
+## 2. Identity and Colophon
 
-### 2.5 Essay cards (the Aeon proportions)
-- The cards line up with the nav: the same page margins as every other page (the `wrap`, at most 1520px, side padding 20 to 80px), so the `wg` mark never moves between pages. 3 columns, 32px between columns, 56px between rows.
-- Cover 16:9, square corners, no shadow. A hairline inner edge (black at 8%) so white illustrations don't melt into the page.
-- Label (IBM Plex Mono, 13px, sentence case, black), title (Newsreader 600, about 27px), summary (Inter 17px, black), then reading time and language (Inter 16px, `Abu`). The publish date lives on the essay page and the Essays page, not on the card.
+### 2.1 The `wg.` Editorial Colophon
+- Replaces the solid black app-icon square with an open typographic publisher mark: lowercase **`wg.`** set in `Newsreader` (weight 600, tracking `-0.02em`), with `wg` in `Arang Tinta` (`#1C1B18`) and the trailing period `.` in the 5% accent (`#A64B2A`).
+- **Bookplate stamp variant (for square `32x32` favicons, OG link previews, and small avatars):** Set `wg.` centred on `Kertas Hangat` (`#FAF8F5`) inside a crisp `1px` hairline border (`#CFC9BE`, corner radius `2px`). On dark full-bleed hero photos where the desktop nav sits over a dark gradient, `wg` renders in `#FFFFFF` and the period `.` renders in `#E07A56` (or `#FFFFFF` for pure contrast).
+- Used in: top navigation (left of `Widi Ginanjar`), essay-end colophon signature, author note box, and favicon.
+- Minimum height `18px` on screen; never stretch, add drop shadows, or add decorative illustrations.
 
-- On hover (computer only), a card's cover turns black and white and its title fades to grey. Same on the Essays, Research, Notes and Services lists.
-- Hero photos (homepage and case studies) start blurred and sharpen once loaded, unless the reader asked for reduced motion.
-- Every essay ends with **Baca juga**: three more essays, same tag first, in the same card style.
+### 2.2 Name and Navigation
+- **Name lockup:** `wg.` followed by `Widi Ginanjar` in `Newsreader` 600, vertically aligned on one baseline.
+- **Top navigation (`widiginanjar.com`):**
+  - Left: `wg.` + `Widi Ginanjar` linking home.
+  - Right: `RESEARCH`, `ESSAYS`, `ABOUT`, `SEO CONSULTING` (shortened to `SEO` on narrow phone screens) in `IBM Plex Mono`, uppercase, letter-spacing `0.12em` to `0.14em`, followed by a thin `Garis Halus` vertical divider and email, LinkedIn, and Instagram (`@wdwynson`) icons on desktop (`> 1000px`).
+  - Over full-width hero photos on desktop (`>= 761px`), the navigation sits transparently in white over a soft top gradient (`rgba(0,0,0,0.5)` to transparent). On non-photo pages and mobile screens, it sits cleanly on `#FAF8F5`.
+- **Footer:** `Kertas Teduh` (`#F2EFE9`) with three link columns (`Writing`, `About`, `Contact`), the Buttondown email subscription form (`New essays and field notes by email, in Bahasa Indonesia`), and the `wg.` colophon at the bottom rule.
 
-### 2.6 Covers and photos
-- Essay covers: 1200x630, landscape, saved in `writing/img/`. A real photo is best. A black and white illustration is fine. An icon graphic (little people, chart icons, coloured symbols) is not.
-- For the hero, the bottom middle of the cover should be calm enough to carry a white title.
-- Inline essay photos: 4:5 crop, around 900px wide, under about 300 KB.
+### 2.3 Homepage and Essay Cards (Aeon Proportions)
+1. **Hero:** Newest essay cover edge-to-edge across the viewport with topic label (`IBM Plex Mono` uppercase), Indonesian title (`Newsreader` 600, up to `46px`), and guiding question over a soft bottom gradient. Optional calm 1-line positioning strip sits neatly between the hero and the essay grid if enabled.
+2. **Six essays in a 3-column grid** (`max-width: 1520px`, side padding `20px` to `80px`, `32px` column gap, `56px` row gap; 1 column on phones):
+   - `16:9` sharp-cornered cover photo (`1200x630`, real field photography or monochrome line drawing, never clip-art icons) with subtle `1px` inner border (`rgba(28, 27, 24, 0.08)`).
+   - Topic tag (`IBM Plex Mono`, `13px`), Indonesian title (`Newsreader` 600, `27px`), one-line English summary (`Inter`, `17px`), and reading time + language (`Inter`, `16px`, `Batu Hangat`).
+   - Desktop hover transitions the card photo to high-contrast grayscale (`grayscale(1) contrast(1.08)`) and softens the title to `Batu Hangat`.
+3. **Plain-English SEO band:** Thin `1px` top rule in `Arang Tinta`, two columns below: plain-language description of occasional search/website reviews on the left, and the three newest `/notes/` entries with monospace dates on the right.
 
-## 3. Fonts
-**Website:**
-- Headings and titles: `Newsreader`, 600 for titles and the name, 500 for list titles (SEO notes). Load it without the optical size axis (`family=Newsreader:ital,wght@...`), so large and small titles look like one font.
-- **The rule (like Aeon): article text in Newsreader, side notes and short text in Inter.**
-- Newsreader: titles, card titles, section headings (h2 600 at 24px, h3 600 at 20px), pull quotes, drop caps, and the running text of essays, research case studies, About, SEO notes and service pages (400, 18px, line height 1.7; 17px on phones).
-- Inter: side notes (the left column on articles), card summaries, intros under page titles, captions, meta lines, buttons.
-- Labels, nav, tags, dates in lists: `IBM Plex Mono`
+## 3. Typography
 
-**Documents (Word, PowerPoint, PDF): use safe Office-installed fonts instead:**
-- Headings: `Cambria`
-- Body: `Calibri`
+### Website and `@wdwynson` Visual Cards
+- **`Newsreader` (loaded without optical size axis so large and small headings share one cut):**
+  - Site wordmark, essay titles, card titles, section headings (`h2` weight 600 at `24px`, `h3` weight 600 at `20px`), pull quotes, drop caps, and long-form running article text (`weight 400`, `18px`, line-height `1.7` on desktop; `17px` / `1.65` on mobile).
+- **`Inter`:**
+  - Card summaries, left-column side notes, `TL;DR` boxes, figure captions, UI buttons, and dense comparison tables on web pages.
+- **`IBM Plex Mono`:**
+  - Navigation links, topic tags, timestamps, chart axis labels, exhibit numbers, and source lines.
 
-Reason: Newsreader, Inter and IBM Plex Mono aren't guaranteed to be installed on whoever opens the document (for example a client's laptop), so PowerPoint or Word would silently substitute a random font and possibly break layout. Cambria and Calibri ship with every Office install and render the same everywhere. Never use the web fonts in a .docx, .pptx or .pdf deliverable.
+### Documents, Reports, CVs, and Slide Decks (Word, PowerPoint, PDF)
+- **Headings and Titles:** `Cambria`
+- **Body Text, Tables, and Captions:** `Calibri`
+- **Rule:** Never embed `Newsreader`, `Inter`, or `IBM Plex Mono` in `.docx` or `.pptx` files sent to external partners, committees, or clients, where missing fonts trigger silent fallback and broken pagination. `Cambria` and `Calibri` ship on every standard Office setup and preserve exact layout fidelity.
 
-## 4. Voice
-See `writing_guide.md` for full writing rules. Key ones that also apply to decks/documents, not just notes articles:
-- **Never use em dashes or double-hyphen (`--`) as a substitute for them, in any document, deck, or chat response.** Use periods, commas, colons, or parentheses instead.
-- Plain, direct phrasing over native-flavored idiom (see WRITING_GUIDE #2)
-- Bold key phrases/sentences for skimmability, not entire paragraphs
-- Never overstate a role, title, or relationship that hasn't been confirmed (e.g. don't write "leads X" when it's still a proposal, don't assume a claimed title/collaboration is more definite than it actually is)
+## 4. Voice and Editorial Standards
 
-## 4.5 Canonical Contact Block
-Use this exact block wherever a document needs identity or contact info: cover pages, footers, closing signatures, email signatures. Update this section first if any of it changes, don't let individual documents drift from what's live on the site.
+- **Zero long or double dashes anywhere:** Never use em dashes, en dashes, or double hyphens in any essay, report, CV, cover letter, slide deck, website copy, commit message, or chat message. Use periods, commas, colons, or parentheses instead.
+- **Talk like a perceptive human, not a meeting room:** Prefer plain everyday words over consultant or NGO buzzwords. Say *"about the same"* rather than *"roughly on par"*; say *"how people search on Google"* rather than *"search engine citability ecosystems"*; avoid defensive clause openers.
+- **Strict factual and role precision:** State collaborative authorship accurately (for example, *"co-drafted with consortium partners"* rather than claiming sole authorship of joint studies). Never overstate pending proposals, unconfirmed titles, or technical credentials beyond verified work.
+- **Skimmable restraint:** Bold short phrases that carry an actual takeaway, never entire paragraphs or decorative lead-ins on every bullet.
+- **Excluded tools in workflows and recommendations:** Do not build brand templates around external drag-and-drop template platforms or legacy newsletter blasts that are not in the stack; keep web assets in clean HTML/CSS/SVG, Python scripts (`matplotlib` / `Pillow`), Office (`Cambria` + `Calibri`), and Buttondown.
+
+### 4.1 Canonical Contact Block
+Use this exact block on document covers, closing signatures, CVs, and proposals:
 - **Name:** Widi Ginanjar
 - **Website:** widiginanjar.com
 - **Email:** hello@widiginanjar.com
 - **LinkedIn:** linkedin.com/in/widiginanjar
-- **Location:** Bali, Indonesia (contact details only, never in a bio)
+- **Location:** Bali, Indonesia (contact metadata only, never in prose bios)
 
-No tagline. On SEO client documents (proposals, audits, quotations), the document title already says what the work is, so no line under the name is needed. Place the `wg` mark, name, website and email together on a document's cover, and repeat name and website in the closing signature. Don't link to superseded profiles (for example old Notion portfolio links).
+## 5. Data Visualization and Academic Tables
 
-## 5. Deck/Document Design Guardrails (avoid the "AI deck" look)
-These aren't stylistic nice-to-haves, they're the specific tells that make a deck or document read as generated rather than designed. Check every deliverable against this list before sending, but judgment beats mechanical compliance, if a rule below doesn't fit the specific piece, override it deliberately rather than following it blindly.
+### 5.1 Editorial Charts (Website Essays, Notes, and `@wdwynson` Cards)
+- **Canvas:** `#FAF8F5` background (or transparent inside a `#FAF8F5` page), zero heavy outer border boxes, zero 3D effects, zero drop shadows.
+- **95/5 hierarchy:** Baseline bars, comparison peers, and historical reference lines use `Batu Hangat` (`#6B665E`) or muted stone (`#CFC9BE`). Only the single finding that answers the chart's headline uses `Bata Terracotta` (`#A64B2A`). When contrasting two extremes (such as `Rp54,0 juta` preserved bamboo versus `Rp7,8 juta` raw bamboo), pair `#A64B2A` on the key insight with `#1C1B18` on the baseline extreme, keeping intermediate bars in `#CFC9BE`.
+- **Direct labelling:** Label values directly at the end of horizontal bars or key line endpoints so readers do not hunt back and forth to an axis. Always include a concise italic caption or `IBM Plex Mono` source line underneath.
 
-**Backgrounds**
-- A full-bleed black background (`Hitam`) is reserved for title and closing slides only, maximum. Never use it on a content-heavy slide (findings, roadmap, comparisons), that's the single biggest "AI deck" tell.
-- Content slides default to white (`Putih`). Dark should feel like the exception, not the base.
-- Never default to cream or beige (`F5F5DC`, `FAF0E6`, `FAFAF7`, etc.) when no background is specified. Use `Putih` (`#FFFFFF`).
+### 5.2 Academic and Research Report Tables ("Gaya Garut" Three-Line Standard)
+For research reports, bioprospecting/ethnobotany studies, policy papers, and Word technical annexes (following the Garut housing study and Pupuan *bambu tabah* report convention):
+- **Pure black-and-white three-line (`booktabs`) construction:**
+  1. Crisp black top horizontal rule (`1pt`, `#000000` or `#1C1B18`).
+  2. Header bottom horizontal rule (`0.75pt` to `1pt`).
+  3. Table bottom horizontal rule (`1pt`).
+- **Zero visual clutter:** Zero coloured header fills, zero alternating row zebra shading, zero vertical gridlines, and zero inner row borders.
+- **Typography and alignment:** `Calibri` (`10pt` to `10.5pt`), bold header row, left-aligned text labels, right-aligned numeric columns with consistent decimal places, bold `Tabel N:` title placed above the top rule, and italic `*Catatan.*` source/methodology note placed directly below the bottom rule.
 
-**Structure**
-- Never put an accent line or underline directly beneath a title. Never add a decorative color bar or accent stripe (header bar, vertical sidebar, edge stripe on a card). If a card needs separation, use a thin `Garis` border or a `Abu muda` fill, not an edge stripe or a shadow.
-- Don't repeat the identical layout on every slide (same grid of cards, same icon-in-circle pattern every time). Vary between cards, two-column, stat callouts, and timeline/process layouts across a deck.
-- Black and white carry the slide. Colour comes from photos, or from one highlighted element at most.
+*(Note: On commercial quotations and client scope proposals in §7 where scannable fee rows benefit from separation, soft `#F2EFE9` / `#F2F2F2` header shading with thin `#E4DFD7` rules remains permitted.)*
 
-**Text**
-- Left-align body text and lists. Center only titles.
-- Bold titles need real size contrast against body (titles 26-36pt+, body 10-12pt), don't let them sit close in size.
-- Every card needs breathing room between its label/title and its body text, don't let fixed box heights create a visible gap where text ends early. Size text boxes to content, not to a round number.
+## 6. Creator Extension (`Widi Wynson` / `@wdwynson`)
 
-**Icons and shapes**
-- Don't put every single item in a generic icon-in-circle. Vary between numbers, letters, or no icon at all across a deck.
-- Rounded corners + drop shadow on every single box reads as templated. Mix in sharp corners or borderless cards for variety.
-- Skip connector arrows between items when the sequence is already clear from numbering or labels, arrows between every step is a generative-flow-diagram tell.
+`@wdwynson` does not need loud creator graphics, neon subtitles, or agency carousel templates. Consistency comes from pairing natural video with editorial data inserts:
+- **Talking-head videos (TikTok, Reels, Shorts) and 4K walking vlogs (YouTube):** Keep framing natural, conversational, and unforced. Avoid noisy lower-third banners or heavy colour overlays.
+- **4:5 Data Cards and Thread/Carousel Inserts (`1080x1350`):**
+  - Background: `Kertas Hangat` (`#FAF8F5`) with generous outer margins (`64px` to `80px`).
+  - Top eyebrow: `IBM Plex Mono` uppercase topic + dataset size (`RISET KECIL · 83 IKLAN DI 8 KOTA`) in `Batu Hangat` (`#6B665E`).
+  - Headline: `Newsreader` 600 in `Arang Tinta` (`#1C1B18`), written as a sharp everyday question or takeaway.
+  - Visual focal point: One clean chart or single large callout number highlighted in `Bata Terracotta` (`#A64B2A`).
+  - Footer stamp: `wg.` colophon on the left, `@wdwynson · widiginanjar.com` in `IBM Plex Mono` on the right.
 
-**Symmetry**
-- Rule-of-3 columns for everything is a recognizable pattern. Let content dictate the split, sometimes 2 items or an asymmetric 1-big-plus-3-small layout reads more intentional.
-- Perfectly uniform spacing everywhere can look suspicious. Real design has small deliberate variation for hierarchy, not machine-perfect regularity.
+## 7. Deck and Document Guardrails (Avoiding the "AI Deck" Look)
 
-**Content**
-- No generic claims ("innovative solution," "boost efficiency") without a number or specific example backing it up. Specific data is both more convincing and harder to mistake for a template.
-- No placeholder-looking content: suspiciously round numbers (100%, 10x), generic example names, anything that reads like a filled-in template field.
-- No generic openers ("Di era digital yang serba cepat ini...") or stacked formal transitions ("selain itu", "lebih lanjut", "dengan demikian") back to back.
-- Don't bold random words for "emphasis" without a clear reason that specific word carries the point.
-
-**Before sending**
-- Would this slide still make sense stripped of icons and colors, just the words? If the words are generic, the design is doing work the content should be doing.
-- Zoom out and squint: does one slide look identical in shape to the slide before it? If yes, change the layout.
-- 3-second test: if someone can tell it's AI-made in the first 3 seconds, it's usually because it's too uniform and symmetric, not because it's messy. Good human design has small intentional imperfection.
-
-## 6. McKinsey-Style Conventions (structure, keep the brand palette)
-Adopt the discipline of consulting-style decks and documents where it earns its place, but every colour reference below maps to §1, never introduce new colours for this. These are habits of mind, not a checklist to tick off on every single deliverable, a short internal update doesn't need a storyline and an exhibit number.
-
-- **Action titles.** The slide or section title states the takeaway, not the topic, when the content supports it. Not "Rencana" but "Perbaikan dasar bisa dikerjakan tim internal dalam 2 minggu tanpa biaya tambahan." Read all the titles in sequence, they should form one argument (the storyline).
-- **MECE breakdowns.** Any framework, pillar list, or category split should be mutually exclusive and collectively exhaustive, no overlap, nothing missing.
-- **Minimal colour, one highlight for the insight.** `Abu` and `Garis` as the neutral base across charts and tables, `Hitam` used only to highlight the single most important bar, number, or row. No brand colour is spread around for decoration.
-- **Functional charts and tables, not decorative ones.** Horizontal bar, waterfall, 2x2 matrix, process flow, status table, chosen because the shape fits the data, not to look more "designed."
-- **"So what" callout.** Dense sections benefit from one short line stating the insight directly ("Domain Rating 0,1 means zero authority, starting from zero"), use it where it adds clarity, not as a mandatory box on every section.
-- **Source line + exhibit number.** Useful on longer, more formal data-heavy documents. Skip it on shorter or more casual pieces where it would feel like empty formality.
-- **Strict grid alignment.** Every element aligns to the same margins and grid across all slides/pages, don't let alignment drift. This is separate from and compatible with the layout variation in §5, vary the layout type, not the grid discipline.
-
-## 7. Word Document Toolkit: Proposals & Quotations
-This is a toolkit, not a fixed skeleton. It's built from what worked in the Cothink proposal/quotation, but the actual best version of any given document depends on the client, the scope, and what needs emphasis, so treat every section below as available, not mandatory. Merge two sections when they're thin enough to share space, drop a section that doesn't apply, reorder if the story reads better differently, add something not listed here if the situation calls for it. Palette from §1, fonts from §3 (Cambria headings, Calibri body), guardrails from §5, McKinsey conventions from §6 apply wherever they fit.
-
-**Header block**
-Small caps eyebrow (`PREPARED FOR [CLIENT NAME]`), document title, a one-line subtitle naming the actual deliverable (not a generic label), prepared-by line from the canonical contact block (§4.5), and a validity/currency line if the quote has a shelf life.
-
-**Executive summary + plain-terms callout**
-One paragraph on the situation and the cost structure, in prose. Follow with a short `Abu muda` callout that states the "so what" in plain language. Worth including on almost anything with a price attached, since it's the paragraph a busy client actually reads.
-
-**Current state**
-A two-column table (Area | Status) works well when there's a clear before-state to diagnose. Skip it if there's no real "current state" to describe, e.g. a brand-new engagement with nothing to audit yet. Status should read as a full sentence, specific rather than a red/amber label.
-
-**Objectives & success criteria**
-Bullets stated as outcomes, not tasks, closing with a concrete "Success looks like:" line. Useful whenever the client needs to know how they'll judge whether it worked, not needed for very short, transactional documents.
-
-**Approach (pillars)**
-Name a framework only if there's a real MECE structure to name, don't force a "Four Pillars" label onto something that's really just three sequential steps. State explicitly if the order is dependency-driven.
-
-**Phase / pricing table**
-The core of a quotation. Columns adapt to what's actually being split out, Pillar / Research & Recs / Applied By / Fee worked for Cothink because work was split between Widi and their team, a different engagement might just need Deliverable / Fee. Always end with a bold, right-aligned total row. Any caveat that changes scope or timing gets its own explicit `Note:` line rather than buried in a bullet.
-
-**Timeline**
-A When / What Happens table earns its place when there are real dependencies or waiting periods worth flagging (e.g. waiting on client's hosting access). For a fast, self-contained engagement, a single sentence on turnaround may say more than a table.
-
-**Optional/recurring work**
-Same table logic as the main phase table, framed as a package with a quarterly or monthly fee. Only needed if there's a genuine ongoing component being proposed.
-
-**Terms & assumptions**
-Bullets stating concrete conditions (payment split and timing, what has to be true for the estimate to hold), not boilerplate legal language. Nearly always worth including, cheap to add and prevents disputes later.
-
-**Closing**
-Canonical contact block (§4.5), no extra sign-off flourish needed.
-
-**Table styling, when tables are used:**
-Header row `Abu muda` background with bold `Hitam` text. Alternate `Putih` and `Abu muda` row shading on long tables, all `Putih` is fine on short ones. Thin `Garis` borders, never heavy black grid lines. Right-align purely numeric columns.
-
-## 8. Where this has been applied so far
-- Website (widiginanjar.com): source of truth for the palette, web fonts, and canonical contact info
-- Homepage, two-door version (Oct 2026): name headline, Writing door with own field photo, SEO door with a small search-result illustration, newest essays fill in automatically. SEO content lives at /services/
-- Link preview image (og-home.jpg, Dec 2026): the lowercase `wg` mark in white Newsreader, centred on solid #111, nothing else (like Aeon's own preview). The app shows the page title, description and domain under it. Used by the homepage, Book, Essays, SEO Notes, SEO Consulting, Research, and essays without a cover. Essays, notes, research and service pages with their own cover use that cover
-- CV / cover letters (docx): Cambria + Calibri, ink/accent colors only, no dark sections
-- Cothink proposal deck (pptx): full palette including dark-mode extension, Cambria + Calibri
-- Cothink proposal & quotation (docx): Cambria + Calibri, ink/accent/accent-soft only, canonical contact block on cover and closing, source of the §7 toolkit
-- TEB pitch deck (pptx): full palette including dark-mode extension, Cambria + Calibri, no em dashes anywhere in copy
-- SAH audit/strategy deck (pptx): full palette, dark background limited to title slide only after content slides read as too "AI-generated" in dark green, Cambria + Calibri
-- Visual rebrand (Dec 2026): black and white frame with colour photos, Newsreader, Inter and IBM Plex Mono, lowercase `wg` mark, no tagline, portrait only on About, homepage led by the newest essay with Aeon-style cards. Replaces the green and cream palette, the IBM Plex Serif and Sans fonts, the name headline, and the two-door homepage. Earlier documents above keep their old palette; new ones follow §1.
+- **Backgrounds:** Content slides default to `#FFFFFF` (or `#FAF8F5` on editorial PDF briefs). Reserve full-bleed dark `#1C1B18` strictly for cover and closing slides at most, never on dense findings or comparison slides.
+- **No decorative stripes:** Never place an accent underline beneath slide titles, and never add thick coloured left-edge bars on cards. Separate blocks with whitespace, a `1px` `Garis Halus` border, or a quiet `Kertas Teduh` fill.
+- **Layout variation on a strict grid:** Keep outer page margins locked across every slide, while varying internal structures (asymmetric 2-column narrative + chart, three-line table + "so what" callout, timeline) so consecutive slides never look stamped from one rigid 3-card mold.
+- **Action titles and MECE structure:** Write slide and section headings as concrete conclusions backed by numbers (*"Perbaikan struktur dasar bisa diselesaikan tim internal dalam 2 minggu"* rather than *"Rencana Implementasi"*). Keep category splits mutually exclusive and collectively exhaustive.
+- **Word proposal and quotation toolkit:** Build client proposals modularly from Header Block (`PREPARED FOR [CLIENT]`), Executive Summary + Plain-Terms Callout, Current State (`Area | Status` in full sentences), Outcome-Based Objectives, Dependency-Aware Approach, Phase and Pricing Table (ending in a bold right-aligned total with explicit `Note:` lines for scope caveats), Terms and Assumptions, and the Canonical Contact Block (§4.1).

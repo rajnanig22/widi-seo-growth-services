@@ -16,15 +16,15 @@ I came across a clear example of that second, harder problem on Reddit. A small 
 
 <figure>
 <svg viewBox="0 0 600 190" xmlns="http://www.w3.org/2000/svg">
-  <text x="0" y="20" font-family="ui-monospace, monospace" font-size="11" fill="#6B6B6B">share of donations raised, by page type</text>
-  <text x="0" y="60" font-family="Georgia, serif" font-size="13" fill="#111111">Peer-to-peer pages</text>
-  <rect x="0" y="70" width="392" height="22" rx="4" fill="#F2F2F2"/>
-  <rect x="0" y="70" width="341" height="22" rx="4" fill="#111111"/>
-  <text x="349" y="86" font-family="ui-monospace, monospace" font-size="12" fill="#111111">87%</text>
-  <text x="0" y="130" font-family="Georgia, serif" font-size="13" fill="#111111">General campaign page</text>
-  <rect x="0" y="140" width="392" height="22" rx="4" fill="#F2F2F2"/>
-  <rect x="0" y="140" width="51" height="22" rx="4" fill="#111111"/>
-  <text x="59" y="156" font-family="ui-monospace, monospace" font-size="12" fill="#111111">13%</text>
+  <text x="0" y="20" font-family="ui-monospace, monospace" font-size="11" fill="#6B665E">share of donations raised, by page type</text>
+  <text x="0" y="60" font-family="Georgia, serif" font-size="13" fill="#1C1B18">Peer-to-peer pages</text>
+  <rect x="0" y="70" width="392" height="22" rx="4" fill="#F2EFE9"/>
+  <rect x="0" y="70" width="341" height="22" rx="4" fill="#A64B2A"/>
+  <text x="349" y="86" font-family="ui-monospace, monospace" font-size="12" font-weight="600" fill="#A64B2A">87%</text>
+  <text x="0" y="130" font-family="Georgia, serif" font-size="13" fill="#1C1B18">General campaign page</text>
+  <rect x="0" y="140" width="392" height="22" rx="4" fill="#F2EFE9"/>
+  <rect x="0" y="140" width="51" height="22" rx="4" fill="#1C1B18"/>
+  <text x="59" y="156" font-family="ui-monospace, monospace" font-size="12" fill="#1C1B18">13%</text>
 </svg>
 <figcaption>Where peer-to-peer donations actually come from, per <a href="https://www.causevox.com/blog/peer-to-peer-fundraising/">CauseVox's fundraising data</a>.</figcaption>
 </figure>
