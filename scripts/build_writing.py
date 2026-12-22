@@ -86,7 +86,7 @@ HEAD_COMMON = """<!DOCTYPE html>
 </script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#FAF8F5">
+<meta name="theme-color" content="#111111">
 <meta name="robots" content="index, follow">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -460,170 +460,37 @@ ARTICLE_TEMPLATE = HEAD_COMMON + """
   @media (max-width: 760px) { .art-hero:not(.no-cover) .meta a.meta-lang { color: var(--ink); } }
   .art-hero.no-cover .meta a.meta-lang { color: var(--ink); }
   .art-side .side-en a { color: var(--ink); font-weight: 500; text-decoration: underline; text-underline-offset: 3px; }
-
-  /* Editorial Field Notebook v2 (Dec 2026, BRAND_GUIDE.md): Warm Paper #FAF8F5, Charcoal Ink #1C1B18,
-     5% Bata Terracotta #A64B2A accent, and open editorial colophon wg. */
-  :root {
-    --bg: #FAF8F5;
-    --paper: #FAF8F5;
-    --paper-soft: #F2EFE9;
-    --ink: #1C1B18;
-    --ink-soft: #6B665E;
-    --accent: #A64B2A;
-    --accent-soft: #F5EBE6;
-    --rule: #E4DFD7;
-    --forest: #1C1B18;
-    --mint: #B8B2A8;
+  /* Cover caption directly beneath the hero photo (Aeon-style documentary credit line) */
+  .cover-caption { font-family: var(--sans); font-size: 12.5px; line-height: 1.45; color: var(--ink-soft); text-align: right; margin: 10px 0 0; }
+  @media (max-width: 760px) {
+    .cover-caption { text-align: left; font-size: 12px; margin: -22px 0 24px; }
   }
-  body { background: var(--bg); color: var(--ink); }
-  a { color: var(--ink); }
-  nav.top .nav-links a:hover, nav.top .nav-home:hover, nav.top .nav-h1 a:hover { color: var(--ink); }
-  nav.top .nav-links a:hover, nav.top .nav-links a[aria-current] { color: var(--ink); border-bottom-color: var(--accent); }
-  nav.top .nav-social { border-left-color: var(--rule); }
-  nav.top .nav-social a { color: var(--ink); }
-  nav.top .wg, .sitefoot .wg {
-    display: inline-flex !important;
-    align-items: baseline !important;
-    justify-content: flex-start !important;
-    width: auto !important;
-    height: auto !important;
-    background: transparent !important;
-    color: var(--ink) !important;
-    border-radius: 0 !important;
-    padding: 0 !important;
-    font-family: var(--serif) !important;
-    font-weight: 600 !important;
-    font-size: 22px !important;
-    letter-spacing: -0.02em !important;
-    line-height: 1 !important;
+  /* Author bio at top-left of .art-side on wide screens (like Aeon), dropping cleanly to bottom on smaller screens */
+  .side-bio { font-family: var(--sans); font-size: 14.5px; line-height: 1.6; color: var(--ink-soft); margin: 0 0 24px !important; padding-bottom: 22px; border-bottom: 1px solid var(--rule); }
+  .side-bio strong { font-weight: 600; color: var(--ink); }
+  .side-bio a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
+  @media (min-width: 1100px) {
+    .art-body > .author-line { display: none; }
   }
-  nav.top .wg::after, .sitefoot .wg::after {
-    content: ".";
-    color: var(--accent);
+  @media (max-width: 1099px) {
+    .side-bio { display: none; }
   }
-  .sitefoot .wg { font-size: 20px !important; }
-  @media (min-width: 1001px) {
-    nav.top .wg { font-size: 26px !important; width: auto !important; height: auto !important; border-radius: 0 !important; }
+  /* TL;DR in the left margin on wide screens (keeping its exact heading), and right above
+     paragraph 1 on smaller screens so the opening narrative sentence keeps its drop cap */
+  .side-tldr { font-family: var(--sans); font-size: 14px; line-height: 1.58; color: var(--ink-soft); margin-bottom: 24px; padding-bottom: 22px; border-bottom: 1px solid var(--rule); }
+  .side-tldr p { font-family: var(--sans) !important; font-size: 14px !important; line-height: 1.5 !important; color: var(--ink) !important; margin: 0 0 10px !important; }
+  .side-tldr strong { font-weight: 600; color: var(--ink); }
+  .side-tldr ul { margin: 0; padding-left: 1.15em; }
+  .side-tldr li { font-family: var(--sans) !important; font-size: 13.5px !important; line-height: 1.56 !important; color: var(--ink-soft) !important; margin: 0 0 8px !important; }
+  .side-tldr li:last-child { margin-bottom: 0 !important; }
+  @media (max-width: 1099px) {
+    .art-body:has(.side-tldr) > .art-side { display: contents; }
+    .art-body:has(.side-tldr) .side-tldr { order: -1; margin: 0 0 28px; padding: 0 0 22px; border-bottom: 1px solid var(--rule); }
+    .art-body:has(.side-tldr) .side-meta { order: 10; margin-top: 48px; padding-top: 28px; border-top: 1px solid var(--rule); color: var(--ink-soft); }
   }
-  @media (max-width: 420px) {
-    nav.top .wg { font-size: 18px !important; width: auto !important; height: auto !important; }
-  }
-  @media (min-width: 761px) {
-    body:has(.art-hero:not(.no-cover)) nav.top .wg, body:has(.feat) nav.top .wg {
-      background: transparent !important;
-      color: #FFFFFF !important;
-    }
-    body:has(.art-hero:not(.no-cover)) nav.top .wg::after, body:has(.feat) nav.top .wg::after {
-      color: #E58B6B !important;
-    }
-  }
-  /* Prose, drop caps, pull quotes & links: 95% charcoal ink, 5% terracotta rule/underline */
-  article > p:not(.pull), article > ul > li, article > ol > li, article > blockquote p,
-  main.content > p, main.content > ul > li, main.content > ol > li, main.content > .intro > p,
-  article p, article li {
-    color: var(--ink);
-  }
-  article a, main.content a, .about-text a {
-    color: var(--ink);
-    text-decoration: underline;
-    text-decoration-color: var(--accent);
-    text-decoration-thickness: 1.5px;
-    text-underline-offset: 3px;
-    background: none;
-  }
-  article a:hover, main.content a:hover, .about-text a:hover {
-    color: var(--accent);
-    background: var(--accent-soft);
-    text-decoration-thickness: 2px;
-  }
-  article > p:first-child:not(:has(> strong:only-child))::first-letter {
-    color: var(--ink) !important;
-  }
-  article p.pull {
-    color: var(--ink) !important;
-    border-left: 2.5px solid var(--accent);
-    padding-left: 20px !important;
-  }
-  article blockquote, blockquote {
-    border-left: 2px solid var(--accent) !important;
-    color: var(--ink-soft);
-  }
-  /* Cards, buttons, author stamp & footer on warm paper */
-  .w-card .thumb, .article-card .thumb, .case-card .thumb {
-    background-color: var(--paper-soft);
-  }
-  .w-card .tag, .article-card .tag, .case-card .tag, .eyebrow {
-    color: var(--accent);
-  }
-  .art-hero:not(.no-cover) .eyebrow {
-    color: #FFFFFF !important;
-  }
-  @media (hover: hover) {
-    html .w-card:hover h3, html .r-card:hover h3, html .article-card:hover h2, html .case-card:hover h2, html .card:hover h2 {
-      color: var(--ink-soft);
-    }
-  }
-  .seo-strip:hover .seo-go, .all-essays:hover, .home-notes li a:hover span:first-child {
-    color: var(--accent);
-    text-decoration-color: var(--accent);
-  }
-  .btn-primary, .to-top, .feed-url button {
-    background: var(--ink) !important;
-    border-color: var(--ink) !important;
-    color: #FAF8F5 !important;
-  }
-  .btn-primary:hover, .feed-url button:hover {
-    background: #000000 !important;
-    color: #FFFFFF !important;
-  }
-  .cta-box {
-    background: var(--paper-soft) !important;
-    border: 1px solid var(--rule);
-  }
-  .author-box .avatar {
-    background: var(--paper) !important;
-    color: var(--ink) !important;
-    border: 1px solid #CFC9BE !important;
-    border-radius: 2px !important;
-    letter-spacing: -0.02em;
-  }
-  .author-box .avatar::after {
-    content: ".";
-    color: var(--accent);
-  }
-  .author-box .author-link {
-    color: var(--ink) !important;
-    background: var(--paper-soft) !important;
-  }
-  .author-box .author-link:hover {
-    color: var(--accent) !important;
-  }
-  footer.sitefoot {
-    background: var(--paper-soft) !important;
-    color: var(--ink-soft) !important;
-    border-top: 1px solid var(--rule) !important;
-  }
-  .sitefoot .sf-h, .sitefoot .sf-mark, .sitefoot .sf-news-text {
-    color: var(--ink) !important;
-  }
-  .sitefoot .sf-col a { color: var(--ink-soft) !important; }
-  .sitefoot .sf-col a:hover { color: var(--ink) !important; text-decoration-color: var(--accent) !important; }
-  .sitefoot .sf-end { border-top-color: var(--rule) !important; }
-  .sitefoot .sf-form input[type="email"] {
-    background: var(--paper) !important;
-    border-color: #CFC9BE !important;
-    color: var(--ink) !important;
-  }
-  .sitefoot .sf-form input[type="email"]:focus {
-    outline-color: var(--accent) !important;
-    border-color: var(--accent) !important;
-  }
-  .sitefoot .sf-form button {
-    background: var(--ink) !important;
-    color: #FAF8F5 !important;
-  }
-  .sitefoot .sf-form button:hover { background: #000000 !important; }
-  .sitefoot .sf-news-note { color: var(--ink-soft) !important; }
+  /* Aeon-style Small Caps section transitions (replacing mid-essay <hr> dividers while keeping endnote <hr>) */
+  article p.sec-open { margin-top: 2.4em !important; }
+  article p.sec-open .lead-in { text-transform: uppercase; font-size: 0.80em; letter-spacing: 0.085em; font-weight: 600; color: var(--ink); }
 </style>
 </head>
 <body>
@@ -637,7 +504,7 @@ ARTICLE_TEMPLATE = HEAD_COMMON + """
 %%SUBTITLE_BLOCK%%      <p class="meta"><span>Widi Ginanjar</span> &middot; <span>%%DATE_DISPLAY%%</span> &middot; <span>%%READ_TIME%%</span>%%LANG_META%%</p>
     </div>
 %%COVER_BLOCK%%  </header>
-
+%%COVER_CAPTION_BLOCK%%
   <div class="art-body">
   <aside class="art-side" aria-label="%%SIDE_ARIA%%">
 %%SIDE_EXTRA%%  </aside>
@@ -695,7 +562,7 @@ INDEX_TEMPLATE = HEAD_COMMON + """
 <meta property="og:title" content="Esai dan Catatan Lapangan | Widi Ginanjar">
 <meta property="og:description" content="Esai pribadi dan catatan lapangan, dalam Bahasa Indonesia.">
 <meta property="og:url" content="%%SITE_URL%%/writing/">
-<meta property="og:image" content="%%SITE_URL%%/og-home.jpg?v=3">
+<meta property="og:image" content="%%SITE_URL%%/og-home.jpg?v=2">
 <meta property="og:locale" content="id_ID">
 <meta property="og:site_name" content="Widi Ginanjar">
 <meta name="twitter:card" content="summary_large_image">
@@ -917,170 +784,6 @@ INDEX_TEMPLATE = HEAD_COMMON + """
     article > h2, main.content > h2 { font-size: 21px; }
     article > h3, main.content > h3 { font-size: 18px; }
   }
-
-  /* Editorial Field Notebook v2 (Dec 2026, BRAND_GUIDE.md): Warm Paper #FAF8F5, Charcoal Ink #1C1B18,
-     5% Bata Terracotta #A64B2A accent, and open editorial colophon wg. */
-  :root {
-    --bg: #FAF8F5;
-    --paper: #FAF8F5;
-    --paper-soft: #F2EFE9;
-    --ink: #1C1B18;
-    --ink-soft: #6B665E;
-    --accent: #A64B2A;
-    --accent-soft: #F5EBE6;
-    --rule: #E4DFD7;
-    --forest: #1C1B18;
-    --mint: #B8B2A8;
-  }
-  body { background: var(--bg); color: var(--ink); }
-  a { color: var(--ink); }
-  nav.top .nav-links a:hover, nav.top .nav-home:hover, nav.top .nav-h1 a:hover { color: var(--ink); }
-  nav.top .nav-links a:hover, nav.top .nav-links a[aria-current] { color: var(--ink); border-bottom-color: var(--accent); }
-  nav.top .nav-social { border-left-color: var(--rule); }
-  nav.top .nav-social a { color: var(--ink); }
-  nav.top .wg, .sitefoot .wg {
-    display: inline-flex !important;
-    align-items: baseline !important;
-    justify-content: flex-start !important;
-    width: auto !important;
-    height: auto !important;
-    background: transparent !important;
-    color: var(--ink) !important;
-    border-radius: 0 !important;
-    padding: 0 !important;
-    font-family: var(--serif) !important;
-    font-weight: 600 !important;
-    font-size: 22px !important;
-    letter-spacing: -0.02em !important;
-    line-height: 1 !important;
-  }
-  nav.top .wg::after, .sitefoot .wg::after {
-    content: ".";
-    color: var(--accent);
-  }
-  .sitefoot .wg { font-size: 20px !important; }
-  @media (min-width: 1001px) {
-    nav.top .wg { font-size: 26px !important; width: auto !important; height: auto !important; border-radius: 0 !important; }
-  }
-  @media (max-width: 420px) {
-    nav.top .wg { font-size: 18px !important; width: auto !important; height: auto !important; }
-  }
-  @media (min-width: 761px) {
-    body:has(.art-hero:not(.no-cover)) nav.top .wg, body:has(.feat) nav.top .wg {
-      background: transparent !important;
-      color: #FFFFFF !important;
-    }
-    body:has(.art-hero:not(.no-cover)) nav.top .wg::after, body:has(.feat) nav.top .wg::after {
-      color: #E58B6B !important;
-    }
-  }
-  /* Prose, drop caps, pull quotes & links: 95% charcoal ink, 5% terracotta rule/underline */
-  article > p:not(.pull), article > ul > li, article > ol > li, article > blockquote p,
-  main.content > p, main.content > ul > li, main.content > ol > li, main.content > .intro > p,
-  article p, article li {
-    color: var(--ink);
-  }
-  article a, main.content a, .about-text a {
-    color: var(--ink);
-    text-decoration: underline;
-    text-decoration-color: var(--accent);
-    text-decoration-thickness: 1.5px;
-    text-underline-offset: 3px;
-    background: none;
-  }
-  article a:hover, main.content a:hover, .about-text a:hover {
-    color: var(--accent);
-    background: var(--accent-soft);
-    text-decoration-thickness: 2px;
-  }
-  article > p:first-child:not(:has(> strong:only-child))::first-letter {
-    color: var(--ink) !important;
-  }
-  article p.pull {
-    color: var(--ink) !important;
-    border-left: 2.5px solid var(--accent);
-    padding-left: 20px !important;
-  }
-  article blockquote, blockquote {
-    border-left: 2px solid var(--accent) !important;
-    color: var(--ink-soft);
-  }
-  /* Cards, buttons, author stamp & footer on warm paper */
-  .w-card .thumb, .article-card .thumb, .case-card .thumb {
-    background-color: var(--paper-soft);
-  }
-  .w-card .tag, .article-card .tag, .case-card .tag, .eyebrow {
-    color: var(--accent);
-  }
-  .art-hero:not(.no-cover) .eyebrow {
-    color: #FFFFFF !important;
-  }
-  @media (hover: hover) {
-    html .w-card:hover h3, html .r-card:hover h3, html .article-card:hover h2, html .case-card:hover h2, html .card:hover h2 {
-      color: var(--ink-soft);
-    }
-  }
-  .seo-strip:hover .seo-go, .all-essays:hover, .home-notes li a:hover span:first-child {
-    color: var(--accent);
-    text-decoration-color: var(--accent);
-  }
-  .btn-primary, .to-top, .feed-url button {
-    background: var(--ink) !important;
-    border-color: var(--ink) !important;
-    color: #FAF8F5 !important;
-  }
-  .btn-primary:hover, .feed-url button:hover {
-    background: #000000 !important;
-    color: #FFFFFF !important;
-  }
-  .cta-box {
-    background: var(--paper-soft) !important;
-    border: 1px solid var(--rule);
-  }
-  .author-box .avatar {
-    background: var(--paper) !important;
-    color: var(--ink) !important;
-    border: 1px solid #CFC9BE !important;
-    border-radius: 2px !important;
-    letter-spacing: -0.02em;
-  }
-  .author-box .avatar::after {
-    content: ".";
-    color: var(--accent);
-  }
-  .author-box .author-link {
-    color: var(--ink) !important;
-    background: var(--paper-soft) !important;
-  }
-  .author-box .author-link:hover {
-    color: var(--accent) !important;
-  }
-  footer.sitefoot {
-    background: var(--paper-soft) !important;
-    color: var(--ink-soft) !important;
-    border-top: 1px solid var(--rule) !important;
-  }
-  .sitefoot .sf-h, .sitefoot .sf-mark, .sitefoot .sf-news-text {
-    color: var(--ink) !important;
-  }
-  .sitefoot .sf-col a { color: var(--ink-soft) !important; }
-  .sitefoot .sf-col a:hover { color: var(--ink) !important; text-decoration-color: var(--accent) !important; }
-  .sitefoot .sf-end { border-top-color: var(--rule) !important; }
-  .sitefoot .sf-form input[type="email"] {
-    background: var(--paper) !important;
-    border-color: #CFC9BE !important;
-    color: var(--ink) !important;
-  }
-  .sitefoot .sf-form input[type="email"]:focus {
-    outline-color: var(--accent) !important;
-    border-color: var(--accent) !important;
-  }
-  .sitefoot .sf-form button {
-    background: var(--ink) !important;
-    color: #FAF8F5 !important;
-  }
-  .sitefoot .sf-form button:hover { background: #000000 !important; }
-  .sitefoot .sf-news-note { color: var(--ink-soft) !important; }
 </style>
 </head>
 <body>
@@ -1157,6 +860,43 @@ CARD_TEMPLATE = """    <a class="article-card" href="/writing/%%SLUG%%.html" dat
 
 
 PULL_RE = re.compile(r"^::: +(.+?)\s*$\n?", re.MULTILINE)
+TLDR_RE = re.compile(
+    r"^\s*((?:\*\*TL;DR\*\*|TL;DR)[^\n]*)\n+\s*((?:[-*] +.+?(?:\n|$))+)\s*",
+    re.MULTILINE,
+)
+
+
+def extract_leading_tldr(raw_body):
+    """If an essay starts with a TL;DR heading and bullet list, lift it out verbatim
+    for the side column so the opening narrative paragraph gets the drop cap."""
+    m = TLDR_RE.match(raw_body)
+    if not m:
+        return "", raw_body
+    tldr_md = m.group(1).strip() + "\n\n" + m.group(2).strip()
+    rest_body = raw_body[m.end():].lstrip()
+    return tldr_md, rest_body
+
+
+def render_tldr_side_html(tldr_md):
+    if not tldr_md:
+        return ""
+    inner = markdown.markdown(tldr_md, extensions=["extra", "sane_lists"]).strip()
+    indented = "\n".join("      " + line if line else line for line in inner.splitlines())
+    return f'    <div class="side-tldr">\n{indented}\n    </div>\n'
+
+
+def convert_mid_essay_hrs_to_smallcaps(html_str):
+    """Replaces mid-story <hr /> dividers (those followed by a narrative <p> rather than
+    an <h2>/<h3> Sources/Notes heading) with vertical breathing room and 3 small-caps lead-in words."""
+    def repl(m):
+        p_inner = m.group(1)
+        # Match first 3 plain words (or 2 if short sentence) before any HTML tag
+        wm = re.match(r"^(\s*)([^<>\s]+(?:\s+[^<>\s]+){1,2})(.*)$", p_inner, re.S)
+        if not wm:
+            return f'<p class="sec-open">{p_inner}</p>'
+        return f'<p class="sec-open">{wm.group(1)}<span class="lead-in">{wm.group(2)}</span>{wm.group(3)}</p>'
+
+    return re.sub(r"<hr\s*/?>\s*<p>(?!<strong>TL;DR)(.*?)</p>", repl, html_str, flags=re.S)
 
 
 def pull_html(match):
@@ -1186,8 +926,10 @@ def load_posts(folder=POSTS_DIR):
         raw_body = match.group(2)
         # Pull quotes: a line starting with "::: " repeats a sentence from the essay as a large quote (Aeon style).
         # Counts, reading time and the RSS feed use the body without them, so the text is not doubled.
+        tldr_md, article_raw_body = extract_leading_tldr(raw_body)
+        front["tldr_md"] = tldr_md
         front["body_md"] = PULL_RE.sub("", raw_body)
-        front["body_md_article"] = PULL_RE.sub(pull_html, raw_body)
+        front["body_md_article"] = PULL_RE.sub(pull_html, article_raw_body)
         front["slug"] = front.get("slug") or os.path.splitext(os.path.basename(path))[0]
         posts.append(front)
     posts.sort(key=sort_date, reverse=True)
@@ -1341,7 +1083,7 @@ def build_article(post, en_by_slug=None):
     en_slug = str(post.get("en_slug") or "").strip()
     has_en = bool(en_slug and en_by_slug and en_slug in en_by_slug)
 
-    body_html = markdown.markdown(post["body_md_article"], extensions=["extra", "sane_lists"])
+    body_html = convert_mid_essay_hrs_to_smallcaps(markdown.markdown(post["body_md_article"], extensions=["extra", "sane_lists"]))
     # Indent the generated body so the page source stays readable.
     body_html = "\n".join("    " + line if line else line for line in body_html.splitlines())
 
@@ -1359,9 +1101,12 @@ def build_article(post, en_by_slug=None):
     elif image:
         og_image = f"{SITE_URL}/writing/{image}"
     else:
-        og_image = f"{SITE_URL}/og-home.jpg?v=3"
+        og_image = f"{SITE_URL}/og-home.jpg?v=2"
     cover_src = og_image[len(SITE_URL):] if image else ""
-    cover_block = f'    <img class="cover" src="{cover_src}" alt="" width="1200" height="630">\n' if cover_src else ""
+    cap_raw = str(post.get("image_caption") or "").strip()
+    cover_alt = html.escape(cap_raw or title_raw, quote=True)
+    cover_block = f'    <img class="cover" src="{cover_src}" alt="{cover_alt}" width="1200" height="630">\n' if cover_src else ""
+    cover_caption_block = f'  <p class="cover-caption">{html.escape(cap_raw)}</p>\n' if (cover_src and cap_raw) else ""
 
     post["_date_display"] = format_date(date)
     if post.get("republished"):
@@ -1377,6 +1122,10 @@ def build_article(post, en_by_slug=None):
     # Side column, Aeon-like: the English summary as an open paragraph (it plays
     # the part of Aeon's author bio), then plain lines, then the tag as a topic link.
     # Each line shows only when the essay has the data.
+    side_bio_id = ('    <p class="side-bio"><strong>Widi Ginanjar</strong> bekerja di community programs dan applied research, '
+                   'terutama isu sustainability, kini bersama Bamboo Village Trust. Di luar itu, ia menulis esai pribadi dan catatan data publik. '
+                   '<a href="/about.html">Tentang saya <span aria-hidden="true">&rarr;</span></a></p>\n')
+    tldr_side = render_tldr_side_html(post.get("tldr_md", ""))
     side_extra = ""
     en = str(post.get("description_en") or "").strip()
     en_href = f"/writing/en/{html.escape(en_slug, quote=True)}.html" if has_en else ""
@@ -1400,12 +1149,13 @@ def build_article(post, en_by_slug=None):
     tag = str(post.get("tag", "tulisan"))
     topic_slug = re.sub(r"[^a-z0-9]+", "-", tag.lower()).strip("-")
     side_extra += f'    <p class="side-topic"><a href="/writing/#{topic_slug}">{html.escape(tag_en(tag, plural=True))}</a></p>\n'
+    side_extra = side_bio_id + tldr_side + '    <div class="side-meta">\n' + side_extra + '    </div>\n'
 
     lang_meta = (f' &middot; <span><a class="meta-lang" href="{en_href}" lang="en">Read in English &rarr;</a></span>'
                  if has_en else "")
     reply_subject = urllib.parse.quote("Tentang esai: " + title_raw)
-    author_line = ('Widi Ginanjar bekerja di community programs dan applied research, terutama isu sustainability. '
-                   'Kini ia bekerja part-time di Bamboo Village Trust. '
+    author_line = ('<strong>Widi Ginanjar</strong> bekerja di community programs dan applied research, terutama isu sustainability, '
+                   'kini bersama Bamboo Village Trust. Di luar itu, ia menulis esai pribadi dan catatan data publik. '
                    '<a href="/about.html">Tentang saya <span aria-hidden="true">&rarr;</span></a>')
     reply_line = (f'Punya cerita serupa, atau pendapat lain? Kirim lewat '
                   f'<a href="mailto:hello@widiginanjar.com?subject={reply_subject}" '
@@ -1455,6 +1205,7 @@ def build_article(post, en_by_slug=None):
         "NAV": NAV,
         "FOOTER": FOOTER,
         "COVER_BLOCK": cover_block,
+        "COVER_CAPTION_BLOCK": cover_caption_block,
         "HERO_CLASS": "" if cover_block else " no-cover",
         "RELATED": related_html(post),
     })
@@ -1475,7 +1226,7 @@ def build_en_article(post, id_by_slug, en_by_id_slug):
     canonical = f"{SITE_URL}/writing/en/{slug}.html"
     date = str(post.get("date", ""))[:10]
 
-    body_html = markdown.markdown(post["body_md_article"], extensions=["extra", "sane_lists"])
+    body_html = convert_mid_essay_hrs_to_smallcaps(markdown.markdown(post["body_md_article"], extensions=["extra", "sane_lists"]))
     body_html = "\n".join("    " + line if line else line for line in body_html.splitlines())
 
     note = post.get("note")
@@ -1492,9 +1243,12 @@ def build_en_article(post, id_by_slug, en_by_id_slug):
     elif image:
         og_image = f"{SITE_URL}/writing/{image}"
     else:
-        og_image = f"{SITE_URL}/og-home.jpg?v=3"
+        og_image = f"{SITE_URL}/og-home.jpg?v=2"
     cover_src = og_image[len(SITE_URL):] if image else ""
-    cover_block = f'    <img class="cover" src="{cover_src}" alt="" width="1200" height="630">\n' if cover_src else ""
+    cap_raw = str(post.get("image_caption") or "").strip()
+    cover_alt = html.escape(cap_raw or title_raw, quote=True)
+    cover_block = f'    <img class="cover" src="{cover_src}" alt="{cover_alt}" width="1200" height="630">\n' if cover_src else ""
+    cover_caption_block = f'  <p class="cover-caption">{html.escape(cap_raw)}</p>\n' if (cover_src and cap_raw) else ""
 
     date_display = format_date_en(date)
     if post.get("republished"):
@@ -1502,6 +1256,10 @@ def build_en_article(post, id_by_slug, en_by_id_slug):
     read_time = reading_time_en(post["body_md"])
     word_count = "{:,}".format(len(re.findall(r"\w+", post["body_md"])))
 
+    side_bio_en = ('    <p class="side-bio"><strong>Widi Ginanjar</strong> works on community programs and applied research, '
+                   'mostly on sustainability, currently with Bamboo Village Trust. Alongside that work, he writes personal essays and public-data notes. '
+                   '<a href="/about.html">About <span aria-hidden="true">&rarr;</span></a></p>\n')
+    tldr_side = render_tldr_side_html(post.get("tldr_md", ""))
     side_extra = ""
     if id_post:
         id_href = f"/writing/{html.escape(id_slug, quote=True)}.html"
@@ -1520,12 +1278,13 @@ def build_en_article(post, id_by_slug, en_by_id_slug):
     tag = str(post.get("tag", "tulisan"))
     topic_slug = re.sub(r"[^a-z0-9]+", "-", tag.lower()).strip("-")
     side_extra += f'    <p class="side-topic"><a href="/writing/#{topic_slug}">{html.escape(tag_en(tag, plural=True))}</a></p>\n'
+    side_extra = side_bio_en + tldr_side + '    <div class="side-meta">\n' + side_extra + '    </div>\n'
 
     lang_meta = (f' &middot; <span><a class="meta-lang" href="/writing/{html.escape(id_slug, quote=True)}.html" '
                  f'lang="id">Baca dalam Bahasa Indonesia &rarr;</a></span>' if id_post else "")
     reply_subject = urllib.parse.quote("On essay: " + title_raw)
-    author_line = ('Widi Ginanjar works on community programs and applied research, mostly on sustainability. '
-                   'He currently works part-time at Bamboo Village Trust. '
+    author_line = ('<strong>Widi Ginanjar</strong> works on community programs and applied research, mostly on sustainability, '
+                   'currently with Bamboo Village Trust. Alongside that work, he writes personal essays and public-data notes. '
                    '<a href="/about.html">About <span aria-hidden="true">&rarr;</span></a>')
     reply_line = (f'Have a similar story, or a different take? Send a note by '
                   f'<a href="mailto:hello@widiginanjar.com?subject={reply_subject}" '
@@ -1573,6 +1332,7 @@ def build_en_article(post, id_by_slug, en_by_id_slug):
         "NAV": NAV,
         "FOOTER": FOOTER,
         "COVER_BLOCK": cover_block,
+        "COVER_CAPTION_BLOCK": cover_caption_block,
         "HERO_CLASS": "" if cover_block else " no-cover",
         "RELATED": related_en_html(post, en_by_id_slug),
     })

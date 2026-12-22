@@ -10,6 +10,7 @@ image: img/puluhan-penelitian-cover.jpg
 question: "Apa yang ikut hilang ketika diskusi panjang diringkas menjadi beberapa butir rumusan?"
 title_en: "Dozens of Studies, and a Story About Water"
 description_en: "A local bamboo has been studied dozens of times, yet no industry has taken it up. From another island, the story was about water and landslides."
+image_caption: "Rumpun bambu tabah dengan pelepah buluh di Bali. Foto: Widi Ginanjar."
 ---
 
 Kalimat itu disebut di awal acara: **satu jenis bambu lokal sudah diteliti puluhan kali.** Saya mengetiknya di catatan di laptop.

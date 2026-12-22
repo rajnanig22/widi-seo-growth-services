@@ -12,6 +12,7 @@ sources:
   - title: "What are the UN Sustainable Development Goals and why do they matter?"
     url: "https://www.weforum.org/stories/2019/09/un-sustainable-development-goals/"
     publisher: "World Economic Forum (reporting on an Ipsos survey of ~20,000 people across 28 countries)"
+image_caption: "Aerial view of a road winding through dense forest canopy. Photo via Unsplash."
 ---
 
 **Quick test**: can you explain what "carbon offset" actually means, in one sentence, without looking it up? I couldn't, not until last year, and by then I'd worked close to the sustainability sector for years, where the word came up constantly.
@@ -22,15 +23,15 @@ Turns out, most people don't. **Only 11 percent of the public can correctly expl
 
 <figure>
 <svg viewBox="0 0 600 190" xmlns="http://www.w3.org/2000/svg">
-  <text x="0" y="20" font-family="ui-monospace, monospace" font-size="11" fill="#6B665E"> share of the public who correctly understand the term</text>
-  <text x="0" y="60" font-family="Georgia, serif" font-size="13" fill="#1C1B18">"Net-zero"</text>
-  <rect x="0" y="70" width="392" height="22" rx="4" fill="#F2EFE9"/>
-  <rect x="0" y="70" width="231" height="22" rx="4" fill="#1C1B18"/>
-  <text x="239" y="86" font-family="ui-monospace, monospace" font-size="12" fill="#1C1B18">59%</text>
-  <text x="0" y="130" font-family="Georgia, serif" font-size="13" fill="#1C1B18">"Carbon offset"</text>
-  <rect x="0" y="140" width="392" height="22" rx="4" fill="#F2EFE9"/>
-  <rect x="0" y="140" width="43" height="22" rx="4" fill="#A64B2A"/>
-  <text x="51" y="156" font-family="ui-monospace, monospace" font-size="12" font-weight="600" fill="#A64B2A">11%</text>
+  <text x="0" y="20" font-family="ui-monospace, monospace" font-size="11" fill="#6B6B6B"> share of the public who correctly understand the term</text>
+  <text x="0" y="60" font-family="Georgia, serif" font-size="13" fill="#111111">"Net-zero"</text>
+  <rect x="0" y="70" width="392" height="22" rx="4" fill="#F2F2F2"/>
+  <rect x="0" y="70" width="231" height="22" rx="4" fill="#111111"/>
+  <text x="239" y="86" font-family="ui-monospace, monospace" font-size="12" fill="#111111">59%</text>
+  <text x="0" y="130" font-family="Georgia, serif" font-size="13" fill="#111111">"Carbon offset"</text>
+  <rect x="0" y="140" width="392" height="22" rx="4" fill="#F2F2F2"/>
+  <rect x="0" y="140" width="43" height="22" rx="4" fill="#111111"/>
+  <text x="51" y="156" font-family="ui-monospace, monospace" font-size="12" fill="#111111">11%</text>
 </svg>
 <figcaption>Two of the most repeated words in sustainability communication, from a UK survey of 1,000 adults conducted by Trajectory and Fleet Street, via <a href="https://sustainablebrands.com/read/report-sustainability-language-barrier-business-consumers">Sustainable Brands</a>.</figcaption>
 </figure>
@@ -43,15 +44,15 @@ The SDGs show the same gap in a slightly different shape. Globally, [**74 percen
 
 <figure>
 <svg viewBox="0 0 600 190" xmlns="http://www.w3.org/2000/svg">
-  <text x="0" y="20" font-family="ui-monospace, monospace" font-size="11" fill="#6B665E">global public awareness of the SDGs</text>
-  <text x="0" y="60" font-family="Georgia, serif" font-size="13" fill="#1C1B18">Heard of the SDGs</text>
-  <rect x="0" y="70" width="392" height="22" rx="4" fill="#F2EFE9"/>
-  <rect x="0" y="70" width="290" height="22" rx="4" fill="#1C1B18"/>
-  <text x="298" y="86" font-family="ui-monospace, monospace" font-size="12" fill="#1C1B18">74%</text>
-  <text x="0" y="130" font-family="Georgia, serif" font-size="13" fill="#1C1B18">Familiar enough to explain them</text>
-  <rect x="0" y="140" width="392" height="22" rx="4" fill="#F2EFE9"/>
-  <rect x="0" y="140" width="102" height="22" rx="4" fill="#A64B2A"/>
-  <text x="110" y="156" font-family="ui-monospace, monospace" font-size="12" font-weight="600" fill="#A64B2A">26%</text>
+  <text x="0" y="20" font-family="ui-monospace, monospace" font-size="11" fill="#6B6B6B">global public awareness of the SDGs</text>
+  <text x="0" y="60" font-family="Georgia, serif" font-size="13" fill="#111111">Heard of the SDGs</text>
+  <rect x="0" y="70" width="392" height="22" rx="4" fill="#F2F2F2"/>
+  <rect x="0" y="70" width="290" height="22" rx="4" fill="#111111"/>
+  <text x="298" y="86" font-family="ui-monospace, monospace" font-size="12" fill="#111111">74%</text>
+  <text x="0" y="130" font-family="Georgia, serif" font-size="13" fill="#111111">Familiar enough to explain them</text>
+  <rect x="0" y="140" width="392" height="22" rx="4" fill="#F2F2F2"/>
+  <rect x="0" y="140" width="102" height="22" rx="4" fill="#111111"/>
+  <text x="110" y="156" font-family="ui-monospace, monospace" font-size="12" fill="#111111">26%</text>
 </svg>
 <figcaption>Hearing the term and understanding it are two different things, per an <a href="https://www.weforum.org/stories/2019/09/un-sustainable-development-goals/">Ipsos survey for the World Economic Forum</a>.</figcaption>
 </figure>

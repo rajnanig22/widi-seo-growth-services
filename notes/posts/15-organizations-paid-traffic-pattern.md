@@ -9,6 +9,7 @@ sources:
   - title: "Google Ad Grants"
     url: "https://www.google.com/grants/"
     publisher: "Google"
+image_caption: "Web traffic analytics dashboard. Photo via Unsplash."
 ---
 
 I got curious one evening and started checking traffic breakdowns for a handful of organizations, starting with the one I used to work for. Then I kept going. Fifteen organizations later, ranging from a 400-visit local foundation to Airbnb at 80 million, one pattern held almost everywhere: **direct and organic search dominate, paid search barely registers.**

@@ -9,6 +9,7 @@ date: 2026-12-04
 slug: thesis-ghostwriting-prices-indonesia
 id_slug: harga-joki-skripsi
 image: img/harga-joki-flyer.jpg
+image_caption: "Illustration of a campus thesis-writing flyer listing per-chapter prices."
 ---
 
 **TL;DR** (the short version)

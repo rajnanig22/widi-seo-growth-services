@@ -5,6 +5,7 @@ description: "Anyone can list what's broken on a page now. Here's what that leav
 tag: "practice notes"
 date: 2026-10-30
 slug: "what-am-i-actually-selling"
+image_caption: "Fresh produce arranged in crates at a street market stall. Photo via Unsplash."
 ---
 
 Paste a URL into an AI tool, get a list of what's broken. Ask for a meta description, get one in five seconds. Most of what used to make this work valuable is templated now. Here's what that leaves.

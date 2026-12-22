@@ -11,7 +11,7 @@
 </script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#FAF8F5">
+<meta name="theme-color" content="#111111">
 <meta name="robots" content="index, follow">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -412,6 +412,8 @@
     .art-body { padding-top: 8px; }
   }
   /* nav over the cover photo, the same as essays (computer only) */
+  .cover-caption { font-family: var(--sans); font-size: 12.5px; line-height: 1.45; color: var(--ink-soft); text-align: right; margin: 10px 0 0; }
+  @media (max-width: 760px) { .cover-caption { text-align: left; font-size: 12px; margin: -22px 0 24px; } }
   @media (min-width: 761px) {
     body:has(.art-hero:not(.no-cover)) .navwrap { position: absolute !important; top: 0; left: 0; right: 0; background: transparent !important; box-shadow: none !important; clip-path: none !important; z-index: 60; }
     body:has(.art-hero:not(.no-cover)) nav.top, body:has(.art-hero:not(.no-cover)) .subnav { background: transparent !important; box-shadow: none !important; border-bottom-color: rgba(255, 255, 255, 0.25) !important; }
@@ -435,170 +437,6 @@
   .r-card p { font-family: var(--sans); font-size: 16px; line-height: 1.5; color: var(--ink); margin: 0; }
   @media (max-width: 1000px) { .related-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); } .r-card:nth-child(3) { display: none; } }
   @media (max-width: 640px) { .related-cards { grid-template-columns: 1fr; gap: 36px; } .r-card:nth-child(3) { display: flex; } .r-card h3 { font-size: 22px; } }
-
-  /* Editorial Field Notebook v2 (Dec 2026, BRAND_GUIDE.md): Warm Paper #FAF8F5, Charcoal Ink #1C1B18,
-     5% Bata Terracotta #A64B2A accent, and open editorial colophon wg. */
-  :root {
-    --bg: #FAF8F5;
-    --paper: #FAF8F5;
-    --paper-soft: #F2EFE9;
-    --ink: #1C1B18;
-    --ink-soft: #6B665E;
-    --accent: #A64B2A;
-    --accent-soft: #F5EBE6;
-    --rule: #E4DFD7;
-    --forest: #1C1B18;
-    --mint: #B8B2A8;
-  }
-  body { background: var(--bg); color: var(--ink); }
-  a { color: var(--ink); }
-  nav.top .nav-links a:hover, nav.top .nav-home:hover, nav.top .nav-h1 a:hover { color: var(--ink); }
-  nav.top .nav-links a:hover, nav.top .nav-links a[aria-current] { color: var(--ink); border-bottom-color: var(--accent); }
-  nav.top .nav-social { border-left-color: var(--rule); }
-  nav.top .nav-social a { color: var(--ink); }
-  nav.top .wg, .sitefoot .wg {
-    display: inline-flex !important;
-    align-items: baseline !important;
-    justify-content: flex-start !important;
-    width: auto !important;
-    height: auto !important;
-    background: transparent !important;
-    color: var(--ink) !important;
-    border-radius: 0 !important;
-    padding: 0 !important;
-    font-family: var(--serif) !important;
-    font-weight: 600 !important;
-    font-size: 22px !important;
-    letter-spacing: -0.02em !important;
-    line-height: 1 !important;
-  }
-  nav.top .wg::after, .sitefoot .wg::after {
-    content: ".";
-    color: var(--accent);
-  }
-  .sitefoot .wg { font-size: 20px !important; }
-  @media (min-width: 1001px) {
-    nav.top .wg { font-size: 26px !important; width: auto !important; height: auto !important; border-radius: 0 !important; }
-  }
-  @media (max-width: 420px) {
-    nav.top .wg { font-size: 18px !important; width: auto !important; height: auto !important; }
-  }
-  @media (min-width: 761px) {
-    body:has(.art-hero:not(.no-cover)) nav.top .wg, body:has(.feat) nav.top .wg {
-      background: transparent !important;
-      color: #FFFFFF !important;
-    }
-    body:has(.art-hero:not(.no-cover)) nav.top .wg::after, body:has(.feat) nav.top .wg::after {
-      color: #E58B6B !important;
-    }
-  }
-  /* Prose, drop caps, pull quotes & links: 95% charcoal ink, 5% terracotta rule/underline */
-  article > p:not(.pull), article > ul > li, article > ol > li, article > blockquote p,
-  main.content > p, main.content > ul > li, main.content > ol > li, main.content > .intro > p,
-  article p, article li {
-    color: var(--ink);
-  }
-  article a, main.content a, .about-text a {
-    color: var(--ink);
-    text-decoration: underline;
-    text-decoration-color: var(--accent);
-    text-decoration-thickness: 1.5px;
-    text-underline-offset: 3px;
-    background: none;
-  }
-  article a:hover, main.content a:hover, .about-text a:hover {
-    color: var(--accent);
-    background: var(--accent-soft);
-    text-decoration-thickness: 2px;
-  }
-  article > p:first-child:not(:has(> strong:only-child))::first-letter {
-    color: var(--ink) !important;
-  }
-  article p.pull {
-    color: var(--ink) !important;
-    border-left: 2.5px solid var(--accent);
-    padding-left: 20px !important;
-  }
-  article blockquote, blockquote {
-    border-left: 2px solid var(--accent) !important;
-    color: var(--ink-soft);
-  }
-  /* Cards, buttons, author stamp & footer on warm paper */
-  .w-card .thumb, .article-card .thumb, .case-card .thumb {
-    background-color: var(--paper-soft);
-  }
-  .w-card .tag, .article-card .tag, .case-card .tag, .eyebrow {
-    color: var(--accent);
-  }
-  .art-hero:not(.no-cover) .eyebrow {
-    color: #FFFFFF !important;
-  }
-  @media (hover: hover) {
-    html .w-card:hover h3, html .r-card:hover h3, html .article-card:hover h2, html .case-card:hover h2, html .card:hover h2 {
-      color: var(--ink-soft);
-    }
-  }
-  .seo-strip:hover .seo-go, .all-essays:hover, .home-notes li a:hover span:first-child {
-    color: var(--accent);
-    text-decoration-color: var(--accent);
-  }
-  .btn-primary, .to-top, .feed-url button {
-    background: var(--ink) !important;
-    border-color: var(--ink) !important;
-    color: #FAF8F5 !important;
-  }
-  .btn-primary:hover, .feed-url button:hover {
-    background: #000000 !important;
-    color: #FFFFFF !important;
-  }
-  .cta-box {
-    background: var(--paper-soft) !important;
-    border: 1px solid var(--rule);
-  }
-  .author-box .avatar {
-    background: var(--paper) !important;
-    color: var(--ink) !important;
-    border: 1px solid #CFC9BE !important;
-    border-radius: 2px !important;
-    letter-spacing: -0.02em;
-  }
-  .author-box .avatar::after {
-    content: ".";
-    color: var(--accent);
-  }
-  .author-box .author-link {
-    color: var(--ink) !important;
-    background: var(--paper-soft) !important;
-  }
-  .author-box .author-link:hover {
-    color: var(--accent) !important;
-  }
-  footer.sitefoot {
-    background: var(--paper-soft) !important;
-    color: var(--ink-soft) !important;
-    border-top: 1px solid var(--rule) !important;
-  }
-  .sitefoot .sf-h, .sitefoot .sf-mark, .sitefoot .sf-news-text {
-    color: var(--ink) !important;
-  }
-  .sitefoot .sf-col a { color: var(--ink-soft) !important; }
-  .sitefoot .sf-col a:hover { color: var(--ink) !important; text-decoration-color: var(--accent) !important; }
-  .sitefoot .sf-end { border-top-color: var(--rule) !important; }
-  .sitefoot .sf-form input[type="email"] {
-    background: var(--paper) !important;
-    border-color: #CFC9BE !important;
-    color: var(--ink) !important;
-  }
-  .sitefoot .sf-form input[type="email"]:focus {
-    outline-color: var(--accent) !important;
-    border-color: var(--accent) !important;
-  }
-  .sitefoot .sf-form button {
-    background: var(--ink) !important;
-    color: #FAF8F5 !important;
-  }
-  .sitefoot .sf-form button:hover { background: #000000 !important; }
-  .sitefoot .sf-news-note { color: var(--ink-soft) !important; }
 </style>
 </head>
 <body>
@@ -629,8 +467,10 @@
       <h1>I Didn&#x27;t Know What &#x27;Carbon Offset&#x27; Meant Until Last Year</h1>
       <p class="meta">Widi Ginanjar &middot; July 31, 2026 &middot; 4 min read</p>
     </div>
-    <img class="cover" src="/notes/img/sustainability-jargon-carbon-offset-sdgs.jpg" alt="" width="1200" height="630">
+    <img class="cover" src="/notes/img/sustainability-jargon-carbon-offset-sdgs.jpg" alt="Aerial view of a road winding through dense forest canopy. Photo via Unsplash." width="1200" height="630">
   </header>
+  <p class="cover-caption">Aerial view of a road winding through dense forest canopy. Photo via Unsplash.</p>
+
 
   <div class="art-body">
   <aside class="art-side" aria-label="About this note">
@@ -657,15 +497,15 @@
 <p>Turns out, most people don't. <strong>Only 11 percent of the public can correctly explain what carbon offsetting actually means</strong>, according to a <a href="https://sustainablebrands.com/read/report-sustainability-language-barrier-business-consumers">UK survey covered by Sustainable Brands</a>. The same survey found that <strong>only 59 percent could correctly identify what "net-zero" means</strong>, even though it's one of the most repeated phrases in climate communication today.</p>
 <figure>
 <svg viewBox="0 0 600 190" xmlns="http://www.w3.org/2000/svg">
-  <text x="0" y="20" font-family="ui-monospace, monospace" font-size="11" fill="#6B665E"> share of the public who correctly understand the term</text>
-  <text x="0" y="60" font-family="Georgia, serif" font-size="13" fill="#1C1B18">"Net-zero"</text>
-  <rect x="0" y="70" width="392" height="22" rx="4" fill="#F2EFE9"/>
-  <rect x="0" y="70" width="231" height="22" rx="4" fill="#1C1B18"/>
-  <text x="239" y="86" font-family="ui-monospace, monospace" font-size="12" fill="#1C1B18">59%</text>
-  <text x="0" y="130" font-family="Georgia, serif" font-size="13" fill="#1C1B18">"Carbon offset"</text>
-  <rect x="0" y="140" width="392" height="22" rx="4" fill="#F2EFE9"/>
-  <rect x="0" y="140" width="43" height="22" rx="4" fill="#A64B2A"/>
-  <text x="51" y="156" font-family="ui-monospace, monospace" font-size="12" font-weight="600" fill="#A64B2A">11%</text>
+  <text x="0" y="20" font-family="ui-monospace, monospace" font-size="11" fill="#6B6B6B"> share of the public who correctly understand the term</text>
+  <text x="0" y="60" font-family="Georgia, serif" font-size="13" fill="#111111">"Net-zero"</text>
+  <rect x="0" y="70" width="392" height="22" rx="4" fill="#F2F2F2"/>
+  <rect x="0" y="70" width="231" height="22" rx="4" fill="#111111"/>
+  <text x="239" y="86" font-family="ui-monospace, monospace" font-size="12" fill="#111111">59%</text>
+  <text x="0" y="130" font-family="Georgia, serif" font-size="13" fill="#111111">"Carbon offset"</text>
+  <rect x="0" y="140" width="392" height="22" rx="4" fill="#F2F2F2"/>
+  <rect x="0" y="140" width="43" height="22" rx="4" fill="#111111"/>
+  <text x="51" y="156" font-family="ui-monospace, monospace" font-size="12" fill="#111111">11%</text>
 </svg>
 <figcaption>Two of the most repeated words in sustainability communication, from a UK survey of 1,000 adults conducted by Trajectory and Fleet Street, via <a href="https://sustainablebrands.com/read/report-sustainability-language-barrier-business-consumers">Sustainable Brands</a>.</figcaption>
 </figure>
@@ -675,15 +515,15 @@
 <p>The SDGs show the same gap in a slightly different shape. Globally, <a href="https://www.weforum.org/stories/2019/09/un-sustainable-development-goals/"><strong>74 percent of people have at least heard of the SDGs, but only 26 percent say they're actually familiar enough to explain them</strong></a>, according to a World Economic Forum survey of nearly 20,000 people across 28 countries. <strong>Hearing a term and understanding it are two different things, and most of the public only ever gets the first one.</strong></p>
 <figure>
 <svg viewBox="0 0 600 190" xmlns="http://www.w3.org/2000/svg">
-  <text x="0" y="20" font-family="ui-monospace, monospace" font-size="11" fill="#6B665E">global public awareness of the SDGs</text>
-  <text x="0" y="60" font-family="Georgia, serif" font-size="13" fill="#1C1B18">Heard of the SDGs</text>
-  <rect x="0" y="70" width="392" height="22" rx="4" fill="#F2EFE9"/>
-  <rect x="0" y="70" width="290" height="22" rx="4" fill="#1C1B18"/>
-  <text x="298" y="86" font-family="ui-monospace, monospace" font-size="12" fill="#1C1B18">74%</text>
-  <text x="0" y="130" font-family="Georgia, serif" font-size="13" fill="#1C1B18">Familiar enough to explain them</text>
-  <rect x="0" y="140" width="392" height="22" rx="4" fill="#F2EFE9"/>
-  <rect x="0" y="140" width="102" height="22" rx="4" fill="#A64B2A"/>
-  <text x="110" y="156" font-family="ui-monospace, monospace" font-size="12" font-weight="600" fill="#A64B2A">26%</text>
+  <text x="0" y="20" font-family="ui-monospace, monospace" font-size="11" fill="#6B6B6B">global public awareness of the SDGs</text>
+  <text x="0" y="60" font-family="Georgia, serif" font-size="13" fill="#111111">Heard of the SDGs</text>
+  <rect x="0" y="70" width="392" height="22" rx="4" fill="#F2F2F2"/>
+  <rect x="0" y="70" width="290" height="22" rx="4" fill="#111111"/>
+  <text x="298" y="86" font-family="ui-monospace, monospace" font-size="12" fill="#111111">74%</text>
+  <text x="0" y="130" font-family="Georgia, serif" font-size="13" fill="#111111">Familiar enough to explain them</text>
+  <rect x="0" y="140" width="392" height="22" rx="4" fill="#F2F2F2"/>
+  <rect x="0" y="140" width="102" height="22" rx="4" fill="#111111"/>
+  <text x="110" y="156" font-family="ui-monospace, monospace" font-size="12" fill="#111111">26%</text>
 </svg>
 <figcaption>Hearing the term and understanding it are two different things, per an <a href="https://www.weforum.org/stories/2019/09/un-sustainable-development-goals/">Ipsos survey for the World Economic Forum</a>.</figcaption>
 </figure>
