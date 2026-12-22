@@ -93,8 +93,7 @@ ARTICLE_TEMPLATE = """<!DOCTYPE html>
     "@id": "https://widiginanjar.com/#person",
     "name": "Widi Ginanjar",
     "url": "https://widiginanjar.com/about.html",
-    "sameAs": ["https://linkedin.com/in/widiginanjar"],
-    "jobTitle": "Project Associate"
+    "sameAs": ["https://linkedin.com/in/widiginanjar"]
   }},
   "publisher": {{ "@type": "Person", "name": "Widi Ginanjar" }},
   "mainEntityOfPage": "{canonical}",
