@@ -11,13 +11,13 @@
 </script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#FAF8F5">
+<meta name="theme-color" content="#FDFCFB">
 <meta name="robots" content="index, follow">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&family=Newsreader:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..600&display=swap">
 
 <title>Community knowledge of bambu tabah in Tabanan | Widi Ginanjar</title>
 <meta name="description" content="Data processing, analysis and FGD facilitation for an ethnobotany study on bambu tabah in Tabanan, Bali, by Bamboo Learning Center, funded by Yayasan KEHATI.">
@@ -292,22 +292,28 @@
   .cover-caption { font-family: var(--sans); font-size: 12.5px; line-height: 1.45; color: var(--ink-soft); text-align: right; margin: 10px 0 0; }
   @media (max-width: 760px) { .cover-caption { text-align: left; font-size: 12px; margin: -22px 0 24px; } }
 
-  /* Editorial Field Notebook v2 (Dec 2026, BRAND_GUIDE.md): Warm Paper #FAF8F5,
-     Soft Paper #F2EFE9, Charcoal Ink #1C1B18, Warm Stone #6B665E, Hairline #E4DFD7,
-     5% Bata Terracotta #A64B2A accent, and open editorial colophon wg. */
+  /* Editorial Field Notebook v2 Crisp Edition (Dec 2026, BRAND_GUIDE.md):
+     Crisp Gallery Ivory #FDFCFB, Soft Warm Paper #F5F2EC, Deep Ink #111110,
+     5% Editorial Terracotta #A63A22, open wg. colophon, full-width crystal-clear
+     heroes, and Newsreader Display Optical Size (opsz 6..72). */
   :root {
-    --bg: #FAF8F5;
-    --paper: #FAF8F5;
-    --paper-soft: #F2EFE9;
-    --ink: #1C1B18;
-    --ink-soft: #6B665E;
-    --accent: #A64B2A;
-    --accent-soft: #F5EBE6;
-    --rule: #E4DFD7;
-    --forest: #1C1B18;
+    --bg: #FDFCFB;
+    --paper: #FDFCFB;
+    --paper-soft: #F5F2EC;
+    --ink: #111110;
+    --ink-soft: #57534E;
+    --accent: #A63A22;
+    --accent-soft: #F7ECE8;
+    --rule: #E6E2DA;
+    --forest: #111110;
     --mint: #B8B2A8;
   }
-  body { background: var(--bg); color: var(--ink); }
+  html, body {
+    background: var(--bg);
+    color: var(--ink);
+    font-optical-sizing: auto;
+    text-rendering: optimizeLegibility;
+  }
   a { color: var(--ink); }
   .topbar, .navwrap { background: var(--bg); box-shadow: 0 0 0 100vmax var(--bg); }
   .band-cta, .band-hero { background: var(--bg) !important; }
@@ -329,7 +335,8 @@
     border-radius: 0 !important;
     padding: 0 !important;
     font-family: var(--serif) !important;
-    font-weight: 600 !important;
+    font-optical-sizing: auto !important;
+    font-weight: 700 !important;
     font-size: 21px !important;
     letter-spacing: -0.02em !important;
     line-height: 1 !important;
@@ -345,6 +352,39 @@
   @media (max-width: 420px) {
     nav.top .wg { font-size: 17px !important; width: auto !important; height: auto !important; }
   }
+
+  /* Full-width crystal-clear heroes: 100% natural color clarity (zero grey fog),
+     localized top/bottom scrims only behind white text */
+  .feat img, .art-hero:not(.no-cover) .cover, .svc-hero img {
+    filter: contrast(1.04) saturate(1.04) !important;
+  }
+  .js-blur .feat img:not(.is-loaded),
+  .js-blur .art-hero .cover:not(.is-loaded),
+  .js-blur .art-hero:not(.no-cover) .cover:not(.is-loaded) {
+    filter: blur(20px) contrast(1.04) saturate(1.04) !important;
+    transform: scale(1.03);
+  }
+  .feat::after {
+    background: radial-gradient(ellipse 80% 55% at 50% 78%, rgba(0,0,0,0.42) 0%, rgba(0,0,0,0) 100%),
+                linear-gradient(to top, rgba(0,0,0,0.68) 0%, rgba(0,0,0,0.26) 44%, rgba(0,0,0,0) 74%) !important;
+  }
+  .feat-in {
+    z-index: 3 !important;
+  }
+  .feat h2 {
+    font-family: var(--serif) !important;
+    font-optical-sizing: auto !important;
+    font-weight: 700 !important;
+    font-size: clamp(30px, 3.3vw, 44px) !important;
+    line-height: 1.08 !important;
+    letter-spacing: -0.02em !important;
+    text-shadow: 0 2px 18px rgba(0,0,0,0.42) !important;
+  }
+  .feat-q {
+    color: #FFFFFF !important;
+    opacity: 0.98 !important;
+    text-shadow: 0 1px 12px rgba(0,0,0,0.45) !important;
+  }
   @media (min-width: 761px) {
     body:has(.art-hero:not(.no-cover)) .navwrap, body:has(.feat) .wrap.topbar {
       background: transparent !important;
@@ -355,22 +395,59 @@
       color: #FFFFFF !important;
     }
     body:has(.art-hero:not(.no-cover)) nav.top .wg::after, body:has(.feat) nav.top .wg::after {
-      color: #E58B6B !important;
+      color: #E88468 !important;
+    }
+    .art-hero:not(.no-cover)::before, .feat::before {
+      height: 140px !important;
+      background: linear-gradient(to bottom, rgba(0,0,0,0.52) 0%, rgba(0,0,0,0.16) 58%, rgba(0,0,0,0) 100%) !important;
+      z-index: 2 !important;
+    }
+    .art-hero:not(.no-cover)::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(ellipse 80% 55% at 50% 78%, rgba(0,0,0,0.42) 0%, rgba(0,0,0,0) 100%),
+                  linear-gradient(to top, rgba(0,0,0,0.68) 0%, rgba(0,0,0,0.26) 45%, rgba(0,0,0,0) 76%) !important;
+      z-index: 1;
+      pointer-events: none;
+    }
+    .art-hero:not(.no-cover) > div {
+      z-index: 3 !important;
+      text-shadow: 0 2px 18px rgba(0,0,0,0.42) !important;
+    }
+    .art-hero:not(.no-cover) h1 {
+      font-family: var(--serif) !important;
+      font-optical-sizing: auto !important;
+      font-weight: 700 !important;
+      letter-spacing: -0.02em !important;
     }
     .art-hero:not(.no-cover) .eyebrow {
       color: #FFFFFF !important;
     }
   }
   @media (max-width: 760px) {
+    .art-hero:not(.no-cover)::before, .art-hero:not(.no-cover)::after {
+      content: none !important;
+      display: none !important;
+    }
     .art-hero .eyebrow, .art-hero:not(.no-cover) .eyebrow {
       color: var(--accent) !important;
     }
+    .art-hero h1, .art-hero:not(.no-cover) h1 {
+      font-weight: 700 !important;
+      letter-spacing: -0.018em !important;
+    }
   }
-  /* Prose, drop caps, pull quotes & links: 95% charcoal ink, 5% terracotta rule/underline */
+
+  /* Prose, drop caps, pull quotes & links: crisp #111110 ink + 5% terracotta rule/underline */
   article > p:not(.pull), article > ul > li, article > ol > li, article > blockquote p,
   main.content > p, main.content > ul > li, main.content > ol > li, main.content > .intro > p,
   article p, article li {
     color: var(--ink);
+    font-optical-sizing: auto;
+  }
+  article > h2, main.content > h2, article > h3, main.content > h3, h1 {
+    font-optical-sizing: auto;
   }
   article a, main.content a, .about-text a, .side-bio a, .author-line a {
     color: var(--ink);
@@ -387,6 +464,7 @@
   }
   article > p:first-child:not(:has(> strong:only-child))::first-letter {
     color: var(--ink) !important;
+    font-weight: 700 !important;
   }
   article p.pull {
     color: var(--ink) !important;
@@ -397,7 +475,8 @@
     border-left: 2px solid var(--accent) !important;
     color: var(--ink-soft);
   }
-  /* Essay colophon, appreciate button & tag filters on warm paper */
+
+  /* Essay colophon, appreciate button & tag filters */
   .essay-colophon { border-top-color: var(--rule); border-bottom-color: var(--rule); }
   .essay-colophon .reply-line { color: var(--ink); }
   .essay-colophon .reply-line a {
@@ -421,16 +500,16 @@
   .like-btn.is-liked {
     background: var(--ink) !important;
     border-color: var(--ink) !important;
-    color: #FAF8F5 !important;
+    color: #FDFCFB !important;
   }
   .like-btn.is-liked .heart-solid {
-    color: #E58B6B !important;
+    color: #E88468 !important;
   }
   appreciate-button {
-    --appreciate-default: #6B665E;
-    --appreciate-hover: #A64B2A;
-    --appreciate-clicked: #A64B2A;
-    --appreciate-full: #A64B2A;
+    --appreciate-default: #57534E;
+    --appreciate-hover: #A63A22;
+    --appreciate-clicked: #A63A22;
+    --appreciate-full: #A63A22;
   }
   .colophon-share .share-link {
     color: var(--ink);
@@ -451,19 +530,60 @@
     border-color: #CFC9BE !important;
     color: var(--ink) !important;
   }
-  /* Cards, buttons, rules, author stamp & footer on warm paper */
-  .w-card .thumb, .article-card .thumb, .case-card .thumb, .r-card .thumb {
+
+  /* Crisp Aeon Cards: razor-clean photos, sentence-case bookmark tags, 700 Bold serif titles */
+  .w-card .thumb, .article-card .thumb, .case-card .thumb, .r-card .thumb, .card .thumb {
     background-color: var(--paper-soft);
+    box-shadow: inset 0 0 0 1px rgba(17, 17, 16, 0.04) !important;
   }
-  .w-card .tag, .article-card .tag, .case-card .tag, .r-card .tag, .eyebrow {
+  .w-card .tag, .article-card .tag, .case-card .tag, .r-card .tag, .r-tag, .card .tag {
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: 6px !important;
+    font-family: var(--mono) !important;
+    font-size: 12px !important;
+    font-weight: 400 !important;
+    text-transform: none !important;
+    letter-spacing: 0.01em !important;
+    color: var(--accent) !important;
+  }
+  .w-card .tag::before, .article-card .tag::before, .case-card .tag::before,
+  .r-card .tag::before, .r-tag::before, .card .tag::before {
+    content: "";
+    display: inline-block;
+    width: 10px;
+    height: 12px;
+    flex-shrink: 0;
+    background: currentColor;
+    -webkit-mask: url("data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20viewBox=%270%200%2016%2020%27%20fill=%27none%27%20stroke=%27black%27%20stroke-width=%271.8%27%3E%3Cpath%20d=%27M2%201.75h12v16.5L8%2014l-6%204.25V1.75z%27/%3E%3C/svg%3E") center / contain no-repeat;
+    mask: url("data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20viewBox=%270%200%2016%2020%27%20fill=%27none%27%20stroke=%27black%27%20stroke-width=%271.8%27%3E%3Cpath%20d=%27M2%201.75h12v16.5L8%2014l-6%204.25V1.75z%27/%3E%3C/svg%3E") center / contain no-repeat;
+  }
+  .eyebrow {
     color: var(--accent);
   }
+  .w-card h3, .article-card h2, .case-card h2, .r-card h3, .card h2 {
+    font-family: var(--serif) !important;
+    font-optical-sizing: auto !important;
+    font-weight: 700 !important;
+    font-size: 22px !important;
+    line-height: 1.18 !important;
+    letter-spacing: -0.018em !important;
+    color: var(--ink) !important;
+  }
+  @media (max-width: 760px) {
+    .w-card h3 { font-size: 24px !important; }
+  }
+  .w-card p, .article-card .card-q, .article-card .card-desc, .case-card p, .card p {
+    color: #242320 !important;
+    line-height: 1.48 !important;
+  }
   @media (hover: hover) {
-    html .w-card:hover h3, html .r-card:hover h3, html .article-card:hover h2, html .case-card:hover h2, html .card:hover h2 {
-      color: var(--ink-soft);
+    html .w-card:hover h3, html .r-card:hover h3, html .article-card:hover h2,
+    html .case-card:hover h2, html .card:hover h2 {
+      color: var(--ink-soft) !important;
     }
   }
-  .related, .closing-line, .home-seo {
+  .related, .closing-line, .home-seo, .seo-band {
     border-top-color: var(--ink) !important;
   }
   .seo-strip:hover .seo-go, .all-essays:hover, .home-notes li a:hover span:first-child {
@@ -473,7 +593,7 @@
   .btn-primary, .to-top, .feed-url button {
     background: var(--ink) !important;
     border-color: var(--ink) !important;
-    color: #FAF8F5 !important;
+    color: #FDFCFB !important;
   }
   .btn-primary:hover, .feed-url button:hover {
     background: #000000 !important;
@@ -489,7 +609,7 @@
     border-radius: 4px;
   }
   .author-box .avatar {
-    background: var(--paper) !important;
+    background: #FAF8F5 !important;
     color: var(--ink) !important;
     border: 1px solid #CFC9BE !important;
     border-radius: 2px !important;
@@ -528,7 +648,7 @@
   }
   .sitefoot .sf-form button {
     background: var(--ink) !important;
-    color: #FAF8F5 !important;
+    color: #FDFCFB !important;
   }
   .sitefoot .sf-form button:hover { background: #000000 !important; }
   .sitefoot .sf-news-note { color: var(--ink-soft) !important; }

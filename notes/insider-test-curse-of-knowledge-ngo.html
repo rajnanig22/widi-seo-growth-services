@@ -11,15 +11,15 @@
 </script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#FAF8F5">
+<meta name="theme-color" content="#FDFCFB">
 <meta name="robots" content="index, follow">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&family=Newsreader:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" onload="this.onload=null;this.rel='stylesheet'">
-<noscript><link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&family=Newsreader:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet"></noscript>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..600&display=swap" rel="stylesheet"></noscript>
 
 <title>The Insider Test for NGO Jargon | Widi Ginanjar</title>
 <meta name="description" content="Even people at other NGOs couldn&#x27;t say what the NGO I worked for actually did. That&#x27;s the curse of knowledge, and it explains most nonprofit jargon.">
@@ -438,22 +438,28 @@
   @media (max-width: 1000px) { .related-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); } .r-card:nth-child(3) { display: none; } }
   @media (max-width: 640px) { .related-cards { grid-template-columns: 1fr; gap: 36px; } .r-card:nth-child(3) { display: flex; } .r-card h3 { font-size: 22px; } }
 
-  /* Editorial Field Notebook v2 (Dec 2026, BRAND_GUIDE.md): Warm Paper #FAF8F5,
-     Soft Paper #F2EFE9, Charcoal Ink #1C1B18, Warm Stone #6B665E, Hairline #E4DFD7,
-     5% Bata Terracotta #A64B2A accent, and open editorial colophon wg. */
+  /* Editorial Field Notebook v2 Crisp Edition (Dec 2026, BRAND_GUIDE.md):
+     Crisp Gallery Ivory #FDFCFB, Soft Warm Paper #F5F2EC, Deep Ink #111110,
+     5% Editorial Terracotta #A63A22, open wg. colophon, full-width crystal-clear
+     heroes, and Newsreader Display Optical Size (opsz 6..72). */
   :root {
-    --bg: #FAF8F5;
-    --paper: #FAF8F5;
-    --paper-soft: #F2EFE9;
-    --ink: #1C1B18;
-    --ink-soft: #6B665E;
-    --accent: #A64B2A;
-    --accent-soft: #F5EBE6;
-    --rule: #E4DFD7;
-    --forest: #1C1B18;
+    --bg: #FDFCFB;
+    --paper: #FDFCFB;
+    --paper-soft: #F5F2EC;
+    --ink: #111110;
+    --ink-soft: #57534E;
+    --accent: #A63A22;
+    --accent-soft: #F7ECE8;
+    --rule: #E6E2DA;
+    --forest: #111110;
     --mint: #B8B2A8;
   }
-  body { background: var(--bg); color: var(--ink); }
+  html, body {
+    background: var(--bg);
+    color: var(--ink);
+    font-optical-sizing: auto;
+    text-rendering: optimizeLegibility;
+  }
   a { color: var(--ink); }
   .topbar, .navwrap { background: var(--bg); box-shadow: 0 0 0 100vmax var(--bg); }
   .band-cta, .band-hero { background: var(--bg) !important; }
@@ -475,7 +481,8 @@
     border-radius: 0 !important;
     padding: 0 !important;
     font-family: var(--serif) !important;
-    font-weight: 600 !important;
+    font-optical-sizing: auto !important;
+    font-weight: 700 !important;
     font-size: 21px !important;
     letter-spacing: -0.02em !important;
     line-height: 1 !important;
@@ -491,6 +498,39 @@
   @media (max-width: 420px) {
     nav.top .wg { font-size: 17px !important; width: auto !important; height: auto !important; }
   }
+
+  /* Full-width crystal-clear heroes: 100% natural color clarity (zero grey fog),
+     localized top/bottom scrims only behind white text */
+  .feat img, .art-hero:not(.no-cover) .cover, .svc-hero img {
+    filter: contrast(1.04) saturate(1.04) !important;
+  }
+  .js-blur .feat img:not(.is-loaded),
+  .js-blur .art-hero .cover:not(.is-loaded),
+  .js-blur .art-hero:not(.no-cover) .cover:not(.is-loaded) {
+    filter: blur(20px) contrast(1.04) saturate(1.04) !important;
+    transform: scale(1.03);
+  }
+  .feat::after {
+    background: radial-gradient(ellipse 80% 55% at 50% 78%, rgba(0,0,0,0.42) 0%, rgba(0,0,0,0) 100%),
+                linear-gradient(to top, rgba(0,0,0,0.68) 0%, rgba(0,0,0,0.26) 44%, rgba(0,0,0,0) 74%) !important;
+  }
+  .feat-in {
+    z-index: 3 !important;
+  }
+  .feat h2 {
+    font-family: var(--serif) !important;
+    font-optical-sizing: auto !important;
+    font-weight: 700 !important;
+    font-size: clamp(30px, 3.3vw, 44px) !important;
+    line-height: 1.08 !important;
+    letter-spacing: -0.02em !important;
+    text-shadow: 0 2px 18px rgba(0,0,0,0.42) !important;
+  }
+  .feat-q {
+    color: #FFFFFF !important;
+    opacity: 0.98 !important;
+    text-shadow: 0 1px 12px rgba(0,0,0,0.45) !important;
+  }
   @media (min-width: 761px) {
     body:has(.art-hero:not(.no-cover)) .navwrap, body:has(.feat) .wrap.topbar {
       background: transparent !important;
@@ -501,22 +541,59 @@
       color: #FFFFFF !important;
     }
     body:has(.art-hero:not(.no-cover)) nav.top .wg::after, body:has(.feat) nav.top .wg::after {
-      color: #E58B6B !important;
+      color: #E88468 !important;
+    }
+    .art-hero:not(.no-cover)::before, .feat::before {
+      height: 140px !important;
+      background: linear-gradient(to bottom, rgba(0,0,0,0.52) 0%, rgba(0,0,0,0.16) 58%, rgba(0,0,0,0) 100%) !important;
+      z-index: 2 !important;
+    }
+    .art-hero:not(.no-cover)::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(ellipse 80% 55% at 50% 78%, rgba(0,0,0,0.42) 0%, rgba(0,0,0,0) 100%),
+                  linear-gradient(to top, rgba(0,0,0,0.68) 0%, rgba(0,0,0,0.26) 45%, rgba(0,0,0,0) 76%) !important;
+      z-index: 1;
+      pointer-events: none;
+    }
+    .art-hero:not(.no-cover) > div {
+      z-index: 3 !important;
+      text-shadow: 0 2px 18px rgba(0,0,0,0.42) !important;
+    }
+    .art-hero:not(.no-cover) h1 {
+      font-family: var(--serif) !important;
+      font-optical-sizing: auto !important;
+      font-weight: 700 !important;
+      letter-spacing: -0.02em !important;
     }
     .art-hero:not(.no-cover) .eyebrow {
       color: #FFFFFF !important;
     }
   }
   @media (max-width: 760px) {
+    .art-hero:not(.no-cover)::before, .art-hero:not(.no-cover)::after {
+      content: none !important;
+      display: none !important;
+    }
     .art-hero .eyebrow, .art-hero:not(.no-cover) .eyebrow {
       color: var(--accent) !important;
     }
+    .art-hero h1, .art-hero:not(.no-cover) h1 {
+      font-weight: 700 !important;
+      letter-spacing: -0.018em !important;
+    }
   }
-  /* Prose, drop caps, pull quotes & links: 95% charcoal ink, 5% terracotta rule/underline */
+
+  /* Prose, drop caps, pull quotes & links: crisp #111110 ink + 5% terracotta rule/underline */
   article > p:not(.pull), article > ul > li, article > ol > li, article > blockquote p,
   main.content > p, main.content > ul > li, main.content > ol > li, main.content > .intro > p,
   article p, article li {
     color: var(--ink);
+    font-optical-sizing: auto;
+  }
+  article > h2, main.content > h2, article > h3, main.content > h3, h1 {
+    font-optical-sizing: auto;
   }
   article a, main.content a, .about-text a, .side-bio a, .author-line a {
     color: var(--ink);
@@ -533,6 +610,7 @@
   }
   article > p:first-child:not(:has(> strong:only-child))::first-letter {
     color: var(--ink) !important;
+    font-weight: 700 !important;
   }
   article p.pull {
     color: var(--ink) !important;
@@ -543,7 +621,8 @@
     border-left: 2px solid var(--accent) !important;
     color: var(--ink-soft);
   }
-  /* Essay colophon, appreciate button & tag filters on warm paper */
+
+  /* Essay colophon, appreciate button & tag filters */
   .essay-colophon { border-top-color: var(--rule); border-bottom-color: var(--rule); }
   .essay-colophon .reply-line { color: var(--ink); }
   .essay-colophon .reply-line a {
@@ -567,16 +646,16 @@
   .like-btn.is-liked {
     background: var(--ink) !important;
     border-color: var(--ink) !important;
-    color: #FAF8F5 !important;
+    color: #FDFCFB !important;
   }
   .like-btn.is-liked .heart-solid {
-    color: #E58B6B !important;
+    color: #E88468 !important;
   }
   appreciate-button {
-    --appreciate-default: #6B665E;
-    --appreciate-hover: #A64B2A;
-    --appreciate-clicked: #A64B2A;
-    --appreciate-full: #A64B2A;
+    --appreciate-default: #57534E;
+    --appreciate-hover: #A63A22;
+    --appreciate-clicked: #A63A22;
+    --appreciate-full: #A63A22;
   }
   .colophon-share .share-link {
     color: var(--ink);
@@ -597,19 +676,60 @@
     border-color: #CFC9BE !important;
     color: var(--ink) !important;
   }
-  /* Cards, buttons, rules, author stamp & footer on warm paper */
-  .w-card .thumb, .article-card .thumb, .case-card .thumb, .r-card .thumb {
+
+  /* Crisp Aeon Cards: razor-clean photos, sentence-case bookmark tags, 700 Bold serif titles */
+  .w-card .thumb, .article-card .thumb, .case-card .thumb, .r-card .thumb, .card .thumb {
     background-color: var(--paper-soft);
+    box-shadow: inset 0 0 0 1px rgba(17, 17, 16, 0.04) !important;
   }
-  .w-card .tag, .article-card .tag, .case-card .tag, .r-card .tag, .eyebrow {
+  .w-card .tag, .article-card .tag, .case-card .tag, .r-card .tag, .r-tag, .card .tag {
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: 6px !important;
+    font-family: var(--mono) !important;
+    font-size: 12px !important;
+    font-weight: 400 !important;
+    text-transform: none !important;
+    letter-spacing: 0.01em !important;
+    color: var(--accent) !important;
+  }
+  .w-card .tag::before, .article-card .tag::before, .case-card .tag::before,
+  .r-card .tag::before, .r-tag::before, .card .tag::before {
+    content: "";
+    display: inline-block;
+    width: 10px;
+    height: 12px;
+    flex-shrink: 0;
+    background: currentColor;
+    -webkit-mask: url("data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20viewBox=%270%200%2016%2020%27%20fill=%27none%27%20stroke=%27black%27%20stroke-width=%271.8%27%3E%3Cpath%20d=%27M2%201.75h12v16.5L8%2014l-6%204.25V1.75z%27/%3E%3C/svg%3E") center / contain no-repeat;
+    mask: url("data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20viewBox=%270%200%2016%2020%27%20fill=%27none%27%20stroke=%27black%27%20stroke-width=%271.8%27%3E%3Cpath%20d=%27M2%201.75h12v16.5L8%2014l-6%204.25V1.75z%27/%3E%3C/svg%3E") center / contain no-repeat;
+  }
+  .eyebrow {
     color: var(--accent);
   }
+  .w-card h3, .article-card h2, .case-card h2, .r-card h3, .card h2 {
+    font-family: var(--serif) !important;
+    font-optical-sizing: auto !important;
+    font-weight: 700 !important;
+    font-size: 22px !important;
+    line-height: 1.18 !important;
+    letter-spacing: -0.018em !important;
+    color: var(--ink) !important;
+  }
+  @media (max-width: 760px) {
+    .w-card h3 { font-size: 24px !important; }
+  }
+  .w-card p, .article-card .card-q, .article-card .card-desc, .case-card p, .card p {
+    color: #242320 !important;
+    line-height: 1.48 !important;
+  }
   @media (hover: hover) {
-    html .w-card:hover h3, html .r-card:hover h3, html .article-card:hover h2, html .case-card:hover h2, html .card:hover h2 {
-      color: var(--ink-soft);
+    html .w-card:hover h3, html .r-card:hover h3, html .article-card:hover h2,
+    html .case-card:hover h2, html .card:hover h2 {
+      color: var(--ink-soft) !important;
     }
   }
-  .related, .closing-line, .home-seo {
+  .related, .closing-line, .home-seo, .seo-band {
     border-top-color: var(--ink) !important;
   }
   .seo-strip:hover .seo-go, .all-essays:hover, .home-notes li a:hover span:first-child {
@@ -619,7 +739,7 @@
   .btn-primary, .to-top, .feed-url button {
     background: var(--ink) !important;
     border-color: var(--ink) !important;
-    color: #FAF8F5 !important;
+    color: #FDFCFB !important;
   }
   .btn-primary:hover, .feed-url button:hover {
     background: #000000 !important;
@@ -635,7 +755,7 @@
     border-radius: 4px;
   }
   .author-box .avatar {
-    background: var(--paper) !important;
+    background: #FAF8F5 !important;
     color: var(--ink) !important;
     border: 1px solid #CFC9BE !important;
     border-radius: 2px !important;
@@ -674,7 +794,7 @@
   }
   .sitefoot .sf-form button {
     background: var(--ink) !important;
-    color: #FAF8F5 !important;
+    color: #FDFCFB !important;
   }
   .sitefoot .sf-form button:hover { background: #000000 !important; }
   .sitefoot .sf-news-note { color: var(--ink-soft) !important; }
@@ -741,31 +861,31 @@
 <p>This isn't just something NGOs do. It's a documented cognitive bias: once you know something well, it's hard to remember what it felt like not to know it, so you assume other people know more than they actually do.</p>
 <figure>
   <svg viewBox="0 0 680 220" xmlns="http://www.w3.org/2000/svg">
-    <text x="0" y="20" font-family="IBM Plex Mono, monospace" font-size="11" fill="#6B665E">what gets lost between knowing something and explaining it</text>
+    <text x="0" y="20" font-family="IBM Plex Mono, monospace" font-size="11" fill="#57534E">what gets lost between knowing something and explaining it</text>
 
-    <rect x="0" y="45" width="190" height="130" rx="10" fill="#1C1B18"/>
-    <text x="95" y="100" font-family="Georgia, serif" font-size="13" font-weight="600" fill="#FAF8F5" text-anchor="middle">What the team</text>
-    <text x="95" y="118" font-family="Georgia, serif" font-size="13" font-weight="600" fill="#FAF8F5" text-anchor="middle">actually knows</text>
-    <text x="95" y="145" font-family="Inter, sans-serif" font-size="10.5" fill="#E4DFD7" text-anchor="middle">full context, built</text>
-    <text x="95" y="160" font-family="Inter, sans-serif" font-size="10.5" fill="#E4DFD7" text-anchor="middle">over months of work</text>
+    <rect x="0" y="45" width="190" height="130" rx="10" fill="#111110"/>
+    <text x="95" y="100" font-family="Georgia, serif" font-size="13" font-weight="600" fill="#FDFCFB" text-anchor="middle">What the team</text>
+    <text x="95" y="118" font-family="Georgia, serif" font-size="13" font-weight="600" fill="#FDFCFB" text-anchor="middle">actually knows</text>
+    <text x="95" y="145" font-family="Inter, sans-serif" font-size="10.5" fill="#E6E2DA" text-anchor="middle">full context, built</text>
+    <text x="95" y="160" font-family="Inter, sans-serif" font-size="10.5" fill="#E6E2DA" text-anchor="middle">over months of work</text>
 
-    <text x="220" y="115" font-family="IBM Plex Mono, monospace" font-size="18" fill="#6B665E">→</text>
+    <text x="220" y="115" font-family="IBM Plex Mono, monospace" font-size="18" fill="#57534E">→</text>
 
-    <rect x="245" y="45" width="190" height="130" rx="10" fill="#F2EFE9" stroke="#1C1B18" stroke-width="1"/>
-    <text x="340" y="100" font-family="Georgia, serif" font-size="13" font-weight="600" fill="#1C1B18" text-anchor="middle">What gets said</text>
-    <text x="340" y="118" font-family="Georgia, serif" font-size="13" font-weight="600" fill="#1C1B18" text-anchor="middle">out loud</text>
-    <text x="340" y="145" font-family="Inter, sans-serif" font-size="10.5" fill="#6B665E" text-anchor="middle">compressed into terms</text>
-    <text x="340" y="160" font-family="Inter, sans-serif" font-size="10.5" fill="#6B665E" text-anchor="middle">that assume shared context</text>
+    <rect x="245" y="45" width="190" height="130" rx="10" fill="#F5F2EC" stroke="#111110" stroke-width="1"/>
+    <text x="340" y="100" font-family="Georgia, serif" font-size="13" font-weight="600" fill="#111110" text-anchor="middle">What gets said</text>
+    <text x="340" y="118" font-family="Georgia, serif" font-size="13" font-weight="600" fill="#111110" text-anchor="middle">out loud</text>
+    <text x="340" y="145" font-family="Inter, sans-serif" font-size="10.5" fill="#57534E" text-anchor="middle">compressed into terms</text>
+    <text x="340" y="160" font-family="Inter, sans-serif" font-size="10.5" fill="#57534E" text-anchor="middle">that assume shared context</text>
 
-    <text x="465" y="115" font-family="IBM Plex Mono, monospace" font-size="18" fill="#6B665E">→</text>
+    <text x="465" y="115" font-family="IBM Plex Mono, monospace" font-size="18" fill="#57534E">→</text>
 
-    <rect x="490" y="45" width="190" height="130" rx="10" fill="#FAF8F5" stroke="#6B665E" stroke-width="1.5" stroke-dasharray="4 3"/>
-    <text x="585" y="100" font-family="Georgia, serif" font-size="13" font-weight="600" fill="#1C1B18" text-anchor="middle">What an outsider</text>
-    <text x="585" y="118" font-family="Georgia, serif" font-size="13" font-weight="600" fill="#1C1B18" text-anchor="middle">actually hears</text>
-    <text x="585" y="145" font-family="Inter, sans-serif" font-size="10.5" fill="#6B665E" text-anchor="middle">a guess, built from</text>
-    <text x="585" y="160" font-family="Inter, sans-serif" font-size="10.5" fill="#6B665E" text-anchor="middle">the name alone</text>
+    <rect x="490" y="45" width="190" height="130" rx="10" fill="#FDFCFB" stroke="#57534E" stroke-width="1.5" stroke-dasharray="4 3"/>
+    <text x="585" y="100" font-family="Georgia, serif" font-size="13" font-weight="600" fill="#111110" text-anchor="middle">What an outsider</text>
+    <text x="585" y="118" font-family="Georgia, serif" font-size="13" font-weight="600" fill="#111110" text-anchor="middle">actually hears</text>
+    <text x="585" y="145" font-family="Inter, sans-serif" font-size="10.5" fill="#57534E" text-anchor="middle">a guess, built from</text>
+    <text x="585" y="160" font-family="Inter, sans-serif" font-size="10.5" fill="#57534E" text-anchor="middle">the name alone</text>
 
-    <text x="0" y="205" font-family="Inter, sans-serif" font-size="11" fill="#6B665E">Each arrow is a point where context quietly gets dropped, not deliberately, just unnoticed.</text>
+    <text x="0" y="205" font-family="Inter, sans-serif" font-size="11" fill="#57534E">Each arrow is a point where context quietly gets dropped, not deliberately, just unnoticed.</text>
   </svg>
   <figcaption>The gap doesn't open all at once. It opens at each handoff, and nobody in the first box can see it happening.</figcaption>
 </figure>

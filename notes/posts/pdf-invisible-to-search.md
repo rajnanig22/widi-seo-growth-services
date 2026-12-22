@@ -24,28 +24,28 @@ Google can index PDFs, that part isn't in dispute. But [search engines tend to t
 <figure>
   <svg viewBox="0 0 680 340" xmlns="http://www.w3.org/2000/svg">
     <defs>
-      <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M2 1L8 5L2 9" fill="none" stroke="#6B665E" stroke-width="1.5"/></marker>
+      <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M2 1L8 5L2 9" fill="none" stroke="#57534E" stroke-width="1.5"/></marker>
     </defs>
-    <text x="40" y="28" font-family="IBM Plex Mono, monospace" font-size="12" fill="#6B665E">what a crawler actually extracts</text>
-    <rect x="40" y="45" width="280" height="255" rx="12" fill="#FAF8F5" stroke="#E4DFD7" stroke-width="1.5"/>
-    <text x="60" y="75" font-family="Inter, sans-serif" font-size="14" font-weight="600" fill="#1C1B18">60-page PDF report</text>
-    <line x1="60" y1="88" x2="300" y2="88" stroke="#E4DFD7" stroke-width="1"/>
-    <text x="60" y="112" font-family="Inter, sans-serif" font-size="12" fill="#6B665E">No crawlable heading hierarchy</text>
-    <text x="60" y="136" font-family="Inter, sans-serif" font-size="12" fill="#6B665E">No readable meta description</text>
-    <text x="60" y="160" font-family="Inter, sans-serif" font-size="12" fill="#6B665E">Internal links rarely followed</text>
-    <text x="60" y="184" font-family="Inter, sans-serif" font-size="12" fill="#6B665E">Text often locked in page images</text>
-    <text x="60" y="220" font-family="Inter, sans-serif" font-size="12" fill="#6B665E">Result: findings buried,</text>
-    <text x="60" y="238" font-family="Inter, sans-serif" font-size="12" fill="#6B665E">hard to surface or cite</text>
-    <rect x="360" y="45" width="280" height="255" rx="12" fill="#F2EFE9" stroke="#1C1B18" stroke-width="1.5"/>
-    <text x="380" y="75" font-family="Inter, sans-serif" font-size="14" font-weight="600" fill="#1C1B18">Short HTML article</text>
-    <line x1="380" y1="88" x2="620" y2="88" stroke="#1C1B18" stroke-width="1"/>
-    <text x="380" y="112" font-family="Inter, sans-serif" font-size="12" fill="#1C1B18">Clear H1/H2 structure</text>
-    <text x="380" y="136" font-family="Inter, sans-serif" font-size="12" fill="#1C1B18">Real, specific meta description</text>
-    <text x="380" y="160" font-family="Inter, sans-serif" font-size="12" fill="#1C1B18">Internal links carry weight</text>
-    <text x="380" y="184" font-family="Inter, sans-serif" font-size="12" fill="#1C1B18">Findings sit in plain, indexable text</text>
-    <text x="380" y="220" font-family="Inter, sans-serif" font-size="12" fill="#1C1B18">Result: specific, citable</text>
-    <text x="380" y="238" font-family="Inter, sans-serif" font-size="12" fill="#1C1B18">findings</text>
-    <line x1="322" y1="172" x2="356" y2="172" stroke="#6B665E" stroke-width="1.5" marker-end="url(#arrow)"/>
+    <text x="40" y="28" font-family="IBM Plex Mono, monospace" font-size="12" fill="#57534E">what a crawler actually extracts</text>
+    <rect x="40" y="45" width="280" height="255" rx="12" fill="#FDFCFB" stroke="#E6E2DA" stroke-width="1.5"/>
+    <text x="60" y="75" font-family="Inter, sans-serif" font-size="14" font-weight="600" fill="#111110">60-page PDF report</text>
+    <line x1="60" y1="88" x2="300" y2="88" stroke="#E6E2DA" stroke-width="1"/>
+    <text x="60" y="112" font-family="Inter, sans-serif" font-size="12" fill="#57534E">No crawlable heading hierarchy</text>
+    <text x="60" y="136" font-family="Inter, sans-serif" font-size="12" fill="#57534E">No readable meta description</text>
+    <text x="60" y="160" font-family="Inter, sans-serif" font-size="12" fill="#57534E">Internal links rarely followed</text>
+    <text x="60" y="184" font-family="Inter, sans-serif" font-size="12" fill="#57534E">Text often locked in page images</text>
+    <text x="60" y="220" font-family="Inter, sans-serif" font-size="12" fill="#57534E">Result: findings buried,</text>
+    <text x="60" y="238" font-family="Inter, sans-serif" font-size="12" fill="#57534E">hard to surface or cite</text>
+    <rect x="360" y="45" width="280" height="255" rx="12" fill="#F5F2EC" stroke="#111110" stroke-width="1.5"/>
+    <text x="380" y="75" font-family="Inter, sans-serif" font-size="14" font-weight="600" fill="#111110">Short HTML article</text>
+    <line x1="380" y1="88" x2="620" y2="88" stroke="#111110" stroke-width="1"/>
+    <text x="380" y="112" font-family="Inter, sans-serif" font-size="12" fill="#111110">Clear H1/H2 structure</text>
+    <text x="380" y="136" font-family="Inter, sans-serif" font-size="12" fill="#111110">Real, specific meta description</text>
+    <text x="380" y="160" font-family="Inter, sans-serif" font-size="12" fill="#111110">Internal links carry weight</text>
+    <text x="380" y="184" font-family="Inter, sans-serif" font-size="12" fill="#111110">Findings sit in plain, indexable text</text>
+    <text x="380" y="220" font-family="Inter, sans-serif" font-size="12" fill="#111110">Result: specific, citable</text>
+    <text x="380" y="238" font-family="Inter, sans-serif" font-size="12" fill="#111110">findings</text>
+    <line x1="322" y1="172" x2="356" y2="172" stroke="#57534E" stroke-width="1.5" marker-end="url(#arrow)"/>
   </svg>
   <figcaption>Same underlying work, two very different outcomes for anything that isn't a human reading the file directly</figcaption>
 </figure>

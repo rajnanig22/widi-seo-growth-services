@@ -16,14 +16,14 @@ I was checking rankings for a client's cafe last week when I noticed something u
 
 <figure>
 <svg viewBox="0 0 640 170" xmlns="http://www.w3.org/2000/svg">
-  <rect x="0" y="0" width="640" height="170" rx="10" fill="#FAF8F5" stroke="#E4DFD7"/>
-  <text x="24" y="40" font-family="Georgia, serif" font-size="17" fill="#1C1B18">A Cafe in Denpasar | Menu, Hours &amp; Location</text>
-  <text x="24" y="62" font-family="ui-monospace, monospace" font-size="11.5" fill="#6B665E">www.example-cafe.com</text>
-  <text x="24" y="90" font-family="Georgia, serif" font-size="13.5" fill="#1C1B18">Cozy neighbourhood cafe serving coffee, brunch, and pastries.</text>
-  <text x="24" y="110" font-family="Georgia, serif" font-size="13.5" fill="#1C1B18">Open daily from 8am. Dine-in and takeaway available.</text>
-  <text x="24" y="138" font-family="ui-monospace, monospace" font-size="12.5" fill="#6B665E">Missing: city</text>
-  <text x="112" y="138" font-family="ui-monospace, monospace" font-size="12.5" fill="#6B665E"> | </text>
-  <text x="122" y="138" font-family="ui-monospace, monospace" font-size="12.5" fill="#1C1B18" text-decoration="underline">Show results with: city</text>
+  <rect x="0" y="0" width="640" height="170" rx="10" fill="#FDFCFB" stroke="#E6E2DA"/>
+  <text x="24" y="40" font-family="Georgia, serif" font-size="17" fill="#111110">A Cafe in Denpasar | Menu, Hours &amp; Location</text>
+  <text x="24" y="62" font-family="ui-monospace, monospace" font-size="11.5" fill="#57534E">www.example-cafe.com</text>
+  <text x="24" y="90" font-family="Georgia, serif" font-size="13.5" fill="#111110">Cozy neighbourhood cafe serving coffee, brunch, and pastries.</text>
+  <text x="24" y="110" font-family="Georgia, serif" font-size="13.5" fill="#111110">Open daily from 8am. Dine-in and takeaway available.</text>
+  <text x="24" y="138" font-family="ui-monospace, monospace" font-size="12.5" fill="#57534E">Missing: city</text>
+  <text x="112" y="138" font-family="ui-monospace, monospace" font-size="12.5" fill="#57534E"> | </text>
+  <text x="122" y="138" font-family="ui-monospace, monospace" font-size="12.5" fill="#111110" text-decoration="underline">Show results with: city</text>
 </svg>
 <figcaption>What most people scroll past without reading.</figcaption>
 </figure>
