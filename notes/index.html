@@ -48,7 +48,7 @@
   body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--sans); line-height: 1.6; -webkit-font-smoothing: antialiased; }
   a { color: var(--accent); text-decoration: none; }
   a:hover { text-decoration: underline; }
-  .wrap { max-width: 1520px; margin: 0 auto; padding: 40px clamp(20px, 5vw, 80px) 72px; }
+  .wrap { max-width: 1200px; margin: 0 auto; padding: 40px clamp(20px, 4.5vw, 48px) 72px; }
   .back-link { font-family: var(--mono); font-size: 12.5px; color: var(--ink-soft); text-decoration: none; display: block; width: fit-content; margin-bottom: 32px; }
   .back-link:hover { color: var(--accent); }
   .eyebrow { font-family: var(--mono); font-size: 12px; letter-spacing: 0.06em; text-transform: lowercase; color: var(--accent); background: var(--accent-soft); display: inline-block; padding: 4px 10px; border-radius: 4px; margin-bottom: 20px; }
@@ -101,7 +101,7 @@
     .article-card p { font-size: 12.5px; }
     .article-card .card-meta { font-size: 10px; }
   }
-  .navwrap { max-width: 1520px; margin: 0 auto; padding: 0 clamp(20px, 5vw, 80px); }
+  .navwrap { max-width: 1200px; margin: 0 auto; padding: 0 clamp(20px, 4.5vw, 48px); }
   nav.top { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 20px 0; border-bottom: 1px solid var(--rule); flex-wrap: wrap; }
   .nav-home { font-family: var(--mono); font-size: 13px; color: var(--ink); letter-spacing: 0.02em; text-decoration: none; }
   .nav-links { display: flex; gap: 28px; flex-wrap: wrap; }
@@ -109,7 +109,7 @@
   .nav-links a:hover, .nav-home:hover { color: var(--accent); text-decoration: none; }
   .nav-links a:hover { border-bottom-color: var(--accent); }
   .site-foot { background: #111111; color: rgba(255,255,255,0.75); }
-  .site-foot-in { max-width: 1520px; margin: 0 auto; padding: 28px clamp(20px, 5vw, 80px) 32px; display: flex; justify-content: space-between; align-items: center; gap: 12px 32px; flex-wrap: wrap; font-size: 13.5px; }
+  .site-foot-in { max-width: 1200px; margin: 0 auto; padding: 28px clamp(20px, 4.5vw, 48px) 32px; display: flex; justify-content: space-between; align-items: center; gap: 12px 32px; flex-wrap: wrap; font-size: 13.5px; }
   .site-foot-in p { margin: 0; color: rgba(255,255,255,0.75); font-size: 13.5px; }
   .site-foot .links { display: flex; gap: 22px; }
   .site-foot .links a { display: inline-flex; align-items: center; justify-content: center; min-width: 32px; min-height: 32px; color: #E4E4E4; }
@@ -168,7 +168,7 @@
      one size, the same as the essay, research and notes lists. */
   .eyebrow { text-transform: uppercase; letter-spacing: 0.12em; background: none; padding: 0; border-radius: 0; font-size: 12px; }
   .article-card .tag, .case-card .tag, .w-card .tag { font-size: 12px; }
-  .article-card h2, .case-card h2, .w-card:not(:first-child) .w-body h3 { font-size: 24px; line-height: 1.2; }
+  .article-card h2, .case-card h2, .w-card:not(:first-child) .w-body h3 { font-size: 21px; line-height: 1.2; }
   @media (max-width: 600px) { .article-card h2, .case-card h2, .w-card:not(:first-child) .w-body h3 { font-size: 21px; } }
   /* Articles: the nav stays at the top while reading, like Aeon, and the label gets a small tag icon. */
   .navwrap { position: sticky; top: 0; z-index: 50; background: var(--bg); box-shadow: 0 0 0 100vmax var(--bg); clip-path: inset(0 -100vmax); }
@@ -196,16 +196,16 @@
   @media (max-width: 374px) { nav.top .nav-home .wg + *, nav.top .nav-name { display: none; } }
   /* bigger nav on computers (Dec 2026): the nav no longer looks lost over full-width photos */
   @media (min-width: 1001px) {
-    nav.top { padding-top: 26px !important; padding-bottom: 26px !important; }
-    nav.top .nav-home, nav.top .nav-h1 a { font-size: 23px !important; gap: 12px !important; }
-    nav.top .wg { width: 34px; height: 34px; font-size: 19px; border-radius: 6px; }
-    nav.top .nav-links { gap: 32px !important; }
-    nav.top .nav-links a { font-size: 14.5px !important; letter-spacing: 0.14em !important; }
-    nav.top .nav-social { gap: 18px; padding-left: 28px; height: 20px; }
-    nav.top .nav-social svg { width: 19px; height: 19px; }
+    nav.top { padding-top: 18px !important; padding-bottom: 18px !important; }
+    nav.top .nav-home, nav.top .nav-h1 a { font-size: 19px !important; gap: 10px !important; }
+    nav.top .wg { width: 28px; height: 28px; font-size: 16px; border-radius: 5px; }
+    nav.top .nav-links { gap: 24px !important; }
+    nav.top .nav-links a { font-size: 12.5px !important; letter-spacing: 0.11em !important; }
+    nav.top .nav-social { gap: 16px; padding-left: 22px; height: 18px; }
+    nav.top .nav-social svg { width: 17px; height: 17px; }
   }
   /* type system (Dec 2026, BRAND_GUIDE.md section 3): article text in Newsreader like Aeon, side notes and short text in Inter */
-  article > p:not(.pull), article > ul > li, article > ol > li, article > blockquote p, main.content > p, main.content > ul > li, main.content > ol > li, main.content > .intro > p { font-family: var(--serif); font-weight: 400; font-size: 18px; line-height: 1.7; color: #111111; }
+  article > p:not(.pull), article > ul > li, article > ol > li, article > blockquote p, main.content > p, main.content > ul > li, main.content > ol > li, main.content > .intro > p { font-family: var(--serif); font-weight: 400; font-size: 17.5px; line-height: 1.72; color: #111111; }
   article > h2, main.content > h2 { font-family: var(--serif); font-weight: 600; font-size: 24px; line-height: 1.25; letter-spacing: -0.005em; }
   article > h3, main.content > h3 { font-family: var(--serif); font-weight: 600; font-size: 20px; line-height: 1.3; }
   article strong, main.content strong { font-weight: 600; }
@@ -243,13 +243,13 @@
   .cards .card { border: 0 !important; background: none !important; box-shadow: none !important; border-radius: 0 !important; }
   .cards .card .thumb { box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.08); }
   .cards .card .card-body { padding: 22px 0 0 !important; }
-  .cards .card h2 { font-size: 27px !important; line-height: 1.15 !important; }
+  .cards .card h2 { font-size: 21px !important; line-height: 1.18 !important; }
   .cards .card .go-arrow { display: none !important; }
-  .cards .card .desc { font-size: 17px !important; color: var(--ink) !important; }
+  .cards .card .desc { font-size: 15px !important; color: var(--ink) !important; }
   .svc-more section { border-top: 1px solid var(--rule) !important; }
   /* footer (Dec 2026): light grey with link columns, like Aeon */
   footer.sitefoot { display: block; padding: 0; margin: 0; border: 0; max-width: none; width: auto; background: #F4F4F4; color: #5C5C5C; font-family: var(--sans); font-size: 14px; line-height: 1.6; text-align: left; }
-  .sitefoot-in { max-width: 1520px; margin: 0 auto; padding: 48px clamp(20px, 5vw, 80px) 32px; display: grid; grid-template-columns: repeat(3, minmax(0, 200px)); gap: 28px 32px; }
+  .sitefoot-in { max-width: 1200px; margin: 0 auto; padding: 48px clamp(20px, 4.5vw, 48px) 32px; display: grid; grid-template-columns: repeat(3, minmax(0, 200px)); gap: 28px 32px; }
   .sitefoot .sf-col { display: flex; flex-direction: column; align-items: flex-start; }
   .sitefoot .sf-h { font-family: var(--mono); font-size: 11.5px; letter-spacing: 0.14em; text-transform: uppercase; color: #111111; margin: 0 0 12px; }
   .sitefoot .sf-col a { color: #5C5C5C; text-decoration: none; padding: 3px 0; }

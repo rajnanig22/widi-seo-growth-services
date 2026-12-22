@@ -132,7 +132,7 @@ ARTICLE_TEMPLATE = """<!DOCTYPE html>
   article a[href^="http"]:not([href*="widiginanjar.com"])::after {{ content: "↗"; display: inline-block; margin-left: 0.15em; font-size: 0.72em; line-height: 1; vertical-align: 0.2em; color: var(--ink-soft); text-decoration: none; }}
   article a[href^="http"]:not([href*="widiginanjar.com"]):hover::after {{ color: var(--ink); }}
   a:hover {{ text-decoration: underline; }}
-  .wrap {{ max-width: 1520px; margin: 0 auto; padding: 0 clamp(20px, 5vw, 80px); }}
+  .wrap {{ max-width: 1200px; margin: 0 auto; padding: 0 clamp(20px, 4.5vw, 48px); }}
   .art-hero {{ display: grid; grid-template-columns: 1fr minmax(0, 0.8fr); gap: 56px; align-items: center; padding-bottom: 48px; border-bottom: 1px solid var(--rule); }}
   .art-hero.no-cover {{ grid-template-columns: 1fr; }}
   .art-hero .cover {{ display: block; width: 100%; height: auto; aspect-ratio: 1200 / 630; object-fit: cover; border-radius: 12px; margin: 0; }}
@@ -233,7 +233,7 @@ ARTICLE_TEMPLATE = """<!DOCTYPE html>
     article th, article td {{ padding: 7px 8px; }}
     article td:not(:first-child), article th:not(:first-child) {{ font-size: 10px; }}
   }}
-  .navwrap {{ max-width: 1520px; margin: 0 auto; padding: 0 clamp(20px, 5vw, 80px); }}
+  .navwrap {{ max-width: 1200px; margin: 0 auto; padding: 0 clamp(20px, 4.5vw, 48px); }}
   nav.top {{ display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 20px 0; border-bottom: 1px solid var(--rule); flex-wrap: wrap; }}
   .nav-home {{ font-family: var(--mono); font-size: 13px; color: var(--ink); letter-spacing: 0.02em; text-decoration: none; }}
   .nav-links {{ display: flex; gap: 28px; flex-wrap: wrap; }}
@@ -241,7 +241,7 @@ ARTICLE_TEMPLATE = """<!DOCTYPE html>
   .nav-links a:hover, .nav-home:hover {{ color: var(--accent); text-decoration: none; }}
   .nav-links a:hover {{ border-bottom-color: var(--accent); }}
   .site-foot {{ background: #111111; color: rgba(255,255,255,0.75); }}
-  .site-foot-in {{ max-width: 1520px; margin: 0 auto; padding: 28px clamp(20px, 5vw, 80px) 32px; display: flex; justify-content: space-between; align-items: center; gap: 12px 32px; flex-wrap: wrap; font-size: 13.5px; }}
+  .site-foot-in {{ max-width: 1200px; margin: 0 auto; padding: 28px clamp(20px, 4.5vw, 48px) 32px; display: flex; justify-content: space-between; align-items: center; gap: 12px 32px; flex-wrap: wrap; font-size: 13.5px; }}
   .site-foot-in p {{ margin: 0; color: rgba(255,255,255,0.75); font-size: 13.5px; }}
   .site-foot .links {{ display: flex; gap: 22px; }}
   .site-foot .links a {{ display: inline-flex; align-items: center; justify-content: center; min-width: 32px; min-height: 32px; color: #E4E4E4; }}
@@ -287,7 +287,7 @@ ARTICLE_TEMPLATE = """<!DOCTYPE html>
      one size, the same as the essay, research and notes lists. */
   .eyebrow {{ text-transform: uppercase; letter-spacing: 0.12em; background: none; padding: 0; border-radius: 0; font-size: 12px; }}
   .article-card .tag, .case-card .tag, .w-card .tag {{ font-size: 12px; }}
-  .article-card h2, .case-card h2, .w-card:not(:first-child) .w-body h3 {{ font-size: 24px; line-height: 1.2; }}
+  .article-card h2, .case-card h2, .w-card:not(:first-child) .w-body h3 {{ font-size: 21px; line-height: 1.2; }}
   @media (max-width: 600px) {{ .article-card h2, .case-card h2, .w-card:not(:first-child) .w-body h3 {{ font-size: 21px; }} }}
   /* Articles: the nav stays at the top while reading, like Aeon, and the label gets a small tag icon. */
   .navwrap {{ position: sticky; top: 0; z-index: 50; background: var(--bg); box-shadow: 0 0 0 100vmax var(--bg); clip-path: inset(0 -100vmax); }}
@@ -324,16 +324,16 @@ ARTICLE_TEMPLATE = """<!DOCTYPE html>
   @media (max-width: 374px) {{ nav.top .nav-home .wg + *, nav.top .nav-name {{ display: none; }} }}
   /* bigger nav on computers (Dec 2026): the nav no longer looks lost over full-width photos */
   @media (min-width: 1001px) {{
-    nav.top {{ padding-top: 26px !important; padding-bottom: 26px !important; }}
-    nav.top .nav-home, nav.top .nav-h1 a {{ font-size: 23px !important; gap: 12px !important; }}
-    nav.top .wg {{ width: 34px; height: 34px; font-size: 19px; border-radius: 6px; }}
-    nav.top .nav-links {{ gap: 32px !important; }}
-    nav.top .nav-links a {{ font-size: 14.5px !important; letter-spacing: 0.14em !important; }}
-    nav.top .nav-social {{ gap: 18px; padding-left: 28px; height: 20px; }}
-    nav.top .nav-social svg {{ width: 19px; height: 19px; }}
+    nav.top {{ padding-top: 18px !important; padding-bottom: 18px !important; }}
+    nav.top .nav-home, nav.top .nav-h1 a {{ font-size: 19px !important; gap: 10px !important; }}
+    nav.top .wg {{ width: 28px; height: 28px; font-size: 16px; border-radius: 5px; }}
+    nav.top .nav-links {{ gap: 24px !important; }}
+    nav.top .nav-links a {{ font-size: 12.5px !important; letter-spacing: 0.11em !important; }}
+    nav.top .nav-social {{ gap: 16px; padding-left: 22px; height: 18px; }}
+    nav.top .nav-social svg {{ width: 17px; height: 17px; }}
   }}
   /* type system (Dec 2026, BRAND_GUIDE.md section 3): article text in Newsreader like Aeon, side notes and short text in Inter */
-  article > p:not(.pull), article > ul > li, article > ol > li, article > blockquote p, main.content > p, main.content > ul > li, main.content > ol > li, main.content > .intro > p {{ font-family: var(--serif); font-weight: 400; font-size: 18px; line-height: 1.7; color: #111111; }}
+  article > p:not(.pull), article > ul > li, article > ol > li, article > blockquote p, main.content > p, main.content > ul > li, main.content > ol > li, main.content > .intro > p {{ font-family: var(--serif); font-weight: 400; font-size: 17.5px; line-height: 1.72; color: #111111; }}
   article > h2, main.content > h2 {{ font-family: var(--serif); font-weight: 600; font-size: 24px; line-height: 1.25; letter-spacing: -0.005em; }}
   article > h3, main.content > h3 {{ font-family: var(--serif); font-weight: 600; font-size: 20px; line-height: 1.3; }}
   article strong, main.content strong {{ font-weight: 600; }}
@@ -371,13 +371,13 @@ ARTICLE_TEMPLATE = """<!DOCTYPE html>
   .cards .card {{ border: 0 !important; background: none !important; box-shadow: none !important; border-radius: 0 !important; }}
   .cards .card .thumb {{ box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.08); }}
   .cards .card .card-body {{ padding: 22px 0 0 !important; }}
-  .cards .card h2 {{ font-size: 27px !important; line-height: 1.15 !important; }}
+  .cards .card h2 {{ font-size: 21px !important; line-height: 1.18 !important; }}
   .cards .card .go-arrow {{ display: none !important; }}
-  .cards .card .desc {{ font-size: 17px !important; color: var(--ink) !important; }}
+  .cards .card .desc {{ font-size: 15px !important; color: var(--ink) !important; }}
   .svc-more section {{ border-top: 1px solid var(--rule) !important; }}
   /* footer (Dec 2026): light grey with link columns, like Aeon */
   footer.sitefoot {{ display: block; padding: 0; margin: 0; border: 0; max-width: none; width: auto; background: #F4F4F4; color: #5C5C5C; font-family: var(--sans); font-size: 14px; line-height: 1.6; text-align: left; }}
-  .sitefoot-in {{ max-width: 1520px; margin: 0 auto; padding: 48px clamp(20px, 5vw, 80px) 32px; display: grid; grid-template-columns: repeat(3, minmax(0, 200px)); gap: 28px 32px; }}
+  .sitefoot-in {{ max-width: 1200px; margin: 0 auto; padding: 48px clamp(20px, 4.5vw, 48px) 32px; display: grid; grid-template-columns: repeat(3, minmax(0, 200px)); gap: 28px 32px; }}
   .sitefoot .sf-col {{ display: flex; flex-direction: column; align-items: flex-start; }}
   .sitefoot .sf-h {{ font-family: var(--mono); font-size: 11.5px; letter-spacing: 0.14em; text-transform: uppercase; color: #111111; margin: 0 0 12px; }}
   .sitefoot .sf-col a {{ color: #5C5C5C; text-decoration: none; padding: 3px 0; }}
@@ -419,7 +419,7 @@ ARTICLE_TEMPLATE = """<!DOCTYPE html>
   .art-hero:not(.no-cover) {{ position: relative; display: grid; grid-template-columns: 1fr; width: 100vw; margin: 0 0 0 calc(50% - 50vw); padding: 0; border: 0; min-height: min(78vh, 720px); align-items: end; overflow: hidden; background: #111111; gap: 0; }}
   .art-hero:not(.no-cover) > * {{ grid-area: 1 / 1; }}
   .art-hero:not(.no-cover) .cover {{ width: 100%; height: 100%; aspect-ratio: auto; border-radius: 0; object-fit: cover; margin: 0; filter: brightness(0.5) saturate(0.9); }}
-  .art-hero:not(.no-cover) > div {{ position: relative; z-index: 3; color: #FFFFFF; text-align: center; max-width: 880px; margin: 0 auto; padding: 0 24px 64px; text-shadow: 0 1px 12px rgba(0, 0, 0, 0.45); }}
+  .art-hero:not(.no-cover) > div {{ position: relative; z-index: 3; color: #FFFFFF; text-align: center; max-width: 880px; margin: 0 auto; padding: 0 24px 46px; text-shadow: 0 1px 12px rgba(0, 0, 0, 0.45); }}
   .art-hero:not(.no-cover) h1 {{ color: #FFFFFF; }}
   .art-hero:not(.no-cover) .meta {{ color: rgba(255, 255, 255, 0.85); }}
   .art-hero:not(.no-cover) .eyebrow {{ color: #FFFFFF; opacity: 0.9; }}
@@ -436,18 +436,18 @@ ARTICLE_TEMPLATE = """<!DOCTYPE html>
   .art-side .author-box .avatar {{ width: 40px; height: 40px; font-size: 22px; border-radius: 7px; padding-bottom: 3px; }}
   .art-side .author-box p {{ font-size: 14px; }}
   @media (min-width: 1100px) {{
-    .art-hero:not(.no-cover), .art-body {{ column-gap: clamp(48px, 5vw, 96px); }}
-    .art-body {{ width: min(1180px, 86vw); max-width: none; grid-template-columns: minmax(240px, 300px) minmax(0, 760px); justify-content: space-between; }}
+    .art-hero:not(.no-cover), .art-body {{ column-gap: clamp(40px, 4.5vw, 64px); }}
+    .art-body {{ width: min(1040px, 100%); max-width: none; grid-template-columns: minmax(210px, 240px) minmax(0, 660px); justify-content: space-between; }}
     .art-body > * {{ grid-column: 2; }}
     .art-body > .art-side {{ grid-column: 1; grid-row: 1 / span 10; align-self: start; position: sticky; top: 32px; order: 0; margin-top: 4px; padding-top: 0; border-top: 0; }}
-    .art-hero.no-cover {{ width: min(1180px, 86vw); margin: 0 auto; }}
-    .art-hero.no-cover > div {{ width: min(760px, 100%); margin-left: auto; }}
+    .art-hero.no-cover {{ width: min(1040px, 100%); margin: 0 auto; }}
+    .art-hero.no-cover > div {{ width: min(660px, 100%); margin-left: auto; }}
   }}
   @media (max-width: 760px) {{
     .art-hero:not(.no-cover) {{ min-height: 0; align-items: start; background: none; }}
     .art-hero:not(.no-cover) > * {{ grid-area: auto; }}
     .art-hero:not(.no-cover) .cover {{ order: -1; height: auto; aspect-ratio: 16 / 9; filter: none; }}
-    .art-hero:not(.no-cover) > div {{ color: var(--ink); text-align: left; text-shadow: none; max-width: none; margin: 0 clamp(20px, 5vw, 80px); padding: 28px 0 24px; }}
+    .art-hero:not(.no-cover) > div {{ color: var(--ink); text-align: left; text-shadow: none; max-width: none; margin: 0 clamp(20px, 4.5vw, 48px); padding: 28px 0 24px; }}
     .art-hero:not(.no-cover) h1 {{ color: var(--ink); font-size: 28px; line-height: 1.15; }}
     .art-hero:not(.no-cover) .meta {{ color: var(--ink-soft); }}
     .art-hero:not(.no-cover) .eyebrow {{ color: var(--ink); opacity: 1; }}
@@ -464,19 +464,19 @@ ARTICLE_TEMPLATE = """<!DOCTYPE html>
     body:has(.art-hero:not(.no-cover)) nav.top .nav-social {{ border-left-color: rgba(255, 255, 255, 0.45); }}
     body:has(.art-hero:not(.no-cover)) nav.top .nav-links a[aria-current] {{ border-bottom-color: #FFFFFF !important; }}
     .art-hero:not(.no-cover)::before {{ content: ""; position: absolute; left: 0; right: 0; top: 0; height: 200px; background: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0)); z-index: 2; pointer-events: none; }}
-    .art-hero:not(.no-cover) {{ min-height: min(92vh, 880px); }}
-    .art-hero:not(.no-cover) h1 {{ font-size: clamp(40px, 5vw, 64px); line-height: 1.06; }}
+    .art-hero:not(.no-cover) {{ min-height: min(66vh, 580px); }}
+    .art-hero:not(.no-cover) h1 {{ font-size: clamp(34px, 3.5vw, 46px); line-height: 1.1; }}
   }}
   /* More notes: three more notes at the end, the same cards as Baca juga on essays */
-  .related {{ width: min(1180px, 100%); margin: 0 auto; border-top: 1px solid #111111; padding: 24px 0 80px; }}
+  .related {{ width: min(1040px, 100%); margin: 0 auto; border-top: 1px solid #111111; padding: 24px 0 80px; }}
   .related-head {{ font-family: var(--mono); font-size: 13px; font-weight: 400; letter-spacing: 0.14em; text-transform: uppercase; color: var(--ink); margin: 0 0 28px; }}
   .related-cards {{ display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 40px 32px; }}
   .r-card {{ display: flex; flex-direction: column; color: var(--ink); text-decoration: none; }}
   .r-card:hover {{ text-decoration: none; }}
   .r-card .thumb {{ display: block; width: 100%; aspect-ratio: 16 / 9; background: #F2F2F2 center / cover no-repeat; box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.08); margin-bottom: 20px; border: 0; }}
   .r-card .r-tag {{ font-family: var(--mono); font-size: 13px; letter-spacing: 0.02em; color: var(--ink); }}
-  .r-card h3 {{ font-family: var(--serif); font-weight: 600; font-size: 24px; line-height: 1.15; letter-spacing: -0.01em; margin: 8px 0 10px; color: var(--ink); transition: color 0.2s ease; }}
-  .r-card p {{ font-family: var(--sans); font-size: 16px; line-height: 1.5; color: var(--ink); margin: 0; }}
+  .r-card h3 {{ font-family: var(--serif); font-weight: 600; font-size: 21px; line-height: 1.18; letter-spacing: -0.01em; margin: 8px 0 10px; color: var(--ink); transition: color 0.2s ease; }}
+  .r-card p {{ font-family: var(--sans); font-size: 15px; line-height: 1.48; color: var(--ink); margin: 0; }}
   @media (max-width: 1000px) {{ .related-cards {{ grid-template-columns: repeat(2, minmax(0, 1fr)); }} .r-card:nth-child(3) {{ display: none; }} }}
   @media (max-width: 640px) {{ .related-cards {{ grid-template-columns: 1fr; gap: 36px; }} .r-card:nth-child(3) {{ display: flex; }} .r-card h3 {{ font-size: 22px; }} }}
 </style>
@@ -663,7 +663,7 @@ INDEX_TEMPLATE = """<!DOCTYPE html>
   body {{ margin: 0; background: var(--bg); color: var(--ink); font-family: var(--sans); line-height: 1.6; -webkit-font-smoothing: antialiased; }}
   a {{ color: var(--accent); text-decoration: none; }}
   a:hover {{ text-decoration: underline; }}
-  .wrap {{ max-width: 1520px; margin: 0 auto; padding: 40px clamp(20px, 5vw, 80px) 72px; }}
+  .wrap {{ max-width: 1200px; margin: 0 auto; padding: 40px clamp(20px, 4.5vw, 48px) 72px; }}
   .back-link {{ font-family: var(--mono); font-size: 12.5px; color: var(--ink-soft); text-decoration: none; display: block; width: fit-content; margin-bottom: 32px; }}
   .back-link:hover {{ color: var(--accent); }}
   .eyebrow {{ font-family: var(--mono); font-size: 12px; letter-spacing: 0.06em; text-transform: lowercase; color: var(--accent); background: var(--accent-soft); display: inline-block; padding: 4px 10px; border-radius: 4px; margin-bottom: 20px; }}
@@ -716,7 +716,7 @@ INDEX_TEMPLATE = """<!DOCTYPE html>
     .article-card p {{ font-size: 12.5px; }}
     .article-card .card-meta {{ font-size: 10px; }}
   }}
-  .navwrap {{ max-width: 1520px; margin: 0 auto; padding: 0 clamp(20px, 5vw, 80px); }}
+  .navwrap {{ max-width: 1200px; margin: 0 auto; padding: 0 clamp(20px, 4.5vw, 48px); }}
   nav.top {{ display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 20px 0; border-bottom: 1px solid var(--rule); flex-wrap: wrap; }}
   .nav-home {{ font-family: var(--mono); font-size: 13px; color: var(--ink); letter-spacing: 0.02em; text-decoration: none; }}
   .nav-links {{ display: flex; gap: 28px; flex-wrap: wrap; }}
@@ -724,7 +724,7 @@ INDEX_TEMPLATE = """<!DOCTYPE html>
   .nav-links a:hover, .nav-home:hover {{ color: var(--accent); text-decoration: none; }}
   .nav-links a:hover {{ border-bottom-color: var(--accent); }}
   .site-foot {{ background: #111111; color: rgba(255,255,255,0.75); }}
-  .site-foot-in {{ max-width: 1520px; margin: 0 auto; padding: 28px clamp(20px, 5vw, 80px) 32px; display: flex; justify-content: space-between; align-items: center; gap: 12px 32px; flex-wrap: wrap; font-size: 13.5px; }}
+  .site-foot-in {{ max-width: 1200px; margin: 0 auto; padding: 28px clamp(20px, 4.5vw, 48px) 32px; display: flex; justify-content: space-between; align-items: center; gap: 12px 32px; flex-wrap: wrap; font-size: 13.5px; }}
   .site-foot-in p {{ margin: 0; color: rgba(255,255,255,0.75); font-size: 13.5px; }}
   .site-foot .links {{ display: flex; gap: 22px; }}
   .site-foot .links a {{ display: inline-flex; align-items: center; justify-content: center; min-width: 32px; min-height: 32px; color: #E4E4E4; }}
@@ -783,7 +783,7 @@ INDEX_TEMPLATE = """<!DOCTYPE html>
      one size, the same as the essay, research and notes lists. */
   .eyebrow {{ text-transform: uppercase; letter-spacing: 0.12em; background: none; padding: 0; border-radius: 0; font-size: 12px; }}
   .article-card .tag, .case-card .tag, .w-card .tag {{ font-size: 12px; }}
-  .article-card h2, .case-card h2, .w-card:not(:first-child) .w-body h3 {{ font-size: 24px; line-height: 1.2; }}
+  .article-card h2, .case-card h2, .w-card:not(:first-child) .w-body h3 {{ font-size: 21px; line-height: 1.2; }}
   @media (max-width: 600px) {{ .article-card h2, .case-card h2, .w-card:not(:first-child) .w-body h3 {{ font-size: 21px; }} }}
   /* Articles: the nav stays at the top while reading, like Aeon, and the label gets a small tag icon. */
   .navwrap {{ position: sticky; top: 0; z-index: 50; background: var(--bg); box-shadow: 0 0 0 100vmax var(--bg); clip-path: inset(0 -100vmax); }}
@@ -811,16 +811,16 @@ INDEX_TEMPLATE = """<!DOCTYPE html>
   @media (max-width: 374px) {{ nav.top .nav-home .wg + *, nav.top .nav-name {{ display: none; }} }}
   /* bigger nav on computers (Dec 2026): the nav no longer looks lost over full-width photos */
   @media (min-width: 1001px) {{
-    nav.top {{ padding-top: 26px !important; padding-bottom: 26px !important; }}
-    nav.top .nav-home, nav.top .nav-h1 a {{ font-size: 23px !important; gap: 12px !important; }}
-    nav.top .wg {{ width: 34px; height: 34px; font-size: 19px; border-radius: 6px; }}
-    nav.top .nav-links {{ gap: 32px !important; }}
-    nav.top .nav-links a {{ font-size: 14.5px !important; letter-spacing: 0.14em !important; }}
-    nav.top .nav-social {{ gap: 18px; padding-left: 28px; height: 20px; }}
-    nav.top .nav-social svg {{ width: 19px; height: 19px; }}
+    nav.top {{ padding-top: 18px !important; padding-bottom: 18px !important; }}
+    nav.top .nav-home, nav.top .nav-h1 a {{ font-size: 19px !important; gap: 10px !important; }}
+    nav.top .wg {{ width: 28px; height: 28px; font-size: 16px; border-radius: 5px; }}
+    nav.top .nav-links {{ gap: 24px !important; }}
+    nav.top .nav-links a {{ font-size: 12.5px !important; letter-spacing: 0.11em !important; }}
+    nav.top .nav-social {{ gap: 16px; padding-left: 22px; height: 18px; }}
+    nav.top .nav-social svg {{ width: 17px; height: 17px; }}
   }}
   /* type system (Dec 2026, BRAND_GUIDE.md section 3): article text in Newsreader like Aeon, side notes and short text in Inter */
-  article > p:not(.pull), article > ul > li, article > ol > li, article > blockquote p, main.content > p, main.content > ul > li, main.content > ol > li, main.content > .intro > p {{ font-family: var(--serif); font-weight: 400; font-size: 18px; line-height: 1.7; color: #111111; }}
+  article > p:not(.pull), article > ul > li, article > ol > li, article > blockquote p, main.content > p, main.content > ul > li, main.content > ol > li, main.content > .intro > p {{ font-family: var(--serif); font-weight: 400; font-size: 17.5px; line-height: 1.72; color: #111111; }}
   article > h2, main.content > h2 {{ font-family: var(--serif); font-weight: 600; font-size: 24px; line-height: 1.25; letter-spacing: -0.005em; }}
   article > h3, main.content > h3 {{ font-family: var(--serif); font-weight: 600; font-size: 20px; line-height: 1.3; }}
   article strong, main.content strong {{ font-weight: 600; }}
@@ -858,13 +858,13 @@ INDEX_TEMPLATE = """<!DOCTYPE html>
   .cards .card {{ border: 0 !important; background: none !important; box-shadow: none !important; border-radius: 0 !important; }}
   .cards .card .thumb {{ box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.08); }}
   .cards .card .card-body {{ padding: 22px 0 0 !important; }}
-  .cards .card h2 {{ font-size: 27px !important; line-height: 1.15 !important; }}
+  .cards .card h2 {{ font-size: 21px !important; line-height: 1.18 !important; }}
   .cards .card .go-arrow {{ display: none !important; }}
-  .cards .card .desc {{ font-size: 17px !important; color: var(--ink) !important; }}
+  .cards .card .desc {{ font-size: 15px !important; color: var(--ink) !important; }}
   .svc-more section {{ border-top: 1px solid var(--rule) !important; }}
   /* footer (Dec 2026): light grey with link columns, like Aeon */
   footer.sitefoot {{ display: block; padding: 0; margin: 0; border: 0; max-width: none; width: auto; background: #F4F4F4; color: #5C5C5C; font-family: var(--sans); font-size: 14px; line-height: 1.6; text-align: left; }}
-  .sitefoot-in {{ max-width: 1520px; margin: 0 auto; padding: 48px clamp(20px, 5vw, 80px) 32px; display: grid; grid-template-columns: repeat(3, minmax(0, 200px)); gap: 28px 32px; }}
+  .sitefoot-in {{ max-width: 1200px; margin: 0 auto; padding: 48px clamp(20px, 4.5vw, 48px) 32px; display: grid; grid-template-columns: repeat(3, minmax(0, 200px)); gap: 28px 32px; }}
   .sitefoot .sf-col {{ display: flex; flex-direction: column; align-items: flex-start; }}
   .sitefoot .sf-h {{ font-family: var(--mono); font-size: 11.5px; letter-spacing: 0.14em; text-transform: uppercase; color: #111111; margin: 0 0 12px; }}
   .sitefoot .sf-col a {{ color: #5C5C5C; text-decoration: none; padding: 3px 0; }}
