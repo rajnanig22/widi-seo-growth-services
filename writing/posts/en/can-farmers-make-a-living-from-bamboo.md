@@ -9,7 +9,7 @@ date: 2026-12-11
 slug: can-farmers-make-a-living-from-bamboo
 id_slug: bisa-tidak-petani-hidup-dari-bambu
 image: img/bambu-petani-cover.jpg
-image_caption: "Mature bamboo culms in a smallholder clump. Photo: Widi Ginanjar."
+image_caption: "Bambu tabah clump. Photo: Widi Ginanjar."
 ---
 
 **TL;DR** (the short version)
