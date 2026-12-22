@@ -11,7 +11,7 @@
 </script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#111111">
+<meta name="theme-color" content="#FAF8F5">
 <meta name="robots" content="index, follow">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -30,6 +30,30 @@
 <meta property="og:locale" content="en_US">
 <meta property="og:site_name" content="Widi Ginanjar">
 <meta name="twitter:card" content="summary_large_image">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Housing market survey for bamboo-frame homes in Garut",
+  "description": "Survey coordination, data checks, conjoint analysis and reporting for a housing market study in Garut, West Java, for the Bambu Baru consortium.",
+  "url": "https://widiginanjar.com/research/garut-housing-market-study.html",
+  "image": "https://widiginanjar.com/research/img/garut-market-study-cover.jpg",
+  "inLanguage": "en",
+  "articleSection": "Housing & Applied Market Research",
+  "author": {
+    "@type": "Person",
+    "@id": "https://widiginanjar.com/#person",
+    "name": "Widi Ginanjar",
+    "url": "https://widiginanjar.com/"
+  },
+  "isPartOf": {
+    "@type": "CollectionPage",
+    "name": "Research | Widi Ginanjar",
+    "url": "https://widiginanjar.com/research/"
+  }
+}
+</script>
 
 <style>
   :root {
@@ -268,6 +292,247 @@
   }
   .cover-caption { font-family: var(--sans); font-size: 12.5px; line-height: 1.45; color: var(--ink-soft); text-align: right; margin: 10px 0 0; }
   @media (max-width: 760px) { .cover-caption { text-align: left; font-size: 12px; margin: -22px 0 24px; } }
+
+  /* Editorial Field Notebook v2 (Dec 2026, BRAND_GUIDE.md): Warm Paper #FAF8F5,
+     Soft Paper #F2EFE9, Charcoal Ink #1C1B18, Warm Stone #6B665E, Hairline #E4DFD7,
+     5% Bata Terracotta #A64B2A accent, and open editorial colophon wg. */
+  :root {
+    --bg: #FAF8F5;
+    --paper: #FAF8F5;
+    --paper-soft: #F2EFE9;
+    --ink: #1C1B18;
+    --ink-soft: #6B665E;
+    --accent: #A64B2A;
+    --accent-soft: #F5EBE6;
+    --rule: #E4DFD7;
+    --forest: #1C1B18;
+    --mint: #B8B2A8;
+  }
+  body { background: var(--bg); color: var(--ink); }
+  a { color: var(--ink); }
+  .topbar, .navwrap { background: var(--bg); box-shadow: 0 0 0 100vmax var(--bg); }
+  .band-cta, .band-hero { background: var(--bg) !important; }
+  nav.top .nav-home, nav.top .nav-h1 a, .sitefoot .sf-mark {
+    align-items: baseline !important;
+  }
+  nav.top .nav-links a:hover, nav.top .nav-home:hover, nav.top .nav-h1 a:hover { color: var(--ink); }
+  nav.top .nav-links a:hover, nav.top .nav-links a[aria-current] { color: var(--ink); border-bottom-color: var(--accent); }
+  nav.top .nav-social { border-left-color: var(--rule); }
+  nav.top .nav-social a { color: var(--ink); }
+  nav.top .wg, .sitefoot .wg {
+    display: inline-flex !important;
+    align-items: baseline !important;
+    justify-content: flex-start !important;
+    width: auto !important;
+    height: auto !important;
+    background: transparent !important;
+    color: var(--ink) !important;
+    border-radius: 0 !important;
+    padding: 0 !important;
+    font-family: var(--serif) !important;
+    font-weight: 600 !important;
+    font-size: 21px !important;
+    letter-spacing: -0.02em !important;
+    line-height: 1 !important;
+  }
+  nav.top .wg::after, .sitefoot .wg::after {
+    content: ".";
+    color: var(--accent);
+  }
+  .sitefoot .wg { font-size: 19px !important; }
+  @media (min-width: 1001px) {
+    nav.top .wg { font-size: 21px !important; width: auto !important; height: auto !important; border-radius: 0 !important; }
+  }
+  @media (max-width: 420px) {
+    nav.top .wg { font-size: 17px !important; width: auto !important; height: auto !important; }
+  }
+  @media (min-width: 761px) {
+    body:has(.art-hero:not(.no-cover)) .navwrap, body:has(.feat) .wrap.topbar {
+      background: transparent !important;
+      box-shadow: none !important;
+    }
+    body:has(.art-hero:not(.no-cover)) nav.top .wg, body:has(.feat) nav.top .wg {
+      background: transparent !important;
+      color: #FFFFFF !important;
+    }
+    body:has(.art-hero:not(.no-cover)) nav.top .wg::after, body:has(.feat) nav.top .wg::after {
+      color: #E58B6B !important;
+    }
+    .art-hero:not(.no-cover) .eyebrow {
+      color: #FFFFFF !important;
+    }
+  }
+  @media (max-width: 760px) {
+    .art-hero .eyebrow, .art-hero:not(.no-cover) .eyebrow {
+      color: var(--accent) !important;
+    }
+  }
+  /* Prose, drop caps, pull quotes & links: 95% charcoal ink, 5% terracotta rule/underline */
+  article > p:not(.pull), article > ul > li, article > ol > li, article > blockquote p,
+  main.content > p, main.content > ul > li, main.content > ol > li, main.content > .intro > p,
+  article p, article li {
+    color: var(--ink);
+  }
+  article a, main.content a, .about-text a, .side-bio a, .author-line a {
+    color: var(--ink);
+    text-decoration: underline;
+    text-decoration-color: var(--accent);
+    text-decoration-thickness: 1.5px;
+    text-underline-offset: 3px;
+    background: none;
+  }
+  article a:hover, main.content a:hover, .about-text a:hover, .side-bio a:hover, .author-line a:hover {
+    color: var(--accent);
+    background: var(--accent-soft);
+    text-decoration-thickness: 2px;
+  }
+  article > p:first-child:not(:has(> strong:only-child))::first-letter {
+    color: var(--ink) !important;
+  }
+  article p.pull {
+    color: var(--ink) !important;
+    border-left: 2.5px solid var(--accent);
+    padding-left: 20px !important;
+  }
+  article blockquote, blockquote {
+    border-left: 2px solid var(--accent) !important;
+    color: var(--ink-soft);
+  }
+  /* Essay colophon, appreciate button & tag filters on warm paper */
+  .essay-colophon { border-top-color: var(--rule); border-bottom-color: var(--rule); }
+  .essay-colophon .reply-line { color: var(--ink); }
+  .essay-colophon .reply-line a {
+    color: var(--ink);
+    text-decoration-color: var(--accent);
+  }
+  .essay-colophon .reply-line a:hover {
+    color: var(--accent);
+    background: var(--accent-soft);
+    text-decoration-color: var(--accent);
+  }
+  .like-btn {
+    background: transparent !important;
+    border: 1px solid #CFC9BE !important;
+    color: var(--ink) !important;
+  }
+  .like-btn:hover {
+    background: var(--paper-soft) !important;
+    border-color: var(--ink) !important;
+  }
+  .like-btn.is-liked {
+    background: var(--ink) !important;
+    border-color: var(--ink) !important;
+    color: #FAF8F5 !important;
+  }
+  .like-btn.is-liked .heart-solid {
+    color: #E58B6B !important;
+  }
+  appreciate-button {
+    --appreciate-default: #6B665E;
+    --appreciate-hover: #A64B2A;
+    --appreciate-clicked: #A64B2A;
+    --appreciate-full: #A64B2A;
+  }
+  .colophon-share .share-link {
+    color: var(--ink);
+    text-decoration-color: #CFC9BE;
+  }
+  .colophon-share .share-link:hover {
+    color: var(--accent);
+    text-decoration-color: var(--accent);
+  }
+  .colophon-share .share-dot { color: #CFC9BE; }
+  .tag-filter { border-bottom-color: var(--rule); }
+  .tag-filter button[aria-pressed="true"] {
+    color: var(--ink);
+    border-bottom-color: var(--accent);
+  }
+  .feed-url input {
+    background: var(--paper-soft) !important;
+    border-color: #CFC9BE !important;
+    color: var(--ink) !important;
+  }
+  /* Cards, buttons, rules, author stamp & footer on warm paper */
+  .w-card .thumb, .article-card .thumb, .case-card .thumb, .r-card .thumb {
+    background-color: var(--paper-soft);
+  }
+  .w-card .tag, .article-card .tag, .case-card .tag, .r-card .tag, .eyebrow {
+    color: var(--accent);
+  }
+  @media (hover: hover) {
+    html .w-card:hover h3, html .r-card:hover h3, html .article-card:hover h2, html .case-card:hover h2, html .card:hover h2 {
+      color: var(--ink-soft);
+    }
+  }
+  .related, .closing-line, .home-seo {
+    border-top-color: var(--ink) !important;
+  }
+  .seo-strip:hover .seo-go, .all-essays:hover, .home-notes li a:hover span:first-child {
+    color: var(--accent);
+    text-decoration-color: var(--accent);
+  }
+  .btn-primary, .to-top, .feed-url button {
+    background: var(--ink) !important;
+    border-color: var(--ink) !important;
+    color: #FAF8F5 !important;
+  }
+  .btn-primary:hover, .feed-url button:hover {
+    background: #000000 !important;
+    color: #FFFFFF !important;
+  }
+  .cta-box {
+    background: var(--paper-soft) !important;
+    border: 1px solid var(--rule) !important;
+  }
+  .widget-frame {
+    background: var(--paper);
+    border: 1px solid var(--rule);
+    border-radius: 4px;
+  }
+  .author-box .avatar {
+    background: var(--paper) !important;
+    color: var(--ink) !important;
+    border: 1px solid #CFC9BE !important;
+    border-radius: 2px !important;
+    letter-spacing: -0.02em;
+  }
+  .author-box .avatar::after {
+    content: ".";
+    color: var(--accent);
+  }
+  .author-box .author-link {
+    color: var(--ink) !important;
+    background: var(--paper-soft) !important;
+  }
+  .author-box .author-link:hover {
+    color: var(--accent) !important;
+  }
+  footer.sitefoot {
+    background: var(--paper-soft) !important;
+    color: var(--ink-soft) !important;
+    border-top: 1px solid var(--rule) !important;
+  }
+  .sitefoot .sf-h, .sitefoot .sf-mark, .sitefoot .sf-news-text {
+    color: var(--ink) !important;
+  }
+  .sitefoot .sf-col a { color: var(--ink-soft) !important; }
+  .sitefoot .sf-col a:hover { color: var(--ink) !important; text-decoration-color: var(--accent) !important; }
+  .sitefoot .sf-end { border-top-color: var(--rule) !important; }
+  .sitefoot .sf-form input[type="email"] {
+    background: var(--paper) !important;
+    border-color: #CFC9BE !important;
+    color: var(--ink) !important;
+  }
+  .sitefoot .sf-form input[type="email"]:focus {
+    outline-color: var(--accent) !important;
+    border-color: var(--accent) !important;
+  }
+  .sitefoot .sf-form button {
+    background: var(--ink) !important;
+    color: #FAF8F5 !important;
+  }
+  .sitefoot .sf-form button:hover { background: #000000 !important; }
+  .sitefoot .sf-news-note { color: var(--ink-soft) !important; }
 </style>
 </head>
 <body>

@@ -7,9 +7,10 @@ Guidance for Claude Code when working in this repository.
 The source for **widiginanjar.com**: a static personal site served by GitHub Pages (custom domain in `CNAME`). No framework, no CMS, no JavaScript build step. Plain HTML and CSS, plus Python scripts that turn Markdown into pages.
 
 - `/` homepage: the newest essay as a full-width hero, the next six as cards (all filled in automatically), then SEO consulting and the 3 newest SEO notes (filled in automatically)
-- `/writing/` Essays: field notes and essays, **in Bahasa Indonesia**
-- `/services/` SEO Consulting, **in English** (one exception: `/services/konsultan-seo-bali.html`, in Bahasa Indonesia, for local search in Bali)
-- `/notes/` SEO Notes, part of SEO Consulting, in English
+- `/research/` Research: field research and data work case studies, **in English**
+- `/writing/` Essays: field notes and essays, **in Bahasa Indonesia** (with selected English editions under `/writing/en/`)
+- `/services/` SEO Consulting, **in English** (older subpages redirect to `/services/`)
+- `/notes/` SEO Notes, part of SEO Consulting, **in English**
 
 ## How the build works
 
@@ -40,10 +41,10 @@ python3 scripts/check_site.py   # same checks as on pull requests
 - **Never use em dashes or double hyphens** in visible text, copy, or commit messages. Use periods, commas, colons, or parentheses.
 - **Never overstate roles or claims.** Describe what Widi does, not titles. Every sentence on the site must be true today. See `BRAND_GUIDE.md` section 0.
 - **Language:** site frame, services, and notes in English. Essays in Bahasa Indonesia; keep their titles in Indonesian everywhere.
-- **Brand:** colours (black and white, colour only from photos), fonts (Newsreader, Inter, IBM Plex Mono), the `wg` mark, and design guardrails are in `BRAND_GUIDE.md`. Follow its "avoid the AI look" rules: no icon-in-circle, no drop shadow on every card, no decorative accent bars.
+- **Brand:** Editorial Field Notebook v2 system (`#FAF8F5` Warm Paper, `#F2EFE9` Soft Paper, `#1C1B18` Charcoal Ink, `#6B665E` Warm Stone, `#E4DFD7` Hairline, and 5% `#A64B2A` Bata Terracotta accent), fonts (Newsreader, Inter, IBM Plex Mono), the open `wg.` colophon mark (bookplate `[wg.]` stamp for favicon, OG link cards, and avatars), and design guardrails are in `BRAND_GUIDE.md`. Follow its "avoid the AI look" rules: no icon-in-circle, no drop shadow on every card, no decorative accent bars.
 - **Mobile first:** check every layout change at 360px and 390px wide with no horizontal scroll.
 - **Note covers:** free Unsplash photos, 1200x630, in `notes/img/<slug>.jpg`, each listed in `notes/img/CREDITS.md`. No clear faces or brand logos.
-- **Images:** essay photos go in `writing/img/`, 4:5 crop around 900px wide, under about 300 KB. Covers for cards, the homepage hero and link previews are 1200x630: a real photo or a black and white illustration, never an icon graphic.
+- **Images:** essay photos go in `writing/img/`, 4:5 crop around 900px wide, under about 300 KB. Covers for cards, the homepage hero and link previews are 1200x630: a real photo or a warm-paper line illustration, never an icon graphic.
 - **SEO notes** follow `writing_guide.md`, including its six official tags.
 - **Privacy:** don't name people from fieldwork without their consent. Never commit client data or credentials. API keys go in repository secrets.
 
@@ -79,7 +80,7 @@ Essay taxonomy (in English, shown as `Topic · Subtopic` above titles and inject
 
 Inline photo: `![alt text](/writing/img/photo.jpg)` with the caption in *italics* on the next line.
 
-Pull quote: a line starting with `::: ` repeats one sentence from the essay as a large black quote (like Aeon). Use the essay's own words, at most one or two per essay, placed a few paragraphs away from the original sentence. It is left out of word counts, reading time and the RSS feed.
+Pull quote: a line starting with `::: ` repeats one sentence from the essay as a large serif pull quote with a thin terracotta left rule (like Aeon). Use the essay's own words, at most one or two per essay, placed a few paragraphs away from the original sentence. It is left out of word counts, reading time and the RSS feed.
 
 Note (`notes/posts/<slug>.md`): `title`, `description` (under about 155 characters), `tag` (one of the six in `writing_guide.md`), `date`, `slug`, optional `seo_title` (title for Google results, under about 45 characters), optional `sources` list.
 

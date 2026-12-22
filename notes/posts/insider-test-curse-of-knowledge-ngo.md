@@ -32,31 +32,31 @@ This isn't just something NGOs do. It's a documented cognitive bias: once you kn
 
 <figure>
   <svg viewBox="0 0 680 220" xmlns="http://www.w3.org/2000/svg">
-    <text x="0" y="20" font-family="IBM Plex Mono, monospace" font-size="11" fill="#6B6B6B">what gets lost between knowing something and explaining it</text>
+    <text x="0" y="20" font-family="IBM Plex Mono, monospace" font-size="11" fill="#6B665E">what gets lost between knowing something and explaining it</text>
 
-    <rect x="0" y="45" width="190" height="130" rx="10" fill="#111111"/>
-    <text x="95" y="100" font-family="Georgia, serif" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="middle">What the team</text>
-    <text x="95" y="118" font-family="Georgia, serif" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="middle">actually knows</text>
-    <text x="95" y="145" font-family="Inter, sans-serif" font-size="10.5" fill="#E4E4E4" text-anchor="middle">full context, built</text>
-    <text x="95" y="160" font-family="Inter, sans-serif" font-size="10.5" fill="#E4E4E4" text-anchor="middle">over months of work</text>
+    <rect x="0" y="45" width="190" height="130" rx="10" fill="#1C1B18"/>
+    <text x="95" y="100" font-family="Georgia, serif" font-size="13" font-weight="600" fill="#FAF8F5" text-anchor="middle">What the team</text>
+    <text x="95" y="118" font-family="Georgia, serif" font-size="13" font-weight="600" fill="#FAF8F5" text-anchor="middle">actually knows</text>
+    <text x="95" y="145" font-family="Inter, sans-serif" font-size="10.5" fill="#E4DFD7" text-anchor="middle">full context, built</text>
+    <text x="95" y="160" font-family="Inter, sans-serif" font-size="10.5" fill="#E4DFD7" text-anchor="middle">over months of work</text>
 
-    <text x="220" y="115" font-family="IBM Plex Mono, monospace" font-size="18" fill="#6B6B6B">→</text>
+    <text x="220" y="115" font-family="IBM Plex Mono, monospace" font-size="18" fill="#6B665E">→</text>
 
-    <rect x="245" y="45" width="190" height="130" rx="10" fill="#F2F2F2" stroke="#111111" stroke-width="1"/>
-    <text x="340" y="100" font-family="Georgia, serif" font-size="13" font-weight="600" fill="#111111" text-anchor="middle">What gets said</text>
-    <text x="340" y="118" font-family="Georgia, serif" font-size="13" font-weight="600" fill="#111111" text-anchor="middle">out loud</text>
-    <text x="340" y="145" font-family="Inter, sans-serif" font-size="10.5" fill="#6B6B6B" text-anchor="middle">compressed into terms</text>
-    <text x="340" y="160" font-family="Inter, sans-serif" font-size="10.5" fill="#6B6B6B" text-anchor="middle">that assume shared context</text>
+    <rect x="245" y="45" width="190" height="130" rx="10" fill="#F2EFE9" stroke="#1C1B18" stroke-width="1"/>
+    <text x="340" y="100" font-family="Georgia, serif" font-size="13" font-weight="600" fill="#1C1B18" text-anchor="middle">What gets said</text>
+    <text x="340" y="118" font-family="Georgia, serif" font-size="13" font-weight="600" fill="#1C1B18" text-anchor="middle">out loud</text>
+    <text x="340" y="145" font-family="Inter, sans-serif" font-size="10.5" fill="#6B665E" text-anchor="middle">compressed into terms</text>
+    <text x="340" y="160" font-family="Inter, sans-serif" font-size="10.5" fill="#6B665E" text-anchor="middle">that assume shared context</text>
 
-    <text x="465" y="115" font-family="IBM Plex Mono, monospace" font-size="18" fill="#6B6B6B">→</text>
+    <text x="465" y="115" font-family="IBM Plex Mono, monospace" font-size="18" fill="#6B665E">→</text>
 
-    <rect x="490" y="45" width="190" height="130" rx="10" fill="#FFFFFF" stroke="#6B6B6B" stroke-width="1.5" stroke-dasharray="4 3"/>
-    <text x="585" y="100" font-family="Georgia, serif" font-size="13" font-weight="600" fill="#111111" text-anchor="middle">What an outsider</text>
-    <text x="585" y="118" font-family="Georgia, serif" font-size="13" font-weight="600" fill="#111111" text-anchor="middle">actually hears</text>
-    <text x="585" y="145" font-family="Inter, sans-serif" font-size="10.5" fill="#6B6B6B" text-anchor="middle">a guess, built from</text>
-    <text x="585" y="160" font-family="Inter, sans-serif" font-size="10.5" fill="#6B6B6B" text-anchor="middle">the name alone</text>
+    <rect x="490" y="45" width="190" height="130" rx="10" fill="#FAF8F5" stroke="#6B665E" stroke-width="1.5" stroke-dasharray="4 3"/>
+    <text x="585" y="100" font-family="Georgia, serif" font-size="13" font-weight="600" fill="#1C1B18" text-anchor="middle">What an outsider</text>
+    <text x="585" y="118" font-family="Georgia, serif" font-size="13" font-weight="600" fill="#1C1B18" text-anchor="middle">actually hears</text>
+    <text x="585" y="145" font-family="Inter, sans-serif" font-size="10.5" fill="#6B665E" text-anchor="middle">a guess, built from</text>
+    <text x="585" y="160" font-family="Inter, sans-serif" font-size="10.5" fill="#6B665E" text-anchor="middle">the name alone</text>
 
-    <text x="0" y="205" font-family="Inter, sans-serif" font-size="11" fill="#6B6B6B">Each arrow is a point where context quietly gets dropped, not deliberately, just unnoticed.</text>
+    <text x="0" y="205" font-family="Inter, sans-serif" font-size="11" fill="#6B665E">Each arrow is a point where context quietly gets dropped, not deliberately, just unnoticed.</text>
   </svg>
   <figcaption>The gap doesn't open all at once. It opens at each handoff, and nobody in the first box can see it happening.</figcaption>
 </figure>
