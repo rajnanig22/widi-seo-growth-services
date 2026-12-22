@@ -787,6 +787,10 @@
   }
   .sitefoot .sf-form button:hover { background: #000000 !important; }
   .sitefoot .sf-news-note { color: var(--ink-soft) !important; }
+  /* Starting pieces look like links: accent underline and an arrow, like other links on the site */
+  article ul.work a { display: inline !important; text-decoration: underline !important; text-decoration-color: var(--accent) !important; text-decoration-thickness: 1.5px !important; text-underline-offset: 4px !important; }
+  article ul.work a::after { content: " \2192"; color: var(--accent); text-decoration: none; display: inline-block; margin-left: 2px; }
+  article ul.work a:hover { color: var(--accent) !important; text-decoration-thickness: 2px !important; background: none !important; }
 </style>
 </head>
 <body>
