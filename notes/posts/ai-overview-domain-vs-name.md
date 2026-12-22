@@ -8,7 +8,7 @@ slug: "ai-overview-domain-vs-name"
 
 I ran two Google searches back to back last night. Same person, same intent, one word different.
 
-First search: my domain, widiginanjar.com. The AI Overview got it right, in detail. It described the site as my professional portfolio, correctly listed the four things I actually specialise in (NGO, B2B, hospitality, AI search), and cited the site itself as the source.
+First search: my domain, widiginanjar.com. The AI Overview got it right, in detail. It described the site as my professional portfolio, listed the four areas the site covered at the time (NGO, B2B, hospitality, AI search), and cited the site itself as the source.
 
 Second search: my name, Widi Ginanjar. No domain, just the name. The AI Overview came back completely different. It only pulled from LinkedIn, described me as someone working in "digital operations and community management," and never mentioned the SEO work at all. It even added a line saying if I meant a different Widi Ginanjar, to share more details, because there's a Wikipedia page for someone with a similar name and Google wasn't sure which one I meant.
 
@@ -16,19 +16,19 @@ Second search: my name, Widi Ginanjar. No domain, just the name. The AI Overview
 
 <figure>
 <svg viewBox="0 0 640 220" xmlns="http://www.w3.org/2000/svg">
-  <rect x="0" y="0" width="300" height="220" rx="10" fill="#FFFFFF" stroke="#E1DED4"/>
-  <text x="150" y="34" text-anchor="middle" font-family="ui-monospace, monospace" font-size="12" fill="#2F6F5E">search: widiginanjar.com</text>
-  <text x="150" y="70" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="#1C1F1B">Correctly describes</text>
-  <text x="150" y="92" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="#1C1F1B">the SEO consultancy</text>
-  <text x="150" y="130" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#565B54">source: widiginanjar.com</text>
+  <rect x="0" y="0" width="300" height="220" rx="10" fill="#F2F2F2" stroke="#111111" stroke-width="1.5"/>
+  <text x="150" y="34" text-anchor="middle" font-family="ui-monospace, monospace" font-size="12" fill="#111111">search: widiginanjar.com</text>
+  <text x="150" y="70" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="#111111">Correctly describes</text>
+  <text x="150" y="92" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="#111111">what the site covers</text>
+  <text x="150" y="130" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#6B6B6B">source: widiginanjar.com</text>
 
-  <rect x="340" y="0" width="300" height="220" rx="10" fill="#FFFFFF" stroke="#E1DED4"/>
-  <text x="490" y="34" text-anchor="middle" font-family="ui-monospace, monospace" font-size="12" fill="#2F6F5E">search: widi ginanjar</text>
-  <text x="490" y="70" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="#1C1F1B">Only describes the</text>
-  <text x="490" y="92" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="#1C1F1B">LinkedIn job history</text>
-  <text x="490" y="130" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#565B54">source: linkedin.com</text>
-  <text x="490" y="160" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" fill="#9A958A">+ a disclaimer about</text>
-  <text x="490" y="176" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" fill="#9A958A">a different person</text>
+  <rect x="340" y="0" width="300" height="220" rx="10" fill="#FFFFFF" stroke="#E4E4E4" stroke-width="1.5"/>
+  <text x="490" y="34" text-anchor="middle" font-family="ui-monospace, monospace" font-size="12" fill="#6B6B6B">search: widi ginanjar</text>
+  <text x="490" y="70" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="#111111">Only describes the</text>
+  <text x="490" y="92" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="#111111">LinkedIn job history</text>
+  <text x="490" y="130" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#6B6B6B">source: linkedin.com</text>
+  <text x="490" y="160" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" fill="#6B6B6B">+ a disclaimer about</text>
+  <text x="490" y="176" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" fill="#6B6B6B">a different person</text>
 </svg>
 <figcaption>Same person, two queries, two very different answers.</figcaption>
 </figure>
@@ -45,7 +45,7 @@ A name is a different kind of query entirely. Plenty of people share a name, so 
 
 ## Why this actually matters, not just as a curiosity
 
-If someone hears my name from a referral and looks me up instead of clicking a link, this is what they'd get: a description of a past job, not the consultancy I actually run now. That's a real gap between what I do and what shows up when someone searches for me directly, and it's a gap I wouldn't have known was this specific without actually testing it.
+If someone hears my name from a referral and looks me up instead of clicking a link, this is what they'd get: only an older job history, missing both the research and the search work on my own site. That's a real gap between what I do and what shows up when someone searches for me directly, and it's a gap I wouldn't have known was this specific without actually testing it.
 
 ## What I'm trying, without knowing yet if it'll work
 

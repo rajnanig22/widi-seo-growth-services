@@ -21,27 +21,27 @@ Most nonprofit homepages have a clear answer, and it's almost always the same on
 
 <figure>
 <svg viewBox="0 0 700 260" xmlns="http://www.w3.org/2000/svg">
-  <rect x="220" y="10" width="260" height="50" rx="8" fill="#2F6F5E"/>
-  <text x="350" y="40" text-anchor="middle" font-family="ui-monospace, monospace" font-size="14" fill="#FAFAF7">your homepage</text>
+  <rect x="220" y="10" width="260" height="50" rx="8" fill="#111111"/>
+  <text x="350" y="40" text-anchor="middle" font-family="ui-monospace, monospace" font-size="14" fill="#FFFFFF">your homepage</text>
 
-  <line x1="350" y1="60" x2="110" y2="130" stroke="#E1DED4" stroke-width="2"/>
-  <line x1="350" y1="60" x2="350" y2="130" stroke="#E1DED4" stroke-width="2"/>
-  <line x1="350" y1="60" x2="590" y2="130" stroke="#E1DED4" stroke-width="2"/>
+  <line x1="350" y1="60" x2="110" y2="130" stroke="#E4E4E4" stroke-width="2"/>
+  <line x1="350" y1="60" x2="350" y2="130" stroke="#E4E4E4" stroke-width="2"/>
+  <line x1="350" y1="60" x2="590" y2="130" stroke="#E4E4E4" stroke-width="2"/>
 
-  <rect x="20" y="130" width="180" height="110" rx="8" fill="#FFFFFF" stroke="#E1DED4"/>
-  <text x="110" y="158" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#2F6F5E">donor</text>
-  <text x="110" y="185" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#1C1F1B">"Is this</text>
-  <text x="110" y="203" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#1C1F1B">credible?"</text>
+  <rect x="20" y="130" width="180" height="110" rx="8" fill="#FFFFFF" stroke="#E4E4E4"/>
+  <text x="110" y="158" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#6B6B6B">donor</text>
+  <text x="110" y="185" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#111111">"Is this</text>
+  <text x="110" y="203" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#111111">credible?"</text>
 
-  <rect x="260" y="130" width="180" height="110" rx="8" fill="#FFFFFF" stroke="#E1DED4"/>
-  <text x="350" y="158" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#2F6F5E">beneficiary</text>
-  <text x="350" y="185" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#1C1F1B">"How do I</text>
-  <text x="350" y="203" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#1C1F1B">get help?"</text>
+  <rect x="260" y="130" width="180" height="110" rx="8" fill="#FFFFFF" stroke="#E4E4E4"/>
+  <text x="350" y="158" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#6B6B6B">beneficiary</text>
+  <text x="350" y="185" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#111111">"How do I</text>
+  <text x="350" y="203" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#111111">get help?"</text>
 
-  <rect x="500" y="130" width="180" height="110" rx="8" fill="#FFFFFF" stroke="#E1DED4"/>
-  <text x="590" y="158" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#2F6F5E">funder</text>
-  <text x="590" y="185" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#1C1F1B">"What's the</text>
-  <text x="590" y="203" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#1C1F1B">track record?"</text>
+  <rect x="500" y="130" width="180" height="110" rx="8" fill="#FFFFFF" stroke="#E4E4E4"/>
+  <text x="590" y="158" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#6B6B6B">funder</text>
+  <text x="590" y="185" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#111111">"What's the</text>
+  <text x="590" y="203" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#111111">track record?"</text>
 </svg>
 <figcaption>One homepage, three unrelated questions arriving at the same time.</figcaption>
 </figure>
