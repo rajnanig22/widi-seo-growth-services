@@ -1962,9 +1962,10 @@ def build_article(post, en_by_slug=None):
     # Side column, Aeon-like: the English summary as an open paragraph (it plays
     # the part of Aeon's author bio), then plain lines, then the tag as a topic link.
     # Each line shows only when the essay has the data.
-    side_bio_id = ('    <p class="side-bio"><strong>Widi Ginanjar</strong> bekerja di community programs dan applied research, '
-                   'terutama isu sustainability, kini bersama Bamboo Village Trust. Di luar itu, ia menulis esai pribadi dan catatan data publik. '
-                   '<a href="/about.html">Tentang saya <span aria-hidden="true">&rarr;</span></a></p>\n')
+    side_bio_id = ('    <p class="side-bio">Sejak 2016, <strong>Widi Ginanjar</strong> banyak bekerja di program pemberdayaan masyarakat dan field research, '
+                   'dari microfinance bersama YCAB, program waste management desa-desa Bali bersama Delterra, hingga program bambu untuk sustainable construction bersama Bamboo Village Trust. '
+                   'Ia menulis esai dari catatan lapangan, cerita pribadi, dan data. '
+                   '<a href="/about.html">Selengkapnya <span aria-hidden="true">&rarr;</span></a></p>\n')
     tldr_side = render_tldr_side_html(post.get("tldr_md", ""))
     side_extra = ""
     en = str(post.get("description_en") or "").strip()
@@ -1996,9 +1997,10 @@ def build_article(post, en_by_slug=None):
     lang_meta = (f' &middot; <span><a class="meta-lang" href="{en_href}" lang="en">Read in English &rarr;</a></span>'
                  if has_en else "")
     reply_subject = urllib.parse.quote("Tentang esai: " + title_raw)
-    author_line = ('<strong>Widi Ginanjar</strong> bekerja di community programs dan applied research, terutama isu sustainability, '
-                   'kini bersama Bamboo Village Trust. Di luar itu, ia menulis esai pribadi dan catatan data publik. '
-                   '<a href="/about.html">Tentang saya <span aria-hidden="true">&rarr;</span></a>')
+    author_line = ('Sejak 2016, <strong>Widi Ginanjar</strong> banyak bekerja di program pemberdayaan masyarakat dan field research, '
+                   'dari microfinance bersama YCAB, program waste management desa-desa Bali bersama Delterra, hingga program bambu untuk sustainable construction bersama Bamboo Village Trust. '
+                   'Ia menulis esai dari catatan lapangan, cerita pribadi, dan data. '
+                   '<a href="/about.html">Selengkapnya <span aria-hidden="true">&rarr;</span></a>')
     reply_line = (f'Ada koreksi data, cerita lapangan serupa, atau sudut pandang lain? Tulis langsung lewat '
                   f'<a href="mailto:hello@widiginanjar.com?subject={reply_subject}" '
                   f'onclick="gtag(\'event\',\'essay_end_click\',{{\'action\':\'reply_email\'}});">email</a> atau sapa di '
@@ -2103,9 +2105,10 @@ def build_en_article(post, id_by_slug, en_by_id_slug):
     read_time = reading_time_en(post["body_md"])
     word_count = "{:,}".format(len(re.findall(r"\w+", post["body_md"])))
 
-    side_bio_en = ('    <p class="side-bio"><strong>Widi Ginanjar</strong> works on community programs and applied research, '
-                   'mostly on sustainability, currently with Bamboo Village Trust. Alongside that work, he writes personal essays and public-data notes. '
-                   '<a href="/about.html">About <span aria-hidden="true">&rarr;</span></a></p>\n')
+    side_bio_en = ('    <p class="side-bio">Since 2016, <strong>Widi Ginanjar</strong> has worked mostly on community development programs and field research, '
+                   'from microfinance with YCAB and village waste management in Bali with Delterra, to a bamboo program for sustainable construction with Bamboo Village Trust. '
+                   'He writes essays from field notes, personal stories and data. '
+                   '<a href="/about.html">More about me <span aria-hidden="true">&rarr;</span></a></p>\n')
     tldr_side = render_tldr_side_html(post.get("tldr_md", ""))
     side_extra = ""
     if id_post:
@@ -2132,9 +2135,10 @@ def build_en_article(post, id_by_slug, en_by_id_slug):
     lang_meta = (f' &middot; <span><a class="meta-lang" href="/writing/{html.escape(id_slug, quote=True)}.html" '
                  f'lang="id">Baca dalam Bahasa Indonesia &rarr;</a></span>' if id_post else "")
     reply_subject = urllib.parse.quote("On essay: " + title_raw)
-    author_line = ('<strong>Widi Ginanjar</strong> works on community programs and applied research, mostly on sustainability, '
-                   'currently with Bamboo Village Trust. Alongside that work, he writes personal essays and public-data notes. '
-                   '<a href="/about.html">About <span aria-hidden="true">&rarr;</span></a>')
+    author_line = ('Since 2016, <strong>Widi Ginanjar</strong> has worked mostly on community development programs and field research, '
+                   'from microfinance with YCAB and village waste management in Bali with Delterra, to a bamboo program for sustainable construction with Bamboo Village Trust. '
+                   'He writes essays from field notes, personal stories and data. '
+                   '<a href="/about.html">More about me <span aria-hidden="true">&rarr;</span></a>')
     reply_line = (f'Have a field note, data correction, or a different angle? Write to me by '
                   f'<a href="mailto:hello@widiginanjar.com?subject={reply_subject}" '
                   f'onclick="gtag(\'event\',\'essay_end_click\',{{\'action\':\'reply_email\'}});">email</a> or on '
