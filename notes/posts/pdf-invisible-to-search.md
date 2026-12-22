@@ -59,11 +59,9 @@ There's a second problem underneath the indexing one. Every time you make someon
 
 Not abandoning the PDF entirely, some funders still expect one, and it has real value as an archival, printable document. The fix is narrower: pull your strongest 3 to 4 findings out of the PDF and publish them as their own short HTML pages or articles. Give each one a clear heading, a specific number, and a real sentence describing what changed. Keep the full PDF linked from there for anyone who wants the complete picture.
 
-I don't know how much traffic this recovers for any specific organisation, that depends on too many variables to promise a number. What I do know is that right now, the best evidence most mission-driven orgs have is sitting in the one format that's hardest for anything automated to find. Moving that evidence onto pages people can actually find is a big part of [how I approach SEO for NGOs](/services/ngo.html).
-
-<hr class="rule">
+I don't know how much traffic this recovers for any specific organisation, that depends on too many variables to promise a number. What I do know is that right now, the best evidence most mission-driven orgs have is sitting in the one format that's hardest for anything automated to find. Moving that evidence onto pages people can actually find is a big part of [how I approach SEO for NGOs](/services/).
 
 <div class="cta-box">
-  <p><strong>Want to know if your reporting is actually visible, or just well-designed?</strong> I offer a free 30-minute look.</p>
-  <p class="cta-detail">You'll walk away with one concrete finding, whether or not we end up working together. <a href="mailto:hello@widiginanjar.com" onclick="gtag('event','contact_click',{'method':'email','location':'notes_cta'});">Get in touch</a> or <a href="/book.html" onclick="gtag('event','contact_click',{'method':'booking','location':'notes_cta'});">book a call</a>.</p>
+  <p><strong>Wondering whether your key reports and research are actually discoverable in search and AI answers?</strong></p>
+  <p class="cta-detail">Send the URL and a short note to <a href="mailto:hello@widiginanjar.com" onclick="gtag('event','contact_click',{'method':'email','location':'notes_cta'});">hello@widiginanjar.com</a>, or see <a href="/services/">how I approach search diagnostics</a>.</p>
 </div>

@@ -77,9 +77,7 @@ I didn't find a clean rule here. What I found is that **almost every organisatio
 - [The SEO Checklist for NGOs With No Marketing Team](/notes/seo-checklist-ngo-no-marketing-team.html)
 - [Grantmakers Check Your NGO Website Before Your Impact Report](/notes/grantmakers-check-your-website-first.html)
 
-<hr class="rule">
-
 <div class="cta-box">
-  <p><strong>If this kind of pattern-checking is useful, I do more of it than just write about it.</strong></p>
-  <p class="cta-detail">If you'd rather have someone check what your own organisation's traffic actually says, <a href="mailto:hello@widiginanjar.com" onclick="gtag('event','contact_click',{'method':'email','location':'notes_cta'});">get in touch</a> or <a href="/book.html" onclick="gtag('event','contact_click',{'method':'booking','location':'notes_cta'});">book a call</a>, no pressure either way.</p>
+  <p><strong>Want a second pair of eyes on what your own organisation's traffic patterns say?</strong></p>
+  <p class="cta-detail">Send the URL and a short note to <a href="mailto:hello@widiginanjar.com" onclick="gtag('event','contact_click',{'method':'email','location':'notes_cta'});">hello@widiginanjar.com</a>, or see <a href="/services/">how I approach search diagnostics</a>.</p>
 </div>

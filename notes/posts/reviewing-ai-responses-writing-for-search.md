@@ -48,9 +48,7 @@ If the main claim still lands without needing what came before it, it's more lik
 
 It's a small habit, one sentence at a time, not a full rewrite of a site. But it's the difference between a sentence AI can quote correctly and one it quotes half of.
 
-<hr class="rule">
-
 <div class="cta-box">
-  <p><strong>Want a second opinion on whether your content is written the way AI systems actually read it?</strong> I offer a free 30-minute look.</p>
-  <p class="cta-detail">You'll walk away with one concrete finding, whether or not we end up working together. <a href="mailto:hello@widiginanjar.com" onclick="gtag('event','contact_click',{'method':'email','location':'notes_cta'});">Get in touch</a> or <a href="/book.html" onclick="gtag('event','contact_click',{'method':'booking','location':'notes_cta'});">book a call</a>.</p>
+  <p><strong>Want a second opinion on whether your key pages are structured clearly enough for AI tools to cite?</strong></p>
+  <p class="cta-detail">Send the URL and a short note to <a href="mailto:hello@widiginanjar.com" onclick="gtag('event','contact_click',{'method':'email','location':'notes_cta'});">hello@widiginanjar.com</a>, or see <a href="/services/">how I approach search diagnostics</a>.</p>
 </div>

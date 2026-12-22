@@ -71,9 +71,7 @@ Impact reporting compounds the problem. [Research cited by Charity Navigator](ht
 
 The uncomfortable part is that this kind of gap is invisible from the inside. Nobody at the organisation is doing anything wrong day to day. The programmes are running, the reports are being written, the partnerships are real. The gap only shows up when you look at the site the way an outside evaluator does: quickly, skeptically, and without the context everyone internally already has.
 
-<hr class="rule">
-
 <div class="cta-box">
-  <p><strong>If you run comms or ops for an NGO or mission-driven team</strong>, I offer a free 30-minute look at your site.</p>
-  <p class="cta-detail">You'll walk away with one concrete finding either way, whether or not we end up working together. <a href="mailto:hello@widiginanjar.com" onclick="gtag('event','contact_click',{'method':'email','location':'notes_cta'});">Get in touch</a> or <a href="/book.html" onclick="gtag('event','contact_click',{'method':'booking','location':'notes_cta'});">book a call</a>, or see the <a href="/services/ngo.html">full NGO service page</a> for more anonymised examples.</p>
+  <p><strong>Running communications or operations for an NGO whose website has not been checked in a while?</strong></p>
+  <p class="cta-detail">Send the URL and a short note to <a href="mailto:hello@widiginanjar.com" onclick="gtag('event','contact_click',{'method':'email','location':'notes_cta'});">hello@widiginanjar.com</a>, or see <a href="/services/">how I approach search diagnostics</a>.</p>
 </div>

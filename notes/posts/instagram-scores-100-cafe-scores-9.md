@@ -32,9 +32,7 @@ Every piece of SEO copy fell into one of two buckets: invisible (meta tags, sche
 
 None of this means every business needs its own site. Plenty of small, local operations do fine on Instagram and word of mouth alone, borrowing a platform's authority is a reasonable trade if that's as far as the ambition goes. It stops being enough when there's a specific problem only a website can fix. A line of code telling Google "this is a distinct business, not the other one with a similar name" has nowhere to live on a social profile. Neither does the intent behind someone typing a search into Google, which is a different crowd from someone scrolling Instagram.
 
-<hr class="rule">
-
 <div class="cta-box">
-  <p><strong>Curious what a quick audit would find on your own site?</strong> I offer a free 30-minute look, hospitality, B2B, or NGO.</p>
-  <p class="cta-detail">You'll walk away with one concrete finding either way, whether or not we end up working together. <a href="mailto:hello@widiginanjar.com" onclick="gtag('event','contact_click',{'method':'email','location':'notes_cta'});">Get in touch</a> or <a href="/book.html" onclick="gtag('event','contact_click',{'method':'booking','location':'notes_cta'});">book a call</a>.</p>
+  <p><strong>Want a plain-language diagnostic on what is holding your site back in search?</strong></p>
+  <p class="cta-detail">Send the URL and a short note to <a href="mailto:hello@widiginanjar.com" onclick="gtag('event','contact_click',{'method':'email','location':'notes_cta'});">hello@widiginanjar.com</a>, or see <a href="/services/">how I approach search diagnostics</a>.</p>
 </div>

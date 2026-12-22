@@ -39,11 +39,9 @@ If your programmes, impact reports, and about page don't link to one another, bo
 
 ## 6. Say what you do the way people would actually search for it
 
-NGOs often describe their work in the language of the mission ("empowering resilient futures") rather than the language a search engine, or a person, would type in ("clean water access rural Java"). Both can exist on the same page. Just make sure the plain version is somewhere too. That gap, between mission language and search language, is most of what I look at when I [work on SEO for NGOs](/services/ngo.html).
-
-<hr class="rule">
+NGOs often describe their work in the language of the mission ("empowering resilient futures") rather than the language a search engine, or a person, would type in ("clean water access rural Java"). Both can exist on the same page. Just make sure the plain version is somewhere too. That gap, between mission language and search language, is most of what I look at when I [work on SEO for NGOs](/services/).
 
 <div class="cta-box">
-  <p><strong>Want a second pair of eyes on your site?</strong> I offer a free 30-minute look, no obligation either way.</p>
-  <p class="cta-detail">You'll walk away with one concrete finding, whether or not we end up working together. <a href="mailto:hello@widiginanjar.com" onclick="gtag('event','contact_click',{'method':'email','location':'notes_cta'});">Get in touch</a> or <a href="/book.html" onclick="gtag('event','contact_click',{'method':'booking','location':'notes_cta'});">book a call</a>.</p>
+  <p><strong>Want a second pair of eyes on your organisation's site?</strong></p>
+  <p class="cta-detail">Send the URL and a short note to <a href="mailto:hello@widiginanjar.com" onclick="gtag('event','contact_click',{'method':'email','location':'notes_cta'});">hello@widiginanjar.com</a>, or see <a href="/services/">how I approach search diagnostics</a>.</p>
 </div>

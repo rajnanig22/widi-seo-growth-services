@@ -43,9 +43,7 @@ Pull up your own listings in an incognito window and actually read the grey text
 
 Worth checking next time you're auditing anything, not just for new pages, for pages that are already ranking well but underperforming on clicks. **Position #1 doesn't mean the work is done if the click-through rate says otherwise.**
 
-<hr class="rule">
-
 <div class="cta-box">
-  <p><strong>If you're not sure whether your own top-ranking pages are quietly leaking clicks like this,</strong> I offer a free 30-minute look at your site.</p>
-  <p class="cta-detail">You'll walk away with one concrete finding either way, whether or not we end up working together. <a href="mailto:hello@widiginanjar.com" onclick="gtag('event','contact_click',{'method':'email','location':'notes_cta'});">Get in touch</a> or <a href="/book.html" onclick="gtag('event','contact_click',{'method':'booking','location':'notes_cta'});">book a call</a>, or see the <a href="/services/hospitality.html">full Hospitality service page</a> for more anonymised examples.</p>
+  <p><strong>Wondering whether your top-ranking pages are quietly losing clicks in search results?</strong></p>
+  <p class="cta-detail">Send the URL and a short note to <a href="mailto:hello@widiginanjar.com" onclick="gtag('event','contact_click',{'method':'email','location':'notes_cta'});">hello@widiginanjar.com</a>, or see <a href="/services/">how I approach search diagnostics</a>.</p>
 </div>

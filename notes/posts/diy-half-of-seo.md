@@ -65,9 +65,7 @@ That's the difference between reading a list of fixes and knowing which one chan
 
 **The checklist is free. Knowing which line on it matters isn't.**
 
-<hr class="rule">
-
 <div class="cta-box">
-  <p><strong>Curious what's actually urgent on your own site, versus what just looks urgent?</strong> I offer a free 30-minute look.</p>
-  <p class="cta-detail">You'll walk away with one concrete finding, whether or not we end up working together. <a href="mailto:hello@widiginanjar.com" onclick="gtag('event','contact_click',{'method':'email','location':'notes_cta'});">Get in touch</a> or <a href="/book.html" onclick="gtag('event','contact_click',{'method':'booking','location':'notes_cta'});">book a call</a>.</p>
+  <p><strong>Unsure which technical issues on your site actually matter versus which ones just look urgent?</strong></p>
+  <p class="cta-detail">Send the URL and a short note to <a href="mailto:hello@widiginanjar.com" onclick="gtag('event','contact_click',{'method':'email','location':'notes_cta'});">hello@widiginanjar.com</a>, or see <a href="/services/">how I approach search diagnostics</a>.</p>
 </div>

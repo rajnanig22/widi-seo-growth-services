@@ -13,7 +13,7 @@ The execution was never the hard part, even before AI. Writing a meta descriptio
 
 **Relationships don't scale the way content does.** A tool can generate a hundred outreach emails in an afternoon. It can't get someone to actually respond, trust the person writing it, and link back organically because they wanted to, not because they were paid to. The backlink work I've done that actually moved a domain's authority came from individual conversations, not volume.
 
-Proof beats claims, and proof takes longer to fake than a promise does. What's harder to fabricate than "I can improve your rankings" is **a specific, checkable finding**: this canonical tag was misdirecting authority, this staging folder was exposed, this is what changed after it was fixed. That's why [every service page here](/services/) leads with real, anonymised examples, not testimonials.
+Proof beats claims, and proof takes longer to fake than a promise does. What's harder to fabricate than "I can improve your rankings" is **a specific, checkable finding**: this canonical tag was misdirecting authority, this staging folder was exposed, this is what changed after it was fixed. That's why the write-ups in [SEO Notes](/notes/) focus on concrete, checkable findings rather than testimonials.
 
 ## Where the transferable part comes from
 

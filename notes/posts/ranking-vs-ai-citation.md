@@ -52,9 +52,7 @@ My best guess, and it is a guess, is that LinkedIn simply has more history behin
 
 So what do I actually do about it, other than write a note about it? Keep the site fast and easy for anything crawling it to parse. Keep the metadata honest and specific rather than generic. And let the rest, the mentions, the links, the general sense across the internet that this is a real, consistent person, accumulate over time. It's not a glamorous answer. It's also exactly what I'd tell a client sitting in the same spot.
 
-<hr class="rule">
-
 <div class="cta-box">
-  <p><strong>Curious whether your own site would show up the same way?</strong> I offer a free 30-minute look at your site's AI-citability.</p>
-  <p class="cta-detail">You'll walk away with one concrete finding either way, whether or not we end up working together. <a href="mailto:hello@widiginanjar.com" onclick="gtag('event','contact_click',{'method':'email','location':'notes_cta'});">Get in touch</a> or <a href="/book.html" onclick="gtag('event','contact_click',{'method':'booking','location':'notes_cta'});">book a call</a>, or see the <a href="/services/ai-search-era.html">full AI Search Era service page</a>.</p>
+  <p><strong>Curious how your organisation shows up in AI answers compared with standard Google results?</strong></p>
+  <p class="cta-detail">Send the URL and a short note to <a href="mailto:hello@widiginanjar.com" onclick="gtag('event','contact_click',{'method':'email','location':'notes_cta'});">hello@widiginanjar.com</a>, or see <a href="/services/">how I approach search diagnostics</a>.</p>
 </div>

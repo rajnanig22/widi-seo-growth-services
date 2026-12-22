@@ -48,8 +48,7 @@ It's a smaller fix than it probably sounds. It didn't solve the bigger tension b
 
 People talk about bold and safe like two ends of one dial, and I don't think that's quite right. **They're really answers to three different questions.** Does this content actually show the size of the problem. Does the framing make people think, or does it just point a finger. And does this organisation's own position, who it works with, who it depends on, change what it can say in public without hurting itself. **Squashing all three into "should we tone this down" is how good feedback ends up sounding like someone just getting cold feet.**
 
----
-
-**If your own team has ever argued over one closing line and couldn't quite say why,** I offer a free 30-minute look at how your public content reads from the outside.
-
-You'll walk away with one concrete finding either way, whether or not we end up working together. [Get in touch](mailto:hello@widiginanjar.com) or [book a call](https://widiginanjar.com/book.html), or see the [full NGO service page](https://widiginanjar.com/services/ngo.html) for more anonymised examples.
+<div class="cta-box">
+  <p><strong>Want an outside read on how your organisation's public pages land with funders, partners, and first-time readers?</strong></p>
+  <p class="cta-detail">Send the URL and a short note to <a href="mailto:hello@widiginanjar.com" onclick="gtag('event','contact_click',{'method':'email','location':'notes_cta'});">hello@widiginanjar.com</a>, or see <a href="/services/">how I approach search diagnostics</a>.</p>
+</div>
