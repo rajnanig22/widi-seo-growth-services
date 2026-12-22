@@ -4,7 +4,8 @@ subtitle: "Soal atasan yang micromanage, dan belajar menahan diri"
 seo_title: "Atasan yang Micromanage, Dilihat dari Tengah"
 description: "Ciri atasan yang micromanage, rasanya terjepit di tengah, kapan resign itu wajar, dan satu telepon yang tidak jadi aku lakukan."
 tag: esai pribadi
-topic: Work
+topic: "Economy & Work"
+subtopic: "Management & Organizations"
 date: 2026-12-10
 slug: atasan-yang-ingin-memutuskan-semuanya
 question: "Kenapa organisasi yang semua urusannya lewat satu orang justru tidak punya pemimpin?"
