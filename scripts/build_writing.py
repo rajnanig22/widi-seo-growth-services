@@ -60,6 +60,31 @@ OUTPUT_DIR = os.path.join(ROOT, "writing")
 EN_OUTPUT_DIR = os.path.join(OUTPUT_DIR, "en")
 SITE_URL = "https://widiginanjar.com"
 GA_ID = "G-XMWESDJT49"
+# Optional public key from https://appreciate-button.com (e.g. "pk_...").
+# Leave empty for instant monochrome Like toggle + GA4 tracking; paste your "pk_..." key
+# anytime to show the live cross-reader appreciation count automatically.
+APPRECIATE_KEY = os.environ.get("APPRECIATE_KEY", "").strip()
+
+
+def render_appreciate_widget(slug, like_label, liked_label):
+    if APPRECIATE_KEY:
+        key_esc = html.escape(APPRECIATE_KEY, quote=True)
+        lbl_esc = html.escape(like_label, quote=True)
+        return (
+            f'          <appreciate-button data-key="{key_esc}" data-label="{lbl_esc}"></appreciate-button>\n'
+            '          <script src="https://appreciate-button.com/widget.js" async></script>\n'
+        )
+    slug_esc = html.escape(slug, quote=True)
+    def_esc = html.escape(like_label, quote=True)
+    lkd_esc = html.escape(liked_label, quote=True)
+    return (
+        f'          <button type="button" class="like-btn" data-slug="{slug_esc}" '
+        f'data-default="{def_esc}" data-liked="{lkd_esc}" aria-pressed="false">\n'
+        '            <svg class="heart-outline" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>\n'
+        '            <svg class="heart-solid" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>\n'
+        f'            <span class="like-text">{html.escape(like_label)}</span>\n'
+        '          </button>\n'
+    )
 
 # Month names, so the script does not depend on the server locale.
 MONTHS_ID = [
@@ -491,6 +516,25 @@ ARTICLE_TEMPLATE = HEAD_COMMON + """
   /* Aeon-style Small Caps section transitions (replacing mid-essay <hr> dividers while keeping endnote <hr>) */
   article p.sec-open { margin-top: 2.4em !important; }
   article p.sec-open .lead-in { text-transform: uppercase; font-size: 0.80em; letter-spacing: 0.085em; font-weight: 600; color: var(--ink); }
+  /* End-of-essay Aeon colophon: quiet correspondence line + 1-click appreciate + clean text share strip */
+  .essay-colophon { margin: 40px 0 0; padding: 24px 0; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); }
+  .author-line + .essay-colophon { margin-top: 24px; }
+  .essay-colophon .reply-line { font-family: var(--serif); font-style: italic; font-size: 17.5px; line-height: 1.52; color: #333333; margin: 0 0 18px; padding: 0; border: 0; }
+  .essay-colophon .reply-line a { font-style: normal; color: var(--ink); text-decoration: underline; text-decoration-color: #999999; text-underline-offset: 4px; }
+  .essay-colophon .reply-line a:hover { text-decoration-color: var(--ink); }
+  .colophon-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 16px; }
+  .like-btn { display: inline-flex; align-items: center; gap: 8px; padding: 6px 13px; border: 1px solid #CCCCCC; border-radius: 0; background: #FFFFFF; color: var(--ink); font-family: var(--sans); font-size: 13.5px; font-weight: 500; cursor: pointer; transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease; }
+  .like-btn:hover { border-color: var(--ink); }
+  .like-btn .heart-solid { display: none; }
+  .like-btn.is-liked { background: var(--ink); border-color: var(--ink); color: #FFFFFF; }
+  .like-btn.is-liked .heart-outline { display: none; }
+  .like-btn.is-liked .heart-solid { display: inline-block; }
+  appreciate-button { --appreciate-size: 1.35rem; --appreciate-default: #6B6B6B; --appreciate-hover: #111111; --appreciate-clicked: #111111; --appreciate-full: #111111; }
+  .colophon-share { display: inline-flex; align-items: center; gap: 10px; font-family: var(--sans); font-size: 13px; color: var(--ink-soft); }
+  .colophon-share .share-prefix { font-family: var(--mono); font-size: 11.5px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-soft); }
+  .colophon-share .share-link { background: none; border: 0; padding: 0; font: inherit; font-weight: 500; color: var(--ink); text-decoration: underline; text-decoration-color: #BDBDBD; text-underline-offset: 4px; cursor: pointer; }
+  .colophon-share .share-link:hover { text-decoration-color: var(--ink); }
+  .colophon-share .share-dot { color: #CCCCCC; }
 </style>
 </head>
 <body>
@@ -513,11 +557,19 @@ ARTICLE_TEMPLATE = HEAD_COMMON + """
   </article>
 %%NOTE_BLOCK%%
   <p class="author-line">%%AUTHOR_LINE%%</p>
-  <p class="reply-line">%%REPLY_LINE%%</p>
-  <div class="end-actions">
-    <a class="btn btn-primary" href="/writing/" onclick="gtag('event','essay_end_click',{'action':'more_essays'});">%%MORE_ESSAYS_LABEL%% <span aria-hidden="true">&rarr;</span></a>
-    <a class="btn" href="%%WA_SHARE%%" target="_blank" rel="noopener noreferrer" onclick="gtag('event','essay_end_click',{'action':'share_whatsapp'});">%%WA_LABEL%%</a>
-  </div>
+  <section class="essay-colophon" aria-label="%%COLOPHON_ARIA%%">
+    <p class="reply-line">%%REPLY_LINE%%</p>
+    <div class="colophon-bar">
+      <div class="colophon-like">
+%%APPRECIATE_WIDGET%%      </div>
+      <div class="colophon-share">
+        <span class="share-prefix">%%SHARE_PREFIX%%</span>
+        <button type="button" class="share-link copy-url-btn" data-url="%%CANONICAL%%" data-default="%%COPY_LABEL%%" data-copied="%%COPIED_LABEL%%">%%COPY_LABEL%%</button>
+        <span class="share-dot" aria-hidden="true">&middot;</span>
+        <a class="share-link" href="%%WA_SHARE%%" target="_blank" rel="noopener noreferrer" onclick="gtag('event','essay_end_click',{'action':'share_whatsapp'});">WhatsApp</a>
+      </div>
+    </div>
+  </section>
   </div>
 %%RELATED%%</div>
 
@@ -531,6 +583,49 @@ ARTICLE_TEMPLATE = HEAD_COMMON + """
     }
     window.addEventListener('scroll', check, { passive: true });
     b.addEventListener('click', function (e) { e.preventDefault(); window.scrollTo({ top: 0, behavior: 'smooth' }); });
+  })();
+  (function () {
+    var lb = document.querySelector('.like-btn');
+    if (lb) {
+      var slug = lb.getAttribute('data-slug') || 'essay';
+      var key = 'wg_like_' + slug;
+      var txt = lb.querySelector('.like-text');
+      function syncLike(on) {
+        lb.classList.toggle('is-liked', on);
+        lb.setAttribute('aria-pressed', on ? 'true' : 'false');
+        if (txt) txt.textContent = lb.getAttribute(on ? 'data-liked' : 'data-default') || '';
+      }
+      try { if (localStorage.getItem(key) === '1') syncLike(true); } catch (e) {}
+      lb.addEventListener('click', function () {
+        var next = !lb.classList.contains('is-liked');
+        syncLike(next);
+        try { if (next) localStorage.setItem(key, '1'); else localStorage.removeItem(key); } catch (e) {}
+        if (next && typeof gtag === 'function') gtag('event', 'essay_end_click', { 'action': 'appreciate', 'essay': slug });
+      });
+    }
+    var cb = document.querySelector('.copy-url-btn');
+    if (cb) {
+      var timer = null;
+      cb.addEventListener('click', function () {
+        var url = cb.getAttribute('data-url') || window.location.href;
+        function done() {
+          cb.textContent = '\u2713 ' + (cb.getAttribute('data-copied') || 'Tersalin');
+          if (timer) clearTimeout(timer);
+          timer = setTimeout(function () { cb.textContent = cb.getAttribute('data-default') || 'Salin tautan'; }, 2200);
+          if (typeof gtag === 'function') gtag('event', 'essay_end_click', { 'action': 'copy_link' });
+        }
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(url).then(done, done);
+        } else {
+          var ta = document.createElement('textarea');
+          ta.value = url; ta.style.position = 'fixed'; ta.style.opacity = '0';
+          document.body.appendChild(ta); ta.select();
+          try { document.execCommand('copy'); } catch (e) {}
+          document.body.removeChild(ta);
+          done();
+        }
+      });
+    }
   })();
 </script>
 
@@ -1157,11 +1252,11 @@ def build_article(post, en_by_slug=None):
     author_line = ('<strong>Widi Ginanjar</strong> bekerja di community programs dan applied research, terutama isu sustainability, '
                    'kini bersama Bamboo Village Trust. Di luar itu, ia menulis esai pribadi dan catatan data publik. '
                    '<a href="/about.html">Tentang saya <span aria-hidden="true">&rarr;</span></a>')
-    reply_line = (f'Punya cerita serupa, atau pendapat lain? Kirim lewat '
+    reply_line = (f'Ada koreksi data, cerita lapangan serupa, atau sudut pandang lain? Tulis langsung lewat '
                   f'<a href="mailto:hello@widiginanjar.com?subject={reply_subject}" '
-                  f'onclick="gtag(\'event\',\'essay_end_click\',{{\'action\':\'reply_email\'}});">email</a> atau '
+                  f'onclick="gtag(\'event\',\'essay_end_click\',{{\'action\':\'reply_email\'}});">email</a> atau sapa di '
                   f'<a href="https://ig.me/m/wdwynson" target="_blank" rel="noopener noreferrer" '
-                  f'onclick="gtag(\'event\',\'essay_end_click\',{{\'action\':\'reply_instagram\'}});">DM Instagram</a>.')
+                  f'onclick="gtag(\'event\',\'essay_end_click\',{{\'action\':\'reply_instagram\'}});">Instagram</a>.')
 
     page = fill(ARTICLE_TEMPLATE, {
         "HTML_LANG": "id",
@@ -1172,8 +1267,11 @@ def build_article(post, en_by_slug=None):
         "SIDE_ARIA": "Tentang esai ini",
         "AUTHOR_LINE": author_line,
         "REPLY_LINE": reply_line,
-        "MORE_ESSAYS_LABEL": "Baca esai lainnya",
-        "WA_LABEL": "Bagikan ke WhatsApp",
+        "COLOPHON_ARIA": "Tanggapan dan bagikan",
+        "APPRECIATE_WIDGET": render_appreciate_widget(slug, "Apresiasi", "Diapresiasi"),
+        "SHARE_PREFIX": "Bagikan:",
+        "COPY_LABEL": "Salin tautan",
+        "COPIED_LABEL": "Tautan tersalin",
         "TOP_ARIA": "Kembali ke atas",
         "TOP_LABEL": "Ke atas",
         "GA_ID": GA_ID,
@@ -1286,11 +1384,11 @@ def build_en_article(post, id_by_slug, en_by_id_slug):
     author_line = ('<strong>Widi Ginanjar</strong> works on community programs and applied research, mostly on sustainability, '
                    'currently with Bamboo Village Trust. Alongside that work, he writes personal essays and public-data notes. '
                    '<a href="/about.html">About <span aria-hidden="true">&rarr;</span></a>')
-    reply_line = (f'Have a similar story, or a different take? Send a note by '
+    reply_line = (f'Have a field note, data correction, or a different angle? Write to me by '
                   f'<a href="mailto:hello@widiginanjar.com?subject={reply_subject}" '
-                  f'onclick="gtag(\'event\',\'essay_end_click\',{{\'action\':\'reply_email\'}});">email</a> or '
+                  f'onclick="gtag(\'event\',\'essay_end_click\',{{\'action\':\'reply_email\'}});">email</a> or on '
                   f'<a href="https://ig.me/m/wdwynson" target="_blank" rel="noopener noreferrer" '
-                  f'onclick="gtag(\'event\',\'essay_end_click\',{{\'action\':\'reply_instagram\'}});">Instagram DM</a>.')
+                  f'onclick="gtag(\'event\',\'essay_end_click\',{{\'action\':\'reply_instagram\'}});">Instagram</a>.')
 
     page = fill(ARTICLE_TEMPLATE, {
         "HTML_LANG": "en",
@@ -1301,8 +1399,11 @@ def build_en_article(post, id_by_slug, en_by_id_slug):
         "SIDE_ARIA": "About this essay",
         "AUTHOR_LINE": author_line,
         "REPLY_LINE": reply_line,
-        "MORE_ESSAYS_LABEL": "More essays",
-        "WA_LABEL": "Share on WhatsApp",
+        "COLOPHON_ARIA": "Feedback and share",
+        "APPRECIATE_WIDGET": render_appreciate_widget(slug, "Appreciate", "Appreciated"),
+        "SHARE_PREFIX": "Share:",
+        "COPY_LABEL": "Copy link",
+        "COPIED_LABEL": "Link copied",
         "TOP_ARIA": "Back to top",
         "TOP_LABEL": "Top",
         "GA_ID": GA_ID,
