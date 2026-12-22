@@ -43,7 +43,7 @@ SERVICE_PAGES = []
 
 LLMS_HEADER = """# Widi Ginanjar
 
-> Applied sustainability research, field notes, and public-data essays from Indonesia, with occasional plain-language SEO audits and website structure reviews on the side. Background in community-based sustainability programs (Bamboo Village Trust, Delterra, YCAB, BIDUK) and search growth (BetterPic, Runflow).
+> Applied sustainability research, field notes, and public-data essays from Indonesia, with occasional plain-language SEO audits and website structure reviews on the side. Background in community-based sustainability programs (Bamboo Village Trust, Delterra, YCAB, BIDUK) and past part-time work in search growth (BetterPic, Runflow).
 """
 
 
