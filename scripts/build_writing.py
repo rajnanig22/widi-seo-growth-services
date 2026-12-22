@@ -1012,13 +1012,13 @@ ARTICLE_TEMPLATE = HEAD_COMMON + """
 
 INDEX_TEMPLATE = HEAD_COMMON + """
 <title>Essays | Widi Ginanjar</title>
-<meta name="description" content="Esai pribadi dan catatan lapangan dari Widi Ginanjar, dalam Bahasa Indonesia.">
+<meta name="description" content="Esai pribadi, catatan lapangan, dan esai data dari Widi Ginanjar, dalam Bahasa Indonesia, beberapa juga dalam bahasa Inggris.">
 <link rel="canonical" href="%%SITE_URL%%/writing/">
 <link rel="alternate" type="application/rss+xml" title="Esai Widi Ginanjar" href="/writing/feed.xml">
 
 <meta property="og:type" content="website">
 <meta property="og:title" content="Essays | Widi Ginanjar">
-<meta property="og:description" content="Esai pribadi dan catatan lapangan, dalam Bahasa Indonesia.">
+<meta property="og:description" content="Esai pribadi, catatan lapangan, dan esai data, dalam Bahasa Indonesia, beberapa juga dalam bahasa Inggris.">
 <meta property="og:url" content="%%SITE_URL%%/writing/">
 <meta property="og:image" content="%%SITE_URL%%/og-home.jpg?v=3">
 <meta property="og:locale" content="id_ID">
@@ -1031,7 +1031,7 @@ INDEX_TEMPLATE = HEAD_COMMON + """
   "@type": "CollectionPage",
   "name": "Essays | Widi Ginanjar",
   "url": "%%SITE_URL%%/writing/",
-  "description": "Esai pribadi dan catatan lapangan dari Widi Ginanjar, dalam Bahasa Indonesia.",
+  "description": "Esai pribadi, catatan lapangan, dan esai data dari Widi Ginanjar, dalam Bahasa Indonesia, beberapa juga dalam bahasa Inggris.",
   "inLanguage": "id",
   "author": {
     "@type": "Person",
@@ -1627,7 +1627,7 @@ INDEX_TEMPLATE = HEAD_COMMON + """
 %%NAV%%
 <div class="wrap">
   <h1>Essays</h1>
-  <p class="subhead">Personal essays and field notes about people and communities, written in Bahasa Indonesia.</p>
+  <p class="subhead">Personal essays, field notes and data essays about people and communities, written in Bahasa Indonesia, a few also in English.</p>
   <details class="feed-follow">
     <summary>Follow by RSS</summary>
     <p>Paste this address into a feed reader such as Feedly, Inoreader or NetNewsWire.</p>
@@ -2303,7 +2303,7 @@ def update_homepage(posts, limit=7):
 TAG_EN = {
     "esai pribadi": ("Personal essay", "Personal essays"),
     "catatan lapangan": ("Field notes", "Field notes"),
-    "riset kecil": ("Small study", "Small studies"),
+    "riset kecil": ("Data essay", "Data essays"),
 }
 
 

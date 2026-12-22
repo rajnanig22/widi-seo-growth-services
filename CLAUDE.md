@@ -76,7 +76,7 @@ note: "..."            # optional footer line
 ---
 ```
 
-Essay taxonomy (in English, shown as `Topic · Subtopic` above titles and injected into JSON-LD `articleSection` + `keywords` and `llms.txt`): three core pillars (`Environment`, `Economy & Work`, `Society & Culture`) power the `/writing/` filter dynamically from frontmatter, paired with an open entity `subtopic` per essay (for example `Bamboo & Agroforestry`, `Water Resources`, `Higher Education`, `Affordable Housing`, `Indonesian History`), while the essay form (`Personal essay`, `Field notes`, `Small study`) appears in card meta and the article side column.
+Essay taxonomy (in English, shown as `Topic · Subtopic` above titles and injected into JSON-LD `articleSection` + `keywords` and `llms.txt`): three core pillars (`Environment`, `Economy & Work`, `Society & Culture`) power the `/writing/` filter dynamically from frontmatter, paired with an open entity `subtopic` per essay (for example `Bamboo & Agroforestry`, `Water Resources`, `Higher Education`, `Affordable Housing`, `Indonesian History`), while the essay form (`Personal essay`, `Field notes`, `Data essay`) appears in card meta and the article side column.
 
 Inline photo: `![alt text](/writing/img/photo.jpg)` with the caption in *italics* on the next line.
 
