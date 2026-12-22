@@ -72,7 +72,7 @@ That's a different audience than the one this data measures, but the underlying 
 
 ## This is the same gap, from the inside
 
-I've written before about how [NGO visibility is less about funders and more about an issue staying stuck inside a small circle of people who already know the right words for it](/services/ngo.html). The curse of knowledge is the mechanism behind that gap. Organisations don't choose to leave people out. **The people writing the description have simply forgotten what it's like not to already know it,** so the words still assume the reader has context they don't have.
+I've written before about how [NGO visibility is less about funders and more about an issue staying stuck inside a small circle of people who already know the right words for it](/services/). The curse of knowledge is the mechanism behind that gap. Organisations don't choose to leave people out. **The people writing the description have simply forgotten what it's like not to already know it,** so the words still assume the reader has context they don't have.
 
 That gap has a real cost. **An NGO whose own peers can't explain its work is invisible to donors, volunteers, and neighbours too, not just partners or funders.** Word of mouth, the cheapest and most trusted visibility a mission-driven organisation has, depends on someone being able to repeat what you do. It also means [the language gap that costs visibility online](/notes/seo-checklist-ngo-no-marketing-team.html) usually isn't a website problem first. The website is just one more place the tapping gets heard as knocking.
 
@@ -82,9 +82,7 @@ Ask the people closest to your sector, not the general public, **to explain what
 
 Fixing it is closer to [content strategy work than a technical fix](/services/), rewriting the same real work in language that reaches past the room it started in.
 
-<hr class="rule">
-
 <div class="cta-box">
-  <p><strong>Curious whether your own organisation would pass that test?</strong> I offer a free 30-minute look.</p>
-  <p class="cta-detail">You'll walk away with one concrete finding, whether or not we end up working together. <a href="mailto:hello@widiginanjar.com" onclick="gtag('event','contact_click',{'method':'email','location':'notes_cta'});">Get in touch</a> or <a href="/book.html" onclick="gtag('event','contact_click',{'method':'booking','location':'notes_cta'});">book a call</a>.</p>
+  <p><strong>Curious whether your own pages rely too heavily on internal sector language?</strong></p>
+  <p class="cta-detail">Send the URL and a short note to <a href="mailto:hello@widiginanjar.com" onclick="gtag('event','contact_click',{'method':'email','location':'notes_cta'});">hello@widiginanjar.com</a>, or see <a href="/services/">how I approach search diagnostics</a>.</p>
 </div>

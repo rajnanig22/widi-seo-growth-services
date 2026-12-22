@@ -26,9 +26,7 @@ There's a second reason this matters more now than it used to. [Search Engine La
 
 None of this makes exact-match domains useless. If you run one narrow, local service and have no plans to grow past it, a matching domain can still be a legitimate shortcut. It just wasn't the shortcut that fit what I'm actually building.
 
-<hr class="rule">
-
 <div class="cta-box">
-  <p><strong>Thinking through domain strategy for your own site?</strong> Happy to talk it through.</p>
-  <p class="cta-detail">Free 30-minute look either way, whether or not we end up working together. <a href="mailto:hello@widiginanjar.com" onclick="gtag('event','contact_click',{'method':'email','location':'notes_cta'});">Get in touch</a> or <a href="/book.html" onclick="gtag('event','contact_click',{'method':'booking','location':'notes_cta'});">book a call</a>.</p>
+  <p><strong>Thinking through domain or site-structure choices for your own work?</strong></p>
+  <p class="cta-detail">Send the URL and a short note to <a href="mailto:hello@widiginanjar.com" onclick="gtag('event','contact_click',{'method':'email','location':'notes_cta'});">hello@widiginanjar.com</a>, or see <a href="/services/">how I approach search diagnostics</a>.</p>
 </div>

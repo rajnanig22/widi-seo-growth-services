@@ -68,9 +68,7 @@ The cost isn't abstract. Someone who might genuinely care, a small donor, a pers
 
 This is why fixing text isn't just about technical SEO. Getting traffic from Google or AI is pointless if visitors land on your site and can't actually understand what you're saying. Canonical tags and meta tags matter, sure, but they don't help much if your copy assumes everyone is already an insider
 
-<hr class="rule">
-
 <div class="cta-box">
-  <p><strong>If you're not sure whether your own site assumes too much prior knowledge,</strong> I offer a free 30-minute look at your site.</p>
-  <p class="cta-detail">You'll walk away with one concrete finding either way, whether or not we end up working together. <a href="mailto:hello@widiginanjar.com" onclick="gtag('event','contact_click',{'method':'email','location':'notes_cta'});">Get in touch</a> or <a href="/book.html" onclick="gtag('event','contact_click',{'method':'booking','location':'notes_cta'});">book a call</a>, or see the <a href="/services/ngo.html">full NGO service page</a> for more anonymised examples.</p>
+  <p><strong>Not sure whether your site assumes too much prior jargon from first-time visitors?</strong></p>
+  <p class="cta-detail">Send the URL and a short note to <a href="mailto:hello@widiginanjar.com" onclick="gtag('event','contact_click',{'method':'email','location':'notes_cta'});">hello@widiginanjar.com</a>, or see <a href="/services/">how I approach search diagnostics</a>.</p>
 </div>

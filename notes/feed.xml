@@ -29,14 +29,12 @@
 <p>It's also <a href="https://help.ahrefs.com/en/articles/1409408-what-is-domain-rating-dr">a relative score</a>, compared against every other site in Ahrefs' database. Going from 5 to 38 is much easier than going from 50 to 83. I wouldn't promise this pace to a site that's already strong.</p>
 <h2>Why I still think it matters</h2>
 <p>A new product with a DR of 5 is close to invisible. Even good content struggles to rank when almost nothing points to it. Getting the link profile out of that zone is often the step that lets everything else, content, technical fixes, start to pay off.</p>
-<p>And how you get there matters. Paid links and swaps can move the number too. They just leave a mess for someone to clean up later. If you want to know where your own link profile stands, that's part of what I look at in <a href="https://widiginanjar.com/services/b2b.html">SEO for B2B and professional services</a>.</p>
+<p>And how you get there matters. Paid links and swaps can move the number too. They just leave a mess for someone to clean up later. If you want to know where your own link profile stands, that's part of what I look at in <a href="https://widiginanjar.com/services/">SEO for B2B and professional services</a>.</p>
 <p><strong>Related reading:</strong>
 - <a href="https://widiginanjar.com/notes/diy-half-of-seo.html">You Can DIY Half of This. Here's the Half You Can't.</a></p>
-<hr class="rule">
-
 <div class="cta-box">
-  <p><strong>Wondering whether your backlinks are helping or quietly hurting?</strong> I offer a free 30-minute look.</p>
-  <p class="cta-detail">You'll walk away with one concrete finding, whether or not we end up working together. <a href="mailto:hello@widiginanjar.com" onclick="gtag('event','contact_click',{'method':'email','location':'notes_cta'});">Get in touch</a> or <a href="https://widiginanjar.com/book.html" onclick="gtag('event','contact_click',{'method':'booking','location':'notes_cta'});">book a call</a>.</p>
+  <p><strong>Wondering whether your existing backlinks are helping or quietly hurting?</strong></p>
+  <p class="cta-detail">Send the URL and a short note to <a href="mailto:hello@widiginanjar.com" onclick="gtag('event','contact_click',{'method':'email','location':'notes_cta'});">hello@widiginanjar.com</a>, or see <a href="https://widiginanjar.com/services/">how I approach search diagnostics</a>.</p>
 </div>]]></content:encoded>
   </item>
   <item>
@@ -49,7 +47,7 @@
     <content:encoded><![CDATA[<p>Paste a URL into an AI tool, get a list of what's broken. Ask for a meta description, get one in five seconds. Most of what used to make this work valuable is templated now. Here's what that leaves.</p>
 <p>The execution was never the hard part, even before AI. Writing a meta description, fixing a title tag, generating a keyword list: that's the visible layer, and it's the layer that got commoditized first because it was always the most templated part of the job. What's underneath it is harder to fake: <strong>knowing which of the ten things on a checklist is the one actually costing an organisation money, and which nine are cosmetic</strong>. That's not a skill an AI tool demonstrates by listing problems. It's a skill that shows up in the specific cases where the obvious-looking issue and the important issue aren't the same thing.</p>
 <p><strong>Relationships don't scale the way content does.</strong> A tool can generate a hundred outreach emails in an afternoon. It can't get someone to actually respond, trust the person writing it, and link back organically because they wanted to, not because they were paid to. The backlink work I've done that actually moved a domain's authority came from individual conversations, not volume.</p>
-<p>Proof beats claims, and proof takes longer to fake than a promise does. What's harder to fabricate than "I can improve your rankings" is <strong>a specific, checkable finding</strong>: this canonical tag was misdirecting authority, this staging folder was exposed, this is what changed after it was fixed. That's why <a href="https://widiginanjar.com/services/">every service page here</a> leads with real, anonymised examples, not testimonials.</p>
+<p>Proof beats claims, and proof takes longer to fake than a promise does. What's harder to fabricate than "I can improve your rankings" is <strong>a specific, checkable finding</strong>: this canonical tag was misdirecting authority, this staging folder was exposed, this is what changed after it was fixed. That's why the write-ups in <a href="https://widiginanjar.com/notes/">SEO Notes</a> focus on concrete, checkable findings rather than testimonials.</p>
 <h2>Where the transferable part comes from</h2>
 <p>None of my background is a typical path into SEO. Before it, I spent nearly four years coordinating community-based sustainability work with village governments and waste operators, and before that I managed donor and partner relationships for crowdfunding campaigns. I also spent time reviewing AI model responses for factual accuracy, which is where a lot of the <a href="https://widiginanjar.com/notes/reviewing-ai-responses-writing-for-search.html">AI-citability angle on this site</a> comes from.</p>
 <p>The parts that transfer are <strong>building trust with people who have no reason to trust you yet</strong>, and telling the difference between something that looks like a problem and something that actually is one. Neither was learned from an SEO course. If you want to see what I offer, it's on the <a href="https://widiginanjar.com/services/">services page</a>.</p>]]></content:encoded>
@@ -78,9 +76,10 @@
 <p>It's a smaller fix than it probably sounds. It didn't solve the bigger tension between wanting the post to make people think and not wanting to damage a working relationship it was standing right next to. It just meant I stopped trying to solve three problems with one closing sentence.</p>
 <h2>Why I'm writing this down</h2>
 <p>People talk about bold and safe like two ends of one dial, and I don't think that's quite right. <strong>They're really answers to three different questions.</strong> Does this content actually show the size of the problem. Does the framing make people think, or does it just point a finger. And does this organisation's own position, who it works with, who it depends on, change what it can say in public without hurting itself. <strong>Squashing all three into "should we tone this down" is how good feedback ends up sounding like someone just getting cold feet.</strong></p>
-<hr />
-<p><strong>If your own team has ever argued over one closing line and couldn't quite say why,</strong> I offer a free 30-minute look at how your public content reads from the outside.</p>
-<p>You'll walk away with one concrete finding either way, whether or not we end up working together. <a href="mailto:hello@widiginanjar.com">Get in touch</a> or <a href="https://widiginanjar.com/book.html">book a call</a>, or see the <a href="https://widiginanjar.com/services/ngo.html">full NGO service page</a> for more anonymised examples.</p>]]></content:encoded>
+<div class="cta-box">
+  <p><strong>Want an outside read on how your organisation's public pages land with funders, partners, and first-time readers?</strong></p>
+  <p class="cta-detail">Send the URL and a short note to <a href="mailto:hello@widiginanjar.com" onclick="gtag('event','contact_click',{'method':'email','location':'notes_cta'});">hello@widiginanjar.com</a>, or see <a href="https://widiginanjar.com/services/">how I approach search diagnostics</a>.</p>
+</div>]]></content:encoded>
   </item>
   <item>
     <title>Google Knows My Website. It Doesn't Know Me.</title>
@@ -121,11 +120,9 @@
 <p>If someone hears my name from a referral and looks me up instead of clicking a link, this is what they'd get: a description of a past job, not the consultancy I actually run now. That's a real gap between what I do and what shows up when someone searches for me directly, and it's a gap I wouldn't have known was this specific without actually testing it.</p>
 <h2>What I'm trying, without knowing yet if it'll work</h2>
 <p>I added an <code>llms.txt</code> file to the site this week, a short, plain-language summary written specifically for AI systems to read, listing what the site actually covers. It's a new, informal convention, not something Google or OpenAI has officially confirmed they use. I don't know yet if it changes anything. But it's cheap to try, and given that half of what I write about here is telling other people to make their sites legible to AI, it felt strange not to test it on my own first.</p>
-<hr class="rule">
-
 <div class="cta-box">
-  <p><strong>If you're not sure what AI tools currently say about your organisation when someone searches your name,</strong> I offer a free 30-minute look at your site.</p>
-  <p class="cta-detail">You'll walk away with one concrete finding either way, whether or not we end up working together. <a href="mailto:hello@widiginanjar.com" onclick="gtag('event','contact_click',{'method':'email','location':'notes_cta'});">Get in touch</a> or <a href="https://widiginanjar.com/book.html" onclick="gtag('event','contact_click',{'method':'booking','location':'notes_cta'});">book a call</a>, or see the <a href="https://widiginanjar.com/services/ai-search-era.html">full AI Search Era service page</a> for more anonymised examples.</p>
+  <p><strong>Curious what AI search tools currently pull up when someone looks for your organisation?</strong></p>
+  <p class="cta-detail">Send the URL and a short note to <a href="mailto:hello@widiginanjar.com" onclick="gtag('event','contact_click',{'method':'email','location':'notes_cta'});">hello@widiginanjar.com</a>, or see <a href="https://widiginanjar.com/services/">how I approach search diagnostics</a>.</p>
 </div>]]></content:encoded>
   </item>
   <item>
@@ -158,11 +155,9 @@
 <h2>What to do about it</h2>
 <p>Pull up your own listings in an incognito window and actually read the grey text under them, not just the blue link and the description. <strong>If you see a "Missing: [word]" note, that's a free instruction from Google:</strong> add that exact word somewhere natural on the page, an address line, a sentence in the description, wherever it fits without sounding forced. It's a small fix, but it's one of the few times Google tells you precisely what's missing instead of making you guess.</p>
 <p>Worth checking next time you're auditing anything, not just for new pages, for pages that are already ranking well but underperforming on clicks. <strong>Position #1 doesn't mean the work is done if the click-through rate says otherwise.</strong></p>
-<hr class="rule">
-
 <div class="cta-box">
-  <p><strong>If you're not sure whether your own top-ranking pages are quietly leaking clicks like this,</strong> I offer a free 30-minute look at your site.</p>
-  <p class="cta-detail">You'll walk away with one concrete finding either way, whether or not we end up working together. <a href="mailto:hello@widiginanjar.com" onclick="gtag('event','contact_click',{'method':'email','location':'notes_cta'});">Get in touch</a> or <a href="https://widiginanjar.com/book.html" onclick="gtag('event','contact_click',{'method':'booking','location':'notes_cta'});">book a call</a>, or see the <a href="https://widiginanjar.com/services/hospitality.html">full Hospitality service page</a> for more anonymised examples.</p>
+  <p><strong>Wondering whether your top-ranking pages are quietly losing clicks in search results?</strong></p>
+  <p class="cta-detail">Send the URL and a short note to <a href="mailto:hello@widiginanjar.com" onclick="gtag('event','contact_click',{'method':'email','location':'notes_cta'});">hello@widiginanjar.com</a>, or see <a href="https://widiginanjar.com/services/">how I approach search diagnostics</a>.</p>
 </div>]]></content:encoded>
   </item>
   <item>
@@ -214,11 +209,9 @@
 <p>The cost isn't abstract. Someone who might genuinely care, a small donor, a person affected by a policy, someone deciding what to buy, runs into the words before they get to the point. <strong>If the words feel like they're not meant for them, most people conclude the topic isn't for them either.</strong> An issue that should belong to everyone ends up held by the small group who already speak its language.</p>
 <h2>Why this matters for how I write</h2>
 <p>This is why fixing text isn't just about technical SEO. Getting traffic from Google or AI is pointless if visitors land on your site and can't actually understand what you're saying. Canonical tags and meta tags matter, sure, but they don't help much if your copy assumes everyone is already an insider</p>
-<hr class="rule">
-
 <div class="cta-box">
-  <p><strong>If you're not sure whether your own site assumes too much prior knowledge,</strong> I offer a free 30-minute look at your site.</p>
-  <p class="cta-detail">You'll walk away with one concrete finding either way, whether or not we end up working together. <a href="mailto:hello@widiginanjar.com" onclick="gtag('event','contact_click',{'method':'email','location':'notes_cta'});">Get in touch</a> or <a href="https://widiginanjar.com/book.html" onclick="gtag('event','contact_click',{'method':'booking','location':'notes_cta'});">book a call</a>, or see the <a href="https://widiginanjar.com/services/ngo.html">full NGO service page</a> for more anonymised examples.</p>
+  <p><strong>Not sure whether your site assumes too much prior jargon from first-time visitors?</strong></p>
+  <p class="cta-detail">Send the URL and a short note to <a href="mailto:hello@widiginanjar.com" onclick="gtag('event','contact_click',{'method':'email','location':'notes_cta'});">hello@widiginanjar.com</a>, or see <a href="https://widiginanjar.com/services/">how I approach search diagnostics</a>.</p>
 </div>]]></content:encoded>
   </item>
   <item>
@@ -252,11 +245,9 @@
 <p><a href="https://widiginanjar.com/notes/nonprofit-seo-three-audiences.html">The rest of this site talks about findability through search</a>: an NGO writes in mission language, a donor or funder searches in plain language, and the two don't meet unless the site is built to bridge them. This is the same problem, one level upstream. Nobody was ever going to search for this specific campaign, because nobody knew it existed yet. The only way in was someone they already trusted, sharing it first.</p>
 <p><strong>This is also why donor and campaign engagement belongs next to SEO, not apart from it.</strong> Both answer the same question: how does something true and worth knowing actually reach the people it's for. Sometimes the fix is a canonical tag. Sometimes it's turning a fundraising ask into something a supporter actually wants to repeat.</p>
 <p>Neither replaces the other. A nonprofit with strong search visibility and no shareable story still misses the person who'd never think to search. A nonprofit with a shareable campaign and <a href="https://widiginanjar.com/notes/grantmakers-check-your-website-first.html">an invisible website</a> still loses the person who looks it up afterward to check it's real.</p>
-<hr class="rule">
-
 <div class="cta-box">
-  <p><strong>If your organisation relies entirely on one channel, search, email, or social,</strong> and you're not sure what a second one would even look like, I offer a free 30-minute look at your site.</p>
-  <p class="cta-detail">You'll walk away with one concrete finding either way, whether or not we end up working together. <a href="mailto:hello@widiginanjar.com" onclick="gtag('event','contact_click',{'method':'email','location':'notes_cta'});">Get in touch</a> or <a href="https://widiginanjar.com/book.html" onclick="gtag('event','contact_click',{'method':'booking','location':'notes_cta'});">book a call</a>, or see the <a href="https://widiginanjar.com/services/ngo.html">full NGO service page</a> for more anonymised examples.</p>
+  <p><strong>Relying almost entirely on one channel and wondering where search fits in?</strong></p>
+  <p class="cta-detail">Send the URL and a short note to <a href="mailto:hello@widiginanjar.com" onclick="gtag('event','contact_click',{'method':'email','location':'notes_cta'});">hello@widiginanjar.com</a>, or see <a href="https://widiginanjar.com/services/">how I approach search diagnostics</a>.</p>
 </div>]]></content:encoded>
   </item>
   <item>
@@ -309,11 +300,9 @@
 <p><strong>The fix isn't building three separate sites.</strong> Most nonprofits, especially small ones running on a volunteer-managed site, don't have the resources for that. It's simpler than it sounds: figure out which of the three audiences your current site is quietly ignoring, and give that one audience a single clear page, or even just a clear paragraph, that actually answers their question.</p>
 <p>Here's the fast way to check. Open your homepage and time yourself: 10 seconds to find "how do I donate," 10 seconds to find "how do people get help," 10 seconds to find real proof of results. <strong>If one of those takes longer than the other two, or doesn't exist at all, that's your answer.</strong> Most people who run the site have never timed it, because they already know where everything is. That's exactly why it's easy to miss.</p>
 <p>The gap is usually easier to spot from the outside than from the inside, which is part of why it goes unnoticed for so long.</p>
-<hr class="rule">
-
 <div class="cta-box">
-  <p><strong>If you're not sure which of these three audiences your own site is missing</strong>, I offer a free 30-minute look at your site.</p>
-  <p class="cta-detail">You'll walk away with one concrete finding either way, whether or not we end up working together. <a href="mailto:hello@widiginanjar.com" onclick="gtag('event','contact_click',{'method':'email','location':'notes_cta'});">Get in touch</a> or <a href="https://widiginanjar.com/book.html" onclick="gtag('event','contact_click',{'method':'booking','location':'notes_cta'});">book a call</a>, or see the <a href="https://widiginanjar.com/services/ngo.html">full NGO service page</a> for more anonymised examples.</p>
+  <p><strong>Not sure whether your homepage is quietly leaving out funders, partners, or the people you serve?</strong></p>
+  <p class="cta-detail">Send the URL and a short note to <a href="mailto:hello@widiginanjar.com" onclick="gtag('event','contact_click',{'method':'email','location':'notes_cta'});">hello@widiginanjar.com</a>, or see <a href="https://widiginanjar.com/services/">how I approach search diagnostics</a>.</p>
 </div>]]></content:encoded>
   </item>
   <item>
@@ -366,16 +355,14 @@
 <p>The people who really need to find and understand this work aren't other NGOs. They're ordinary people: potential donors, volunteers, neighbours, anyone who might genuinely care once they understood. <strong>If someone in an adjacent field, with far more context than an ordinary person will ever have, still can't explain it, an ordinary person has almost no chance.</strong> The insider test isn't the real audience. It's proof of how wide the gap is before it even reaches the people who matter most.</p>
 <p>That's a different audience than the one this data measures, but the underlying pattern rhymes: <a href="https://www.mckinsey.com/capabilities/people-and-organizational-performance/our-insights/the-organization-blog/six-power-practices-to-retain-nonprofit-talent">McKinsey.org's Organizational Health Index, run across more than 70 nonprofits in over 40 countries</a>, found that a mission staff actually understand, not just words in a strategy document, was one of the strongest signs of a healthy organisation. <strong>Staff at the least healthy organisations were two to three times more likely to be at risk of leaving within a year.</strong> That's internal retention, not outside awareness, but it points to the same root cause: a mission that isn't genuinely understood doesn't hold up, whether the person trying to hold onto it is inside the building or outside it.</p>
 <h2>This is the same gap, from the inside</h2>
-<p>I've written before about how <a href="https://widiginanjar.com/services/ngo.html">NGO visibility is less about funders and more about an issue staying stuck inside a small circle of people who already know the right words for it</a>. The curse of knowledge is the mechanism behind that gap. Organisations don't choose to leave people out. <strong>The people writing the description have simply forgotten what it's like not to already know it,</strong> so the words still assume the reader has context they don't have.</p>
+<p>I've written before about how <a href="https://widiginanjar.com/services/">NGO visibility is less about funders and more about an issue staying stuck inside a small circle of people who already know the right words for it</a>. The curse of knowledge is the mechanism behind that gap. Organisations don't choose to leave people out. <strong>The people writing the description have simply forgotten what it's like not to already know it,</strong> so the words still assume the reader has context they don't have.</p>
 <p>That gap has a real cost. <strong>An NGO whose own peers can't explain its work is invisible to donors, volunteers, and neighbours too, not just partners or funders.</strong> Word of mouth, the cheapest and most trusted visibility a mission-driven organisation has, depends on someone being able to repeat what you do. It also means <a href="https://widiginanjar.com/notes/seo-checklist-ngo-no-marketing-team.html">the language gap that costs visibility online</a> usually isn't a website problem first. The website is just one more place the tapping gets heard as knocking.</p>
 <h2>The test worth running</h2>
 <p>Ask the people closest to your sector, not the general public, <strong>to explain what your organisation does in one sentence, without using any word from your own materials.</strong> If they can't, the problem isn't reach. It's translation, and it starts long before anyone gets to a search engine.</p>
 <p>Fixing it is closer to <a href="https://widiginanjar.com/services/">content strategy work than a technical fix</a>, rewriting the same real work in language that reaches past the room it started in.</p>
-<hr class="rule">
-
 <div class="cta-box">
-  <p><strong>Curious whether your own organisation would pass that test?</strong> I offer a free 30-minute look.</p>
-  <p class="cta-detail">You'll walk away with one concrete finding, whether or not we end up working together. <a href="mailto:hello@widiginanjar.com" onclick="gtag('event','contact_click',{'method':'email','location':'notes_cta'});">Get in touch</a> or <a href="https://widiginanjar.com/book.html" onclick="gtag('event','contact_click',{'method':'booking','location':'notes_cta'});">book a call</a>.</p>
+  <p><strong>Curious whether your own pages rely too heavily on internal sector language?</strong></p>
+  <p class="cta-detail">Send the URL and a short note to <a href="mailto:hello@widiginanjar.com" onclick="gtag('event','contact_click',{'method':'email','location':'notes_cta'});">hello@widiginanjar.com</a>, or see <a href="https://widiginanjar.com/services/">how I approach search diagnostics</a>.</p>
 </div>]]></content:encoded>
   </item>
   <item>
@@ -512,11 +499,9 @@
 <p><strong>Related reading:</strong>
 - <a href="https://widiginanjar.com/notes/seo-checklist-ngo-no-marketing-team.html">The SEO Checklist for NGOs With No Marketing Team</a>
 - <a href="https://widiginanjar.com/notes/grantmakers-check-your-website-first.html">Grantmakers Check Your NGO Website Before Your Impact Report</a></p>
-<hr class="rule">
-
 <div class="cta-box">
-  <p><strong>If this kind of pattern-checking is useful, I do more of it than just write about it.</strong></p>
-  <p class="cta-detail">If you'd rather have someone check what your own organisation's traffic actually says, <a href="mailto:hello@widiginanjar.com" onclick="gtag('event','contact_click',{'method':'email','location':'notes_cta'});">get in touch</a> or <a href="https://widiginanjar.com/book.html" onclick="gtag('event','contact_click',{'method':'booking','location':'notes_cta'});">book a call</a>, no pressure either way.</p>
+  <p><strong>Want a second pair of eyes on what your own organisation's traffic patterns say?</strong></p>
+  <p class="cta-detail">Send the URL and a short note to <a href="mailto:hello@widiginanjar.com" onclick="gtag('event','contact_click',{'method':'email','location':'notes_cta'});">hello@widiginanjar.com</a>, or see <a href="https://widiginanjar.com/services/">how I approach search diagnostics</a>.</p>
 </div>]]></content:encoded>
   </item>
   <item>
@@ -570,11 +555,9 @@
 <p>The same split shows up somewhere less dramatic: keyword research. A tool, or a prompt, can hand you a list of search terms ranked by volume in a few seconds. What it won't tell you is which of those terms actually fits where the business is trying to go, whether to chase the broad high-volume search or the narrower one nobody else has claimed yet, whether it's worth writing for an international audience or staying local. <strong>A better prompt doesn't fix this, because it was never really a factual question. It's a business decision, not a technical one.</strong></p>
 <p>That's the difference between reading a list of fixes and knowing which one changes the story. That judgment, plus the discipline to actually verify a fix worked instead of assuming it did, is what I get paid for.</p>
 <p><strong>The checklist is free. Knowing which line on it matters isn't.</strong></p>
-<hr class="rule">
-
 <div class="cta-box">
-  <p><strong>Curious what's actually urgent on your own site, versus what just looks urgent?</strong> I offer a free 30-minute look.</p>
-  <p class="cta-detail">You'll walk away with one concrete finding, whether or not we end up working together. <a href="mailto:hello@widiginanjar.com" onclick="gtag('event','contact_click',{'method':'email','location':'notes_cta'});">Get in touch</a> or <a href="https://widiginanjar.com/book.html" onclick="gtag('event','contact_click',{'method':'booking','location':'notes_cta'});">book a call</a>.</p>
+  <p><strong>Unsure which technical issues on your site actually matter versus which ones just look urgent?</strong></p>
+  <p class="cta-detail">Send the URL and a short note to <a href="mailto:hello@widiginanjar.com" onclick="gtag('event','contact_click',{'method':'email','location':'notes_cta'});">hello@widiginanjar.com</a>, or see <a href="https://widiginanjar.com/services/">how I approach search diagnostics</a>.</p>
 </div>]]></content:encoded>
   </item>
   <item>
@@ -610,11 +593,9 @@
 <p>Take any sentence or short passage you consider important, on your homepage, in a product description, wherever. I don't know the exact size AI systems chunk text into when they process a page, that varies by system and isn't public information. But the practical test still works: read your passage as if someone handed you just that piece, with nothing before or after it.</p>
 <p>If the main claim still lands without needing what came before it, it's more likely to survive being extracted correctly. If the claim only makes sense after a qualifier ("While there are exceptions... X is generally true"), lead with the claim instead, and put the qualifier after.</p>
 <p>It's a small habit, one sentence at a time, not a full rewrite of a site. But it's the difference between a sentence AI can quote correctly and one it quotes half of.</p>
-<hr class="rule">
-
 <div class="cta-box">
-  <p><strong>Want a second opinion on whether your content is written the way AI systems actually read it?</strong> I offer a free 30-minute look.</p>
-  <p class="cta-detail">You'll walk away with one concrete finding, whether or not we end up working together. <a href="mailto:hello@widiginanjar.com" onclick="gtag('event','contact_click',{'method':'email','location':'notes_cta'});">Get in touch</a> or <a href="https://widiginanjar.com/book.html" onclick="gtag('event','contact_click',{'method':'booking','location':'notes_cta'});">book a call</a>.</p>
+  <p><strong>Want a second opinion on whether your key pages are structured clearly enough for AI tools to cite?</strong></p>
+  <p class="cta-detail">Send the URL and a short note to <a href="mailto:hello@widiginanjar.com" onclick="gtag('event','contact_click',{'method':'email','location':'notes_cta'});">hello@widiginanjar.com</a>, or see <a href="https://widiginanjar.com/services/">how I approach search diagnostics</a>.</p>
 </div>]]></content:encoded>
   </item>
   <item>
@@ -661,12 +642,10 @@
 <p>There's a second problem underneath the indexing one. Every time you make someone download a file before they can see what you accomplished, you're adding a step between curiosity and understanding. That gap has a name in UX research: interaction cost, <a href="https://www.nngroup.com/articles/interaction-cost-definition/">the cumulative mental and physical effort someone spends before reaching value</a>. A grantmaker skimming ten organisations in an afternoon, <a href="https://widiginanjar.com/notes/grantmakers-check-your-website-first.html">often starting with the website</a>, is not going to open ten PDFs. They're going to read what's visible on the page in front of them, and move on.</p>
 <h2>What I'd actually try</h2>
 <p>Not abandoning the PDF entirely, some funders still expect one, and it has real value as an archival, printable document. The fix is narrower: pull your strongest 3 to 4 findings out of the PDF and publish them as their own short HTML pages or articles. Give each one a clear heading, a specific number, and a real sentence describing what changed. Keep the full PDF linked from there for anyone who wants the complete picture.</p>
-<p>I don't know how much traffic this recovers for any specific organisation, that depends on too many variables to promise a number. What I do know is that right now, the best evidence most mission-driven orgs have is sitting in the one format that's hardest for anything automated to find. Moving that evidence onto pages people can actually find is a big part of <a href="https://widiginanjar.com/services/ngo.html">how I approach SEO for NGOs</a>.</p>
-<hr class="rule">
-
+<p>I don't know how much traffic this recovers for any specific organisation, that depends on too many variables to promise a number. What I do know is that right now, the best evidence most mission-driven orgs have is sitting in the one format that's hardest for anything automated to find. Moving that evidence onto pages people can actually find is a big part of <a href="https://widiginanjar.com/services/">how I approach SEO for NGOs</a>.</p>
 <div class="cta-box">
-  <p><strong>Want to know if your reporting is actually visible, or just well-designed?</strong> I offer a free 30-minute look.</p>
-  <p class="cta-detail">You'll walk away with one concrete finding, whether or not we end up working together. <a href="mailto:hello@widiginanjar.com" onclick="gtag('event','contact_click',{'method':'email','location':'notes_cta'});">Get in touch</a> or <a href="https://widiginanjar.com/book.html" onclick="gtag('event','contact_click',{'method':'booking','location':'notes_cta'});">book a call</a>.</p>
+  <p><strong>Wondering whether your key reports and research are actually discoverable in search and AI answers?</strong></p>
+  <p class="cta-detail">Send the URL and a short note to <a href="mailto:hello@widiginanjar.com" onclick="gtag('event','contact_click',{'method':'email','location':'notes_cta'});">hello@widiginanjar.com</a>, or see <a href="https://widiginanjar.com/services/">how I approach search diagnostics</a>.</p>
 </div>]]></content:encoded>
   </item>
   <item>
@@ -689,12 +668,10 @@
 <h2>5. Link your own pages to each other</h2>
 <p>If your programmes, impact reports, and about page don't link to one another, both visitors and search engines have a harder time understanding how your work connects. A few honest, relevant links between related pages does more than most people expect.</p>
 <h2>6. Say what you do the way people would actually search for it</h2>
-<p>NGOs often describe their work in the language of the mission ("empowering resilient futures") rather than the language a search engine, or a person, would type in ("clean water access rural Java"). Both can exist on the same page. Just make sure the plain version is somewhere too. That gap, between mission language and search language, is most of what I look at when I <a href="https://widiginanjar.com/services/ngo.html">work on SEO for NGOs</a>.</p>
-<hr class="rule">
-
+<p>NGOs often describe their work in the language of the mission ("empowering resilient futures") rather than the language a search engine, or a person, would type in ("clean water access rural Java"). Both can exist on the same page. Just make sure the plain version is somewhere too. That gap, between mission language and search language, is most of what I look at when I <a href="https://widiginanjar.com/services/">work on SEO for NGOs</a>.</p>
 <div class="cta-box">
-  <p><strong>Want a second pair of eyes on your site?</strong> I offer a free 30-minute look, no obligation either way.</p>
-  <p class="cta-detail">You'll walk away with one concrete finding, whether or not we end up working together. <a href="mailto:hello@widiginanjar.com" onclick="gtag('event','contact_click',{'method':'email','location':'notes_cta'});">Get in touch</a> or <a href="https://widiginanjar.com/book.html" onclick="gtag('event','contact_click',{'method':'booking','location':'notes_cta'});">book a call</a>.</p>
+  <p><strong>Want a second pair of eyes on your organisation's site?</strong></p>
+  <p class="cta-detail">Send the URL and a short note to <a href="mailto:hello@widiginanjar.com" onclick="gtag('event','contact_click',{'method':'email','location':'notes_cta'});">hello@widiginanjar.com</a>, or see <a href="https://widiginanjar.com/services/">how I approach search diagnostics</a>.</p>
 </div>]]></content:encoded>
   </item>
   <item>
@@ -715,11 +692,9 @@
 <p>None of these were clever tricks. They were just the difference between guessing and checking.</p>
 </blockquote>
 <p>None of this means every business needs its own site. Plenty of small, local operations do fine on Instagram and word of mouth alone, borrowing a platform's authority is a reasonable trade if that's as far as the ambition goes. It stops being enough when there's a specific problem only a website can fix. A line of code telling Google "this is a distinct business, not the other one with a similar name" has nowhere to live on a social profile. Neither does the intent behind someone typing a search into Google, which is a different crowd from someone scrolling Instagram.</p>
-<hr class="rule">
-
 <div class="cta-box">
-  <p><strong>Curious what a quick audit would find on your own site?</strong> I offer a free 30-minute look, hospitality, B2B, or NGO.</p>
-  <p class="cta-detail">You'll walk away with one concrete finding either way, whether or not we end up working together. <a href="mailto:hello@widiginanjar.com" onclick="gtag('event','contact_click',{'method':'email','location':'notes_cta'});">Get in touch</a> or <a href="https://widiginanjar.com/book.html" onclick="gtag('event','contact_click',{'method':'booking','location':'notes_cta'});">book a call</a>.</p>
+  <p><strong>Want a plain-language diagnostic on what is holding your site back in search?</strong></p>
+  <p class="cta-detail">Send the URL and a short note to <a href="mailto:hello@widiginanjar.com" onclick="gtag('event','contact_click',{'method':'email','location':'notes_cta'});">hello@widiginanjar.com</a>, or see <a href="https://widiginanjar.com/services/">how I approach search diagnostics</a>.</p>
 </div>]]></content:encoded>
   </item>
   <item>
@@ -754,11 +729,9 @@
 <p>The fix itself was straightforward: move the front door of the portfolio to a plain static HTML page I fully control, with hand-written title tags, meta descriptions, and structured data. That's what this site is now. The detailed case studies still live on Notion, but the page people actually land on first, and the one crawlers see, is one I built by hand.</p>
 <p>The more useful lesson is the order I did things in. I'd been telling myself the portfolio was "done" because it looked right in a browser. I hadn't checked what it looked like to anything else. That's an easy mistake to make precisely because it's invisible from the inside: everything about the experience of visiting your own site feels fine, right up until you look at it the way a machine does.</p>
 <p>I'd been about to pitch AI-citability audits to clients while my own site's raw metadata said "Notion." If I hadn't caught it, that's not a hypothetical embarrassment, that's the exact failure I'd be auditing someone else for.</p>
-<hr class="rule">
-
 <div class="cta-box">
-  <p><strong>Curious what your site actually says to something that doesn't render JavaScript?</strong> I offer a free 30-minute look.</p>
-  <p class="cta-detail">You'll walk away with one concrete finding either way, whether or not we end up working together. <a href="mailto:hello@widiginanjar.com" onclick="gtag('event','contact_click',{'method':'email','location':'notes_cta'});">Get in touch</a> or <a href="https://widiginanjar.com/book.html" onclick="gtag('event','contact_click',{'method':'booking','location':'notes_cta'});">book a call</a>.</p>
+  <p><strong>Curious what search crawlers and AI tools see when they read your pages without JavaScript?</strong></p>
+  <p class="cta-detail">Send the URL and a short note to <a href="mailto:hello@widiginanjar.com" onclick="gtag('event','contact_click',{'method':'email','location':'notes_cta'});">hello@widiginanjar.com</a>, or see <a href="https://widiginanjar.com/services/">how I approach search diagnostics</a>.</p>
 </div>]]></content:encoded>
   </item>
   <item>
@@ -797,11 +770,9 @@
 <p>Ranking is a snapshot. Citation is a track record. I've got the first one. I'm still building the second.</p>
 </blockquote>
 <p>So what do I actually do about it, other than write a note about it? Keep the site fast and easy for anything crawling it to parse. Keep the metadata honest and specific rather than generic. And let the rest, the mentions, the links, the general sense across the internet that this is a real, consistent person, accumulate over time. It's not a glamorous answer. It's also exactly what I'd tell a client sitting in the same spot.</p>
-<hr class="rule">
-
 <div class="cta-box">
-  <p><strong>Curious whether your own site would show up the same way?</strong> I offer a free 30-minute look at your site's AI-citability.</p>
-  <p class="cta-detail">You'll walk away with one concrete finding either way, whether or not we end up working together. <a href="mailto:hello@widiginanjar.com" onclick="gtag('event','contact_click',{'method':'email','location':'notes_cta'});">Get in touch</a> or <a href="https://widiginanjar.com/book.html" onclick="gtag('event','contact_click',{'method':'booking','location':'notes_cta'});">book a call</a>, or see the <a href="https://widiginanjar.com/services/ai-search-era.html">full AI Search Era service page</a>.</p>
+  <p><strong>Curious how your organisation shows up in AI answers compared with standard Google results?</strong></p>
+  <p class="cta-detail">Send the URL and a short note to <a href="mailto:hello@widiginanjar.com" onclick="gtag('event','contact_click',{'method':'email','location':'notes_cta'});">hello@widiginanjar.com</a>, or see <a href="https://widiginanjar.com/services/">how I approach search diagnostics</a>.</p>
 </div>]]></content:encoded>
   </item>
   <item>
@@ -817,11 +788,9 @@
 <p>That's the part that actually mattered for my decision. A domain called "Bali SEO" locks in one identity: SEO, in Bali, forever. My work doesn't sit still inside that box. I do SEO, but also growth marketing, content strategy, and a research role that has nothing to do with search rankings at all. A keyword domain would have been accurate the week I bought it and increasingly wrong every year after.</p>
 <p>There's a second reason this matters more now than it used to. <a href="https://searchengineland.com/exact-match-domains-value-453837">Search Engine Land's 2025 analysis</a> put it plainly: search, especially the AI-driven kind, is shifting toward rewarding brand recognition over keyword matching. An AI system deciding whether to cite a source isn't scanning the domain for the right words. It's checking whether it recognizes the name as a real, consistent entity it's seen before, across more than one place. A name is the thing that gets recognized. A keyword is just the thing that gets found, and increasingly, that's the smaller job.</p>
 <p>None of this makes exact-match domains useless. If you run one narrow, local service and have no plans to grow past it, a matching domain can still be a legitimate shortcut. It just wasn't the shortcut that fit what I'm actually building.</p>
-<hr class="rule">
-
 <div class="cta-box">
-  <p><strong>Thinking through domain strategy for your own site?</strong> Happy to talk it through.</p>
-  <p class="cta-detail">Free 30-minute look either way, whether or not we end up working together. <a href="mailto:hello@widiginanjar.com" onclick="gtag('event','contact_click',{'method':'email','location':'notes_cta'});">Get in touch</a> or <a href="https://widiginanjar.com/book.html" onclick="gtag('event','contact_click',{'method':'booking','location':'notes_cta'});">book a call</a>.</p>
+  <p><strong>Thinking through domain or site-structure choices for your own work?</strong></p>
+  <p class="cta-detail">Send the URL and a short note to <a href="mailto:hello@widiginanjar.com" onclick="gtag('event','contact_click',{'method':'email','location':'notes_cta'});">hello@widiginanjar.com</a>, or see <a href="https://widiginanjar.com/services/">how I approach search diagnostics</a>.</p>
 </div>]]></content:encoded>
   </item>
   <item>
@@ -879,11 +848,9 @@
 <p>A commercial company that ranks poorly loses some customers. An NGO that's hard to find, or that looks thinner online than its actual work justifies, risks something closer to trust. A grantmaker who can't quickly verify an organisation's legitimacy doesn't usually ask for more information first. They move to the next name on the list.</p>
 <p>Impact reporting compounds the problem. <a href="https://www.ftc.gov/system/files/documents/public_events/982093/charitynavigator_informationdonorsseekbeforedonating.pdf">Research cited by Charity Navigator</a> found that only a small fraction of rated charities published any results-related outcomes data at all. If your organisation is one of the few that actually tracks and shares real outcomes, a broken or invisible website is the difference between that work being found and it being assumed away.</p>
 <p>The uncomfortable part is that this kind of gap is invisible from the inside. Nobody at the organisation is doing anything wrong day to day. The programmes are running, the reports are being written, the partnerships are real. The gap only shows up when you look at the site the way an outside evaluator does: quickly, skeptically, and without the context everyone internally already has.</p>
-<hr class="rule">
-
 <div class="cta-box">
-  <p><strong>If you run comms or ops for an NGO or mission-driven team</strong>, I offer a free 30-minute look at your site.</p>
-  <p class="cta-detail">You'll walk away with one concrete finding either way, whether or not we end up working together. <a href="mailto:hello@widiginanjar.com" onclick="gtag('event','contact_click',{'method':'email','location':'notes_cta'});">Get in touch</a> or <a href="https://widiginanjar.com/book.html" onclick="gtag('event','contact_click',{'method':'booking','location':'notes_cta'});">book a call</a>, or see the <a href="https://widiginanjar.com/services/ngo.html">full NGO service page</a> for more anonymised examples.</p>
+  <p><strong>Running communications or operations for an NGO whose website has not been checked in a while?</strong></p>
+  <p class="cta-detail">Send the URL and a short note to <a href="mailto:hello@widiginanjar.com" onclick="gtag('event','contact_click',{'method':'email','location':'notes_cta'});">hello@widiginanjar.com</a>, or see <a href="https://widiginanjar.com/services/">how I approach search diagnostics</a>.</p>
 </div>]]></content:encoded>
   </item>
 </channel>

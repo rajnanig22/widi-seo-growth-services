@@ -44,14 +44,12 @@ It's also [a relative score](https://help.ahrefs.com/en/articles/1409408-what-is
 
 A new product with a DR of 5 is close to invisible. Even good content struggles to rank when almost nothing points to it. Getting the link profile out of that zone is often the step that lets everything else, content, technical fixes, start to pay off.
 
-And how you get there matters. Paid links and swaps can move the number too. They just leave a mess for someone to clean up later. If you want to know where your own link profile stands, that's part of what I look at in [SEO for B2B and professional services](/services/b2b.html).
+And how you get there matters. Paid links and swaps can move the number too. They just leave a mess for someone to clean up later. If you want to know where your own link profile stands, that's part of what I look at in [SEO for B2B and professional services](/services/).
 
 **Related reading:**
 - [You Can DIY Half of This. Here's the Half You Can't.](/notes/diy-half-of-seo.html)
 
-<hr class="rule">
-
 <div class="cta-box">
-  <p><strong>Wondering whether your backlinks are helping or quietly hurting?</strong> I offer a free 30-minute look.</p>
-  <p class="cta-detail">You'll walk away with one concrete finding, whether or not we end up working together. <a href="mailto:hello@widiginanjar.com" onclick="gtag('event','contact_click',{'method':'email','location':'notes_cta'});">Get in touch</a> or <a href="/book.html" onclick="gtag('event','contact_click',{'method':'booking','location':'notes_cta'});">book a call</a>.</p>
+  <p><strong>Wondering whether your existing backlinks are helping or quietly hurting?</strong></p>
+  <p class="cta-detail">Send the URL and a short note to <a href="mailto:hello@widiginanjar.com" onclick="gtag('event','contact_click',{'method':'email','location':'notes_cta'});">hello@widiginanjar.com</a>, or see <a href="/services/">how I approach search diagnostics</a>.</p>
 </div>

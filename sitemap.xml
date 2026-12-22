@@ -2,99 +2,61 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://widiginanjar.com/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://widiginanjar.com/services/</loc>
-    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://widiginanjar.com/writing/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://widiginanjar.com/notes/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-11-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://widiginanjar.com/about.html</loc>
-    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://widiginanjar.com/research/</loc>
-    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://widiginanjar.com/research/bambu-tabah-tabanan.html</loc>
-    <lastmod>2026-12-16</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://widiginanjar.com/research/garut-housing-market-study.html</loc>
-    <lastmod>2026-12-16</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://widiginanjar.com/research/bamboo-value-chain-bali-west-java.html</loc>
-    <lastmod>2026-12-16</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://widiginanjar.com/research/village-waste-handover-framework.html</loc>
-    <lastmod>2026-12-16</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://widiginanjar.com/book.html</loc>
-    <lastmod>2026-12-15</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://widiginanjar.com/services/ngo.html</loc>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://widiginanjar.com/services/b2b.html</loc>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://widiginanjar.com/services/hospitality.html</loc>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://widiginanjar.com/services/ai-search-era.html</loc>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://widiginanjar.com/services/konsultan-seo-bali.html</loc>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://widiginanjar.com/writing/bisa-tidak-petani-hidup-dari-bambu.html</loc>
@@ -259,13 +221,13 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://widiginanjar.com/notes/why-my-domain-is-my-name.html</loc>
+    <loc>https://widiginanjar.com/notes/ranking-vs-ai-citation.html</loc>
     <lastmod>2026-07-16</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://widiginanjar.com/notes/ranking-vs-ai-citation.html</loc>
+    <loc>https://widiginanjar.com/notes/why-my-domain-is-my-name.html</loc>
     <lastmod>2026-07-16</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>

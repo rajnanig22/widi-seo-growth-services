@@ -43,9 +43,7 @@ That's a small design difference, but it moved who was doing the asking. Instead
 
 Neither replaces the other. A nonprofit with strong search visibility and no shareable story still misses the person who'd never think to search. A nonprofit with a shareable campaign and [an invisible website](/notes/grantmakers-check-your-website-first.html) still loses the person who looks it up afterward to check it's real.
 
-<hr class="rule">
-
 <div class="cta-box">
-  <p><strong>If your organisation relies entirely on one channel, search, email, or social,</strong> and you're not sure what a second one would even look like, I offer a free 30-minute look at your site.</p>
-  <p class="cta-detail">You'll walk away with one concrete finding either way, whether or not we end up working together. <a href="mailto:hello@widiginanjar.com" onclick="gtag('event','contact_click',{'method':'email','location':'notes_cta'});">Get in touch</a> or <a href="/book.html" onclick="gtag('event','contact_click',{'method':'booking','location':'notes_cta'});">book a call</a>, or see the <a href="/services/ngo.html">full NGO service page</a> for more anonymised examples.</p>
+  <p><strong>Relying almost entirely on one channel and wondering where search fits in?</strong></p>
+  <p class="cta-detail">Send the URL and a short note to <a href="mailto:hello@widiginanjar.com" onclick="gtag('event','contact_click',{'method':'email','location':'notes_cta'});">hello@widiginanjar.com</a>, or see <a href="/services/">how I approach search diagnostics</a>.</p>
 </div>

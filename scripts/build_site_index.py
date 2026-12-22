@@ -26,7 +26,7 @@ SITE_URL = "https://widiginanjar.com"
 # (path, priority, changefreq)
 STATIC_PAGES = [
     ("/", "1.0", "weekly"),
-    ("/services/", "0.9", "monthly"),
+    ("/services/", "0.7", "monthly"),
     ("/writing/", "0.9", "weekly"),
     ("/notes/", "0.8", "weekly"),
     ("/about.html", "0.8", "monthly"),
@@ -39,22 +39,11 @@ STATIC_PAGES = [
 ]
 
 # (path, llms.txt title, llms.txt description)
-SERVICE_PAGES = [
-    ("/services/ngo.html", "SEO for NGOs & Mission-Driven Teams",
-     "Technical SEO for NGOs, nonprofits, and social enterprises."),
-    ("/services/b2b.html", "B2B SEO Strategy for Professional Services",
-     "SEO and backlink strategy for consulting, research, and B2B firms."),
-    ("/services/hospitality.html", "Restaurant SEO in Bali for Hospitality & F&B Brands",
-     "Local SEO and Google Business Profile optimisation for restaurants, bars, and hospitality groups."),
-    ("/services/ai-search-era.html", "AI Search Optimization & Citability",
-     "Helping organisations get found and accurately cited by ChatGPT, Perplexity, and Google AI summaries."),
-    ("/services/konsultan-seo-bali.html", "Konsultan SEO di Bali untuk Hotel, Restoran, dan Yayasan",
-     "SEO services in Bahasa Indonesia for hotels, villas, restaurants, and foundations in Bali."),
-]
+SERVICE_PAGES = []
 
 LLMS_HEADER = """# Widi Ginanjar
 
-> Works on community programs and the applied research around them, mostly on sustainability, in Indonesia. Also does SEO consulting for NGOs, B2B firms, hospitality brands, and organisations navigating AI search, and writes field notes and essays in Bahasa Indonesia. Background in community-based development (Delterra, YCAB, BIDUK) and in SEO and growth marketing (BetterPic, Runflow).
+> Works on community programs and the applied research around them, mostly on sustainability, in Indonesia. Writes field notes and essays in Bahasa Indonesia, and takes on occasional technical SEO and search-structure work on the side. Background in community-based development (Delterra, YCAB, BIDUK) and in SEO and growth marketing (BetterPic, Runflow).
 """
 
 
@@ -180,7 +169,7 @@ def build_llms(essays, en_essays, notes):
     parts += [line(essay_title(p), f"{SITE_URL}/writing/{p['slug']}.html", essay_desc(p, en_slug_set)) for p in essays]
 
     parts.append("\n## Services\n")
-    parts.append(line("Services overview", f"{SITE_URL}/services/", "SEO consulting: services and booking."))
+    parts.append(line("SEO Consulting", f"{SITE_URL}/services/", "Select technical SEO, search-architecture, and AI-citability diagnostics alongside sustainability programs and applied research."))
     parts += [line(t, SITE_URL + path, d) for path, t, d in SERVICE_PAGES
               if os.path.exists(os.path.join(ROOT, path.lstrip("/")))]
     parts.append(line("About", f"{SITE_URL}/about.html", "Background, approach, and career history."))
@@ -198,7 +187,7 @@ def build_llms(essays, en_essays, notes):
     parts += [line(p.get("title", ""), f"{SITE_URL}/notes/{p['slug']}.html", p.get("description", "")) for p in notes]
 
     parts.append("\n## Optional\n")
-    parts.append(line("Book a free 30-minute look", f"{SITE_URL}/book.html", "Scheduling page for a free site review."))
+    parts.append(line("Book a call", f"{SITE_URL}/book.html", "Scheduling page for conversations on sustainability programs, applied research, or search diagnostics."))
 
     with open(os.path.join(ROOT, "llms.txt"), "w", encoding="utf-8") as f:
         f.write("\n".join(parts) + "\n")

@@ -116,7 +116,7 @@ def target_exists(url):
 
 def check_pages():
     pages = [p for p in glob.glob(os.path.join(ROOT, "**", "*.html"), recursive=True)
-             if "/node_modules/" not in p and os.path.basename(p) not in SKIP_PAGES]
+             if "/node_modules/" not in p and "/_archive/" not in p and os.path.basename(p) not in SKIP_PAGES]
     for page in sorted(pages):
         parser = PageParser()
         with open(page, encoding="utf-8") as f:
