@@ -1011,13 +1011,13 @@ ARTICLE_TEMPLATE = HEAD_COMMON + """
 """
 
 INDEX_TEMPLATE = HEAD_COMMON + """
-<title>Esai dan Catatan Lapangan | Widi Ginanjar</title>
+<title>Essays | Widi Ginanjar</title>
 <meta name="description" content="Esai pribadi dan catatan lapangan dari Widi Ginanjar, dalam Bahasa Indonesia.">
 <link rel="canonical" href="%%SITE_URL%%/writing/">
 <link rel="alternate" type="application/rss+xml" title="Esai Widi Ginanjar" href="/writing/feed.xml">
 
 <meta property="og:type" content="website">
-<meta property="og:title" content="Esai dan Catatan Lapangan | Widi Ginanjar">
+<meta property="og:title" content="Essays | Widi Ginanjar">
 <meta property="og:description" content="Esai pribadi dan catatan lapangan, dalam Bahasa Indonesia.">
 <meta property="og:url" content="%%SITE_URL%%/writing/">
 <meta property="og:image" content="%%SITE_URL%%/og-home.jpg?v=3">
@@ -1029,7 +1029,7 @@ INDEX_TEMPLATE = HEAD_COMMON + """
 {
   "@context": "https://schema.org",
   "@type": "CollectionPage",
-  "name": "Esai dan Catatan Lapangan | Widi Ginanjar",
+  "name": "Essays | Widi Ginanjar",
   "url": "%%SITE_URL%%/writing/",
   "description": "Esai pribadi dan catatan lapangan dari Widi Ginanjar, dalam Bahasa Indonesia.",
   "inLanguage": "id",
