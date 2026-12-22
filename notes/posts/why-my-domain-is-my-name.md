@@ -12,6 +12,7 @@ sources:
   - title: "Exact Match Domains: value in 2025"
     url: "https://searchengineland.com/exact-match-domains-value-453837"
     publisher: "Search Engine Land"
+image_caption: "Small sign mounted beneath windows on a building facade. Photo via Unsplash."
 ---
 
 A friend asked me recently why my portfolio sits at widiginanjar.com instead of something like balieseo.com. Fair question. A domain that matches what people actually type into Google sounds like it should win by default.

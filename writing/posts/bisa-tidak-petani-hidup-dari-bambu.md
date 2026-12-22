@@ -12,6 +12,7 @@ question: "Kalau bambu sebegitu dibutuhkan, kenapa petani justru menebangnya?"
 title_en: "Can Farmers Make a Living from Bamboo?"
 description_en: "A rough one-hectare calculation of bamboo against coffee and citrus, and why farmers in Bali are cutting their bamboo down."
 image: img/bambu-petani-cover.jpg
+image_caption: "Rumpun bambu dewasa sebelum panen. Foto: Widi Ginanjar."
 ---
 
 **TL;DR** (singkatnya, keburu ngantuk)

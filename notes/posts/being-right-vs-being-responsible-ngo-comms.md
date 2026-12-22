@@ -12,6 +12,7 @@ sources:
   - title: "Fearing Retaliation, Loss of Funding, Many Nonprofits Stay Quiet"
     url: "https://www.philanthropy.com/news/fearing-retaliation-loss-of-funding-many-nonprofits-stay-quiet-on-trump/"
     publisher: "The Chronicle of Philanthropy"
+image_caption: "Close-up of raw numerical records on screen. Photo via Unsplash."
 ---
 
 **The bottom line:** a colleague told me the last line of a post I wrote sounded passive-aggressive. My first move was to defend it, since the numbers behind it were solid. It took me a while to see the argument was never really about the numbers. It was three different questions, all squeezed into one sentence, and no rewording was going to fix that.

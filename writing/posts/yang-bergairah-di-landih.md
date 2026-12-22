@@ -11,6 +11,7 @@ question: "Kenapa di desa yang dikenal karena bambunya, yang tumbuh subur justru
 title_en: "What Thrives in Landih"
 description_en: "In Landih, Bangli, coffee and citrus are thriving, while bamboo is pushed to the slopes and riverbanks."
 image: img/landih-cover-kopi.jpg
+image_caption: "Barisan tanaman muda yang terawat di lahan datar Desa Landih, Bangli. Foto: Widi Ginanjar."
 ---
 
 Pertama kali datang ke Landih, saya datang untuk urusan bambu. Tapi entah kenapa, yang terlihat bergairah justru kopi dan jeruk.

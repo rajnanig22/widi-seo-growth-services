@@ -11,6 +11,7 @@ question: "Kenapa desa yang dekat danau terbesar di Bali harus membeli air?"
 title_en: "Once, Someone Asked for Water"
 description_en: "Field notes from a village in Bangli, Bali: a long dry season, water trucks at Rp250,000 each, an 80-metre borehole with no water, and a local legend of a water curse."
 image: img/meminta-air-cover.jpg
+image_caption: "Jalan desa dan teduhan rumpun bambu di Bangli saat musim kemarau. Foto: Widi Ginanjar."
 ---
 
 Ketemu orang di komunitas lalu ngobrol, saya jadi tahu hal-hal yang terlalu out of context sehingga tidak akan ditulis di laporan mana pun. Salah satunya urban legend.

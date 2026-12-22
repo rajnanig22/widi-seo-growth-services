@@ -12,6 +12,7 @@ sources:
   - title: "Keyword Difficulty: What It Is and How to Check It"
     url: "https://susodigital.com/thoughts/keyword-difficulty-what-it-is-how-to-check-it/"
     publisher: "SUSO Digital"
+image_caption: "Hanging street sign outside a neighborhood cafe. Photo via Unsplash."
 ---
 
 Three things one small audit turned up, the kind that actually change what you do next, not just interesting trivia.

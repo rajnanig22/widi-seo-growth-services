@@ -11,6 +11,7 @@ sources:
   - title: "45+ Nonprofit Marketing Statistics To Shape Your Outreach"
     url: "https://gettingattention.org/nonprofit-marketing-statistics/"
     publisher: "Getting Attention, citing Nonprofit Tech for Good"
+image_caption: "Checking off items by hand in a paper notebook. Photo via Unsplash."
 ---
 
 Most NGOs don't have anyone whose actual job is marketing. [Only 22% of nonprofits have a dedicated marketing staff member](https://umatechnology.org/110-nonprofit-marketing-statistics-and-insights-you-should-know/), which means the website usually falls to whoever's willing to touch it: a program officer, a founder, someone's part-time hire. Unsurprisingly, [only 37% of nonprofits have anything resembling a dedicated SEO strategy](https://gettingattention.org/nonprofit-marketing-statistics/). Not because SEO doesn't matter to them. Because nobody has the bandwidth to learn it on top of everything else.

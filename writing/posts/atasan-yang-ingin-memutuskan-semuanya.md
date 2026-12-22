@@ -11,6 +11,7 @@ question: "Kenapa organisasi yang semua urusannya lewat satu orang justru tidak 
 title_en: "The Boss Who Wants to Decide Everything"
 description_en: "What it is like to work under a micromanager from the middle, when leaving is reasonable, and one phone call I chose not to make."
 image: img/atasan-memutuskan-cover.jpg
+image_caption: "Ilustrasi alur kerja ketika seluruh keputusan organisasi harus melewati satu orang."
 ---
 
 Pesan masuk jam sembilan malam. Rencana yang kemarin sudah disepakati diganti, dan kamu, yang ditunjuk memimpin proyeknya, tahu paling akhir. Besok paginya timmu bertanya harus ikut arahan yang mana. Kamu sendiri juga belum tahu.

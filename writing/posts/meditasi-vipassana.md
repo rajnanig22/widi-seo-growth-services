@@ -11,6 +11,7 @@ title_en: "Meditation Is a Sneaky Trap"
 description_en: "Ten days of silent Vipassana retreat in Bogor, and an answer to people who ask why I went."
 note: "Esai ini pertama terbit di blog lamaku, Tracing Footsteps, pada 28 Juli 2019. Foto sampul: Kier in Sight Archives, Unsplash."
 image: img/meditasi-cover.jpg
+image_caption: "Bantal duduk meditasi. Foto: Kier in Sight Archives / Unsplash."
 ---
 
 Bagian dari upaya menepati janji di tulisan sebelumnya tentang Vipassana.
