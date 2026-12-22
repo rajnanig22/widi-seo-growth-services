@@ -56,19 +56,16 @@ notes/posts/*.md    ->  scripts/build_notes.py    ->  notes/*.html
 
 ## Roadmap
 
-About 100 hours of planned work, tracked in GitHub Issues:
+About 56 hours of planned work, tracked in GitHub Issues:
 
 | Feature | Issue | Estimate |
 |---|---|---|
 | Tags and search for essays and notes | #3 | 12 h |
-| RSS feeds for Writing and Notes | #4 | 4 h |
-| Bilingual metadata for Indonesian essays | #5 | 8 h |
 | Search Console and GA4 dashboard | #6 | 20 h |
-| Build checks and maintenance | #7 | 16 h |
-| Rewrite the About page | #9 | 8 h |
 | Image pipeline for photos and covers | #10 | 16 h |
 | Related essays and archive by year | #11 | 8 h |
-| Refresh service pages | #12 | 8 h |
+
+Done and closed: RSS feeds (#4), bilingual metadata for Indonesian essays (#5), build checks (#7), About page rewrite (#9) and the service page refresh (#12).
 
 ## Working with Claude Code
 

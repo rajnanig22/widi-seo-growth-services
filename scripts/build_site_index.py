@@ -52,7 +52,9 @@ def load_posts(folder, subfolder=""):
     target = os.path.join(ROOT, folder, "posts", subfolder) if subfolder else os.path.join(ROOT, folder, "posts")
     if not os.path.isdir(target):
         return posts
-    for path in glob.glob(os.path.join(target, "*.md")):
+    # Sorted file names keep same-date posts in a fixed order (by slug), so llms.txt
+    # does not reshuffle between builds and matches the order on the list pages.
+    for path in sorted(glob.glob(os.path.join(target, "*.md"))):
         with open(path, "r", encoding="utf-8") as f:
             raw = f.read()
         match = re.match(r"^---\s*\n(.*?)\n---\s*\n", raw, re.DOTALL)
