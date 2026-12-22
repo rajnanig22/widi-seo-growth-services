@@ -57,7 +57,8 @@ title: "..."
 subtitle: "..."        # optional
 description: "..."     # one line, under about 160 characters
 tag: catatan lapangan
-topic: Environment    # one of the essay topics below, shown above the title (like Aeon)
+topic: "Environment"  # primary pillar (Environment, Economy & Work, Society & Culture; new pillars auto-appear in /writing/ filter)
+subtopic: "Bamboo & Agroforestry"  # specific standard SEO/entity subtopic shown after topic in the eyebrow
 date: 2026-10-30
 slug: ...
 image: img/cover.jpg   # optional
@@ -74,7 +75,7 @@ note: "..."            # optional footer line
 ---
 ```
 
-Essay topics (one per essay, in English, shown above the title on cards and on the essay page): Family, Rural life, Environment, Economy, Work, Knowledge, Culture, Mind. Reuse a topic before adding a new one; add one only when none fits. Once each topic has two or three essays, the Essays filter can switch from type to topic.
+Essay taxonomy (in English, shown as `Topic · Subtopic` above titles and injected into JSON-LD `articleSection` + `keywords` and `llms.txt`): three core pillars (`Environment`, `Economy & Work`, `Society & Culture`) power the `/writing/` filter dynamically from frontmatter, paired with an open entity `subtopic` per essay (for example `Bamboo & Agroforestry`, `Water Resources`, `Higher Education`, `Affordable Housing`, `Indonesian History`), while the essay form (`Personal essay`, `Field notes`, `Small study`) appears in card meta and the article side column.
 
 Inline photo: `![alt text](/writing/img/photo.jpg)` with the caption in *italics* on the next line.
 

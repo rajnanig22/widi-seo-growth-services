@@ -4,7 +4,8 @@ subtitle: "Tentang kemarau, truk air, dan kutukan yang diwariskan"
 seo_title: "Dulu Ada yang Meminta Air: Kemarau di Bangli"
 description: "Catatan lapangan soal kekeringan di Bangli: air tangki Rp250 ribu per truk, sumur bor 80 meter tanpa air, dan legenda kutukan air dekat Danau Batur."
 tag: catatan lapangan
-topic: Environment
+topic: "Environment"
+subtopic: "Water Resources"
 date: 2026-10-31
 slug: dulu-ada-yang-meminta-air
 question: "Kenapa desa yang dekat danau terbesar di Bali harus membeli air?"

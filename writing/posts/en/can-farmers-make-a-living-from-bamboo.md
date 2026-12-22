@@ -4,7 +4,8 @@ subtitle: "On bamboo gardens in Bali that are turning into citrus, coffee, and d
 seo_title: "Can Farmers Make a Living from Bamboo?"
 description: "A rough one-hectare calculation of bamboo against coffee and citrus, and why farmers in Bali are cutting their bamboo down."
 tag: riset kecil
-topic: Rural life
+topic: "Environment"
+subtopic: "Bamboo & Agroforestry"
 date: 2026-12-11
 slug: can-farmers-make-a-living-from-bamboo
 id_slug: bisa-tidak-petani-hidup-dari-bambu

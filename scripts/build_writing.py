@@ -215,6 +215,8 @@ ARTICLE_TEMPLATE = HEAD_COMMON + """
   "@type": "Article",
   "image": "%%OG_IMAGE%%",
   "headline": %%TITLE_JSON%%,%%ALT_HEADLINE%%
+  "articleSection": %%ARTICLE_SECTION_JSON%%,
+  "keywords": %%KEYWORDS_JSON%%,
   "inLanguage": "%%IN_LANGUAGE%%",
   "author": { "@type": "Person", "@id": "https://widiginanjar.com/#person", "name": "Widi Ginanjar", "url": "https://widiginanjar.com/about.html" },
   "mainEntityOfPage": "%%CANONICAL%%",
@@ -682,7 +684,7 @@ INDEX_TEMPLATE = HEAD_COMMON + """
   .article-card .card-body { display: flex; flex-direction: column; flex: 1; padding: 18px 20px 20px; min-width: 0; }
   .article-card .card-meta { margin-top: auto !important; padding-top: 14px; }
   .article-card-top { display: flex; align-items: center; justify-content: space-between; }
-  .article-card .tag { font-family: var(--mono); font-size: 10.5px; color: var(--accent); text-transform: lowercase; letter-spacing: 0.02em; }
+  .article-card .tag { font-family: var(--mono); font-size: 10.5px; color: var(--accent); text-transform: none; letter-spacing: 0.02em; }
   .article-card .go-arrow { font-family: var(--mono); font-size: 15px; color: var(--ink-soft); transition: color 0.15s ease, transform 0.15s ease; }
   .article-card:hover .go-arrow { color: var(--accent); transform: translateX(2px); }
   .article-card h2 { font-family: var(--serif); font-size: 18px; font-weight: 600; margin: 8px 0 6px; color: var(--ink); }
@@ -949,7 +951,7 @@ CARD_TEMPLATE = """    <a class="article-card" href="/writing/%%SLUG%%.html" dat
         </div>
         <h2>%%TITLE%%</h2>
 %%QUESTION_BLOCK%%        <p class="card-desc">%%DESCRIPTION%%</p>
-        <p class="card-meta">%%DATE_DISPLAY%% &middot; %%READ_TIME%%</p>
+        <p class="card-meta">%%FORM_LABEL%% &middot; %%DATE_DISPLAY%% &middot; %%READ_TIME%%</p>
       </div>
     </a>"""
 
@@ -1097,8 +1099,10 @@ def related_html(post, count=3):
     others = [p for p in ALL_POSTS if p["slug"] != post["slug"]]
     if not others:
         return ""
+    mtop = main_topic(post)
     tag = str(post.get("tag", ""))
-    picked = [p for p in others if str(p.get("tag", "")) == tag][:count]
+    picked = [p for p in others if main_topic(p) == mtop][:count]
+    picked += [p for p in others if p not in picked and str(p.get("tag", "")) == tag][:count - len(picked)]
     picked += [p for p in others if p not in picked][:count - len(picked)]
     cards = []
     for p in picked:
@@ -1129,9 +1133,11 @@ def related_en_html(en_post, en_by_id_slug, count=3):
     others = [p for p in ALL_POSTS if p["slug"] != id_slug and p["slug"] != en_post["slug"]]
     if not others:
         return ""
+    mtop = main_topic(en_post)
     tag = str(en_post.get("tag", ""))
     with_en = [p for p in others if p["slug"] in en_by_id_slug]
     picked = with_en[:count]
+    picked += [p for p in others if p not in picked and main_topic(p) == mtop][:count - len(picked)]
     picked += [p for p in others if p not in picked and str(p.get("tag", "")) == tag][:count - len(picked)]
     picked += [p for p in others if p not in picked][:count - len(picked)]
     cards = []
@@ -1235,15 +1241,17 @@ def build_article(post, en_by_slug=None):
     place = str(post.get("place") or "").strip()
     if place:
         side_extra += f'    <p class="side-line">{html.escape(place)}</p>\n'
-    side_extra += f'    <p class="side-line">{word_count} words</p>\n'
+    tag = str(post.get("tag", "tulisan"))
+    form_singular = tag_en(tag, plural=False)
+    side_extra += f'    <p class="side-line">{html.escape(form_singular)} &middot; {word_count} words</p>\n'
     m = re.search(r"<h([23])>Sumber</h\1>\s*<(ol|ul)>(.*?)</\2>", body_html, re.S)
     if m:
         body_html = body_html.replace(m.group(0), m.group(0).replace(f"<h{m.group(1)}>Sumber", f'<h{m.group(1)} id="sumber">Sumber', 1), 1)
         n_src = m.group(3).count("<li")
         side_extra += f'    <p class="side-line"><a href="#sumber">{n_src} {"source" if n_src == 1 else "sources"}</a></p>\n'
-    tag = str(post.get("tag", "tulisan"))
-    topic_slug = re.sub(r"[^a-z0-9]+", "-", tag.lower()).strip("-")
-    side_extra += f'    <p class="side-topic"><a href="/writing/#{topic_slug}">{html.escape(tag_en(tag, plural=True))}</a></p>\n'
+    mtop = main_topic(post)
+    topic_slug = tag_slug(mtop)
+    side_extra += f'    <p class="side-topic"><a href="/writing/#{topic_slug}">{html.escape(mtop)}</a></p>\n'
     side_extra = side_bio_id + tldr_side + '    <div class="side-meta">\n' + side_extra + '    </div>\n'
 
     lang_meta = (f' &middot; <span><a class="meta-lang" href="{en_href}" lang="en">Read in English &rarr;</a></span>'
@@ -1278,6 +1286,8 @@ def build_article(post, en_by_slug=None):
         "SITE_URL": SITE_URL,
         "TITLE": html.escape(title_raw, quote=True),
         "TITLE_JSON": json.dumps(title_raw, ensure_ascii=False),
+        "ARTICLE_SECTION_JSON": json.dumps(main_topic(post), ensure_ascii=False),
+        "KEYWORDS_JSON": json.dumps(seo_keywords_list(post), ensure_ascii=False),
         # Search results can use a plainer title than the essay's own title.
         "ALT_HEADLINE": (f'\n  "alternativeHeadline": {json.dumps(str(post["title_en"]), ensure_ascii=False)},' if post.get("title_en") else ""),
         "SEO_TITLE": html.escape(str(post.get("seo_title") or title_raw), quote=True),
@@ -1367,15 +1377,17 @@ def build_en_article(post, id_by_slug, en_by_id_slug):
     place = str(post.get("place") or "").strip()
     if place:
         side_extra += f'    <p class="side-line">{html.escape(place)}</p>\n'
-    side_extra += f'    <p class="side-line">{word_count} words</p>\n'
+    tag = str(post.get("tag", "tulisan"))
+    form_singular = tag_en(tag, plural=False)
+    side_extra += f'    <p class="side-line">{html.escape(form_singular)} &middot; {word_count} words</p>\n'
     m = re.search(r"<h([23])>Sources</h\1>\s*<(ol|ul)>(.*?)</\2>", body_html, re.S)
     if m:
         body_html = body_html.replace(m.group(0), m.group(0).replace(f"<h{m.group(1)}>Sources", f'<h{m.group(1)} id="sources">Sources', 1), 1)
         n_src = m.group(3).count("<li")
         side_extra += f'    <p class="side-line"><a href="#sources">{n_src} {"source" if n_src == 1 else "sources"}</a></p>\n'
-    tag = str(post.get("tag", "tulisan"))
-    topic_slug = re.sub(r"[^a-z0-9]+", "-", tag.lower()).strip("-")
-    side_extra += f'    <p class="side-topic"><a href="/writing/#{topic_slug}">{html.escape(tag_en(tag, plural=True))}</a></p>\n'
+    mtop = main_topic(post)
+    topic_slug = tag_slug(mtop)
+    side_extra += f'    <p class="side-topic"><a href="/writing/#{topic_slug}">{html.escape(mtop)}</a></p>\n'
     side_extra = side_bio_en + tldr_side + '    <div class="side-meta">\n' + side_extra + '    </div>\n'
 
     lang_meta = (f' &middot; <span><a class="meta-lang" href="/writing/{html.escape(id_slug, quote=True)}.html" '
@@ -1410,6 +1422,8 @@ def build_en_article(post, id_by_slug, en_by_id_slug):
         "SITE_URL": SITE_URL,
         "TITLE": html.escape(title_raw, quote=True),
         "TITLE_JSON": json.dumps(title_raw, ensure_ascii=False),
+        "ARTICLE_SECTION_JSON": json.dumps(main_topic(post), ensure_ascii=False),
+        "KEYWORDS_JSON": json.dumps(seo_keywords_list(post), ensure_ascii=False),
         "ALT_HEADLINE": (f'\n  "alternativeHeadline": {json.dumps(str(id_post["title"]), ensure_ascii=False)},' if id_post and id_post.get("title") else ""),
         "SEO_TITLE": html.escape(str(post.get("seo_title") or title_raw), quote=True),
         "DESCRIPTION": html.escape(description_raw, quote=True),
@@ -1458,7 +1472,7 @@ HOME_CARD_TEMPLATE = """          <a class="w-card" href="/writing/%%SLUG%%.html
               <span class="tag">%%TAG_LABEL%%</span>
               <h3 lang="id">%%TITLE%%</h3>
               <p lang="%%DESC_LANG%%">%%DESCRIPTION%%</p>
-              <span class="w-meta">%%READ_TIME%% &middot; in Bahasa Indonesia</span>
+              <span class="w-meta">%%FORM_LABEL%% &middot; %%READ_TIME%% &middot; in Bahasa Indonesia</span>
             </span>
           </a>"""
 
@@ -1506,6 +1520,7 @@ def update_homepage(posts, limit=7):
         return {
             "SLUG": p["slug"],
             "TAG_LABEL": card_label(p),
+            "FORM_LABEL": html.escape(tag_en(p.get("tag"))),
             "TITLE": html.escape(str(p.get("title", "")), quote=True),
             "READ_TIME": p["_read_time"].replace("menit baca", "min read"),
         }
@@ -1557,32 +1572,59 @@ def tag_en(tag, plural=False):
     return t[:1].upper() + t[1:]
 
 
-def card_label(post):
-    """Label above a title, like Aeon's topic line: the essay's own topic if set, else its type in English."""
+TOPIC_ORDER = ["Environment", "Economy & Work", "Society & Culture"]
+
+
+def main_topic(post):
+    """Primary SEO/editorial pillar from frontmatter (falls back to form label if unset)."""
     topic = str(post.get("topic") or "").strip()
-    return html.escape(topic or tag_en(post.get("tag")))
+    return topic or tag_en(post.get("tag"))
+
+
+def sub_topic(post):
+    return str(post.get("subtopic") or "").strip()
+
+
+def seo_keywords_list(post):
+    items = []
+    for val in (main_topic(post), sub_topic(post), tag_en(post.get("tag"), plural=False)):
+        if val and val not in items:
+            items.append(val)
+    return items
+
+
+def card_label(post):
+    """Eyebrow label above a title: 'Main Topic · Subtopic' when subtopic is set, else Main Topic."""
+    mtop = main_topic(post)
+    stop = sub_topic(post)
+    if stop:
+        return f"{html.escape(mtop)} &middot; {html.escape(stop)}"
+    return html.escape(mtop)
 
 
 def tag_slug(tag):
-    """'catatan lapangan' -> 'catatan-lapangan', for data attributes and URL hashes."""
+    """'Economy & Work' -> 'economy-work', for data attributes and URL hashes."""
     return re.sub(r"[^a-z0-9]+", "-", str(tag).lower()).strip("-") or "tulisan"
 
 
 def filter_html(posts):
-    """Tag filter buttons above the essay list: 'semua' first, then tags by count.
-    Hidden until the page script runs, so the list still works without JS."""
+    """Dynamic topic filter buttons above /writing/: 'All' first, then Main Topics from frontmatter.
+    Canonical pillars appear in consistent editorial order, and any future new topic appears automatically."""
     counts = {}
     for p in posts:
-        t = str(p.get("tag", "tulisan"))
-        counts[t] = counts.get(t, 0) + 1
+        mt = main_topic(p)
+        counts[mt] = counts.get(mt, 0) + 1
     if len(counts) < 2:
         return ""
-    tags = sorted(counts, key=lambda t: (-counts[t], t))
-    def btn(slug, label, n):
+    topics = sorted(
+        counts,
+        key=lambda t: (TOPIC_ORDER.index(t) if t in TOPIC_ORDER else len(TOPIC_ORDER), -counts[t], t),
+    )
+    def btn(slug, label):
         return (f'    <button type="button" data-tag="{slug}" aria-pressed="false">'
                 f'{html.escape(label)}</button>')
-    rows = [btn("semua", "All", len(posts))] + [btn(tag_slug(t), tag_en(t, plural=True), counts[t]) for t in tags]
-    return ('  <div class="tag-filter" role="group" aria-label="Filter essays by type" hidden>\n'
+    rows = [btn("semua", "All")] + [btn(tag_slug(t), t) for t in topics]
+    return ('  <div class="tag-filter" role="group" aria-label="Filter essays by topic" hidden>\n'
             + "\n".join(rows) + "\n  </div>\n")
 
 
@@ -1593,7 +1635,8 @@ def build_index(posts):
             "THUMB": thumb_html(p),
             "TAG": card_label(p),
             "TAG_LABEL": card_label(p),
-            "TAG_SLUG": tag_slug(p.get("tag", "tulisan")),
+            "TAG_SLUG": tag_slug(main_topic(p)),
+            "FORM_LABEL": html.escape(tag_en(p.get("tag"), plural=False)),
             "TITLE": html.escape(str(p.get("title", "")), quote=True),
             "DESCRIPTION": html.escape(str(p.get("description", "")), quote=True),
             "QUESTION_BLOCK": question_html(p, "        "),

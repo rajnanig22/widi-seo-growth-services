@@ -2,7 +2,8 @@
 title: "Meditasi adalah: Sebuah jebakan betmen"
 description: "Cerita 10 hari silent retreat Vipassana di Bogor, dan jawaban untuk pertanyaan orang soal kenapa aku ikut."
 tag: esai pribadi
-topic: Mind
+topic: "Society & Culture"
+subtopic: "Meditation"
 date: 2019-07-28
 slug: meditasi-vipassana
 question: "Kenapa ikut retreat diam 10 hari, kalau bukan karena stres atau ingin jadi biksu?"

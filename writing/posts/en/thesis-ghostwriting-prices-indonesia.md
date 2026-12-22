@@ -4,7 +4,8 @@ subtitle: "What used to be a paper flyer taped near campus photocopy shops now c
 seo_title: "Thesis Ghostwriting Prices in Indonesia"
 description: "83 thesis ghostwriting ads across 8 Indonesian cities: prices per chapter, the words sellers use, and the gaps that keep the market alive."
 tag: riset kecil
-topic: Economy
+topic: "Economy & Work"
+subtopic: "Higher Education"
 date: 2026-12-04
 slug: thesis-ghostwriting-prices-indonesia
 id_slug: harga-joki-skripsi
