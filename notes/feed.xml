@@ -94,19 +94,19 @@
 <p><strong>Same person. Two searches, minutes apart. Completely different answers.</strong></p>
 <figure>
 <svg viewBox="0 0 640 220" xmlns="http://www.w3.org/2000/svg">
-  <rect x="0" y="0" width="300" height="220" rx="10" fill="#F2F2F2" stroke="#111111" stroke-width="1.5"/>
-  <text x="150" y="34" text-anchor="middle" font-family="ui-monospace, monospace" font-size="12" fill="#111111">search: widiginanjar.com</text>
-  <text x="150" y="70" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="#111111">Correctly describes</text>
-  <text x="150" y="92" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="#111111">what the site covers</text>
-  <text x="150" y="130" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#6B6B6B">source: widiginanjar.com</text>
+  <rect x="0" y="0" width="300" height="220" rx="10" fill="#F2EFE9" stroke="#1C1B18" stroke-width="1.5"/>
+  <text x="150" y="34" text-anchor="middle" font-family="ui-monospace, monospace" font-size="12" fill="#1C1B18">search: widiginanjar.com</text>
+  <text x="150" y="70" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="#1C1B18">Correctly describes</text>
+  <text x="150" y="92" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="#1C1B18">what the site covers</text>
+  <text x="150" y="130" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#6B665E">source: widiginanjar.com</text>
 
-  <rect x="340" y="0" width="300" height="220" rx="10" fill="#FFFFFF" stroke="#E4E4E4" stroke-width="1.5"/>
-  <text x="490" y="34" text-anchor="middle" font-family="ui-monospace, monospace" font-size="12" fill="#6B6B6B">search: widi ginanjar</text>
-  <text x="490" y="70" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="#111111">Only describes the</text>
-  <text x="490" y="92" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="#111111">LinkedIn job history</text>
-  <text x="490" y="130" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#6B6B6B">source: linkedin.com</text>
-  <text x="490" y="160" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" fill="#6B6B6B">+ a disclaimer about</text>
-  <text x="490" y="176" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" fill="#6B6B6B">a different person</text>
+  <rect x="340" y="0" width="300" height="220" rx="10" fill="#FAF8F5" stroke="#E4DFD7" stroke-width="1.5"/>
+  <text x="490" y="34" text-anchor="middle" font-family="ui-monospace, monospace" font-size="12" fill="#6B665E">search: widi ginanjar</text>
+  <text x="490" y="70" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="#1C1B18">Only describes the</text>
+  <text x="490" y="92" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="#1C1B18">LinkedIn job history</text>
+  <text x="490" y="130" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#6B665E">source: linkedin.com</text>
+  <text x="490" y="160" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" fill="#6B665E">+ a disclaimer about</text>
+  <text x="490" y="176" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" fill="#6B665E">a different person</text>
 </svg>
 <figcaption>Same person, two queries, two very different answers.</figcaption>
 </figure>
@@ -135,14 +135,14 @@
     <content:encoded><![CDATA[<p>I was checking rankings for a client's cafe last week when I noticed something under one of their listings, right below the snippet, in small grey text:</p>
 <figure>
 <svg viewBox="0 0 640 170" xmlns="http://www.w3.org/2000/svg">
-  <rect x="0" y="0" width="640" height="170" rx="10" fill="#FFFFFF" stroke="#E4E4E4"/>
-  <text x="24" y="40" font-family="Georgia, serif" font-size="17" fill="#111111">A Cafe in Denpasar | Menu, Hours &amp; Location</text>
-  <text x="24" y="62" font-family="ui-monospace, monospace" font-size="11.5" fill="#6B6B6B">www.example-cafe.com</text>
-  <text x="24" y="90" font-family="Georgia, serif" font-size="13.5" fill="#111111">Cozy neighbourhood cafe serving coffee, brunch, and pastries.</text>
-  <text x="24" y="110" font-family="Georgia, serif" font-size="13.5" fill="#111111">Open daily from 8am. Dine-in and takeaway available.</text>
-  <text x="24" y="138" font-family="ui-monospace, monospace" font-size="12.5" fill="#6B6B6B">Missing: city</text>
-  <text x="112" y="138" font-family="ui-monospace, monospace" font-size="12.5" fill="#6B6B6B"> | </text>
-  <text x="122" y="138" font-family="ui-monospace, monospace" font-size="12.5" fill="#111111" text-decoration="underline">Show results with: city</text>
+  <rect x="0" y="0" width="640" height="170" rx="10" fill="#FAF8F5" stroke="#E4DFD7"/>
+  <text x="24" y="40" font-family="Georgia, serif" font-size="17" fill="#1C1B18">A Cafe in Denpasar | Menu, Hours &amp; Location</text>
+  <text x="24" y="62" font-family="ui-monospace, monospace" font-size="11.5" fill="#6B665E">www.example-cafe.com</text>
+  <text x="24" y="90" font-family="Georgia, serif" font-size="13.5" fill="#1C1B18">Cozy neighbourhood cafe serving coffee, brunch, and pastries.</text>
+  <text x="24" y="110" font-family="Georgia, serif" font-size="13.5" fill="#1C1B18">Open daily from 8am. Dine-in and takeaway available.</text>
+  <text x="24" y="138" font-family="ui-monospace, monospace" font-size="12.5" fill="#6B665E">Missing: city</text>
+  <text x="112" y="138" font-family="ui-monospace, monospace" font-size="12.5" fill="#6B665E"> | </text>
+  <text x="122" y="138" font-family="ui-monospace, monospace" font-size="12.5" fill="#1C1B18" text-decoration="underline">Show results with: city</text>
 </svg>
 <figcaption>What most people scroll past without reading.</figcaption>
 </figure>
@@ -172,15 +172,15 @@
 <p>Turns out, most people don't. <strong>Only 11 percent of the public can correctly explain what carbon offsetting actually means</strong>, according to a <a href="https://sustainablebrands.com/read/report-sustainability-language-barrier-business-consumers">UK survey covered by Sustainable Brands</a>. The same survey found that <strong>only 59 percent could correctly identify what "net-zero" means</strong>, even though it's one of the most repeated phrases in climate communication today.</p>
 <figure>
 <svg viewBox="0 0 600 190" xmlns="http://www.w3.org/2000/svg">
-  <text x="0" y="20" font-family="ui-monospace, monospace" font-size="11" fill="#6B6B6B"> share of the public who correctly understand the term</text>
-  <text x="0" y="60" font-family="Georgia, serif" font-size="13" fill="#111111">"Net-zero"</text>
-  <rect x="0" y="70" width="392" height="22" rx="4" fill="#F2F2F2"/>
-  <rect x="0" y="70" width="231" height="22" rx="4" fill="#111111"/>
-  <text x="239" y="86" font-family="ui-monospace, monospace" font-size="12" fill="#111111">59%</text>
-  <text x="0" y="130" font-family="Georgia, serif" font-size="13" fill="#111111">"Carbon offset"</text>
-  <rect x="0" y="140" width="392" height="22" rx="4" fill="#F2F2F2"/>
-  <rect x="0" y="140" width="43" height="22" rx="4" fill="#111111"/>
-  <text x="51" y="156" font-family="ui-monospace, monospace" font-size="12" fill="#111111">11%</text>
+  <text x="0" y="20" font-family="ui-monospace, monospace" font-size="11" fill="#6B665E"> share of the public who correctly understand the term</text>
+  <text x="0" y="60" font-family="Georgia, serif" font-size="13" fill="#1C1B18">"Net-zero"</text>
+  <rect x="0" y="70" width="392" height="22" rx="4" fill="#F2EFE9"/>
+  <rect x="0" y="70" width="231" height="22" rx="4" fill="#1C1B18"/>
+  <text x="239" y="86" font-family="ui-monospace, monospace" font-size="12" fill="#1C1B18">59%</text>
+  <text x="0" y="130" font-family="Georgia, serif" font-size="13" fill="#1C1B18">"Carbon offset"</text>
+  <rect x="0" y="140" width="392" height="22" rx="4" fill="#F2EFE9"/>
+  <rect x="0" y="140" width="43" height="22" rx="4" fill="#A64B2A"/>
+  <text x="51" y="156" font-family="ui-monospace, monospace" font-size="12" font-weight="600" fill="#A64B2A">11%</text>
 </svg>
 <figcaption>Two of the most repeated words in sustainability communication, from a UK survey of 1,000 adults conducted by Trajectory and Fleet Street, via <a href="https://sustainablebrands.com/read/report-sustainability-language-barrier-business-consumers">Sustainable Brands</a>.</figcaption>
 </figure>
@@ -190,15 +190,15 @@
 <p>The SDGs show the same gap in a slightly different shape. Globally, <a href="https://www.weforum.org/stories/2019/09/un-sustainable-development-goals/"><strong>74 percent of people have at least heard of the SDGs, but only 26 percent say they're actually familiar enough to explain them</strong></a>, according to a World Economic Forum survey of nearly 20,000 people across 28 countries. <strong>Hearing a term and understanding it are two different things, and most of the public only ever gets the first one.</strong></p>
 <figure>
 <svg viewBox="0 0 600 190" xmlns="http://www.w3.org/2000/svg">
-  <text x="0" y="20" font-family="ui-monospace, monospace" font-size="11" fill="#6B6B6B">global public awareness of the SDGs</text>
-  <text x="0" y="60" font-family="Georgia, serif" font-size="13" fill="#111111">Heard of the SDGs</text>
-  <rect x="0" y="70" width="392" height="22" rx="4" fill="#F2F2F2"/>
-  <rect x="0" y="70" width="290" height="22" rx="4" fill="#111111"/>
-  <text x="298" y="86" font-family="ui-monospace, monospace" font-size="12" fill="#111111">74%</text>
-  <text x="0" y="130" font-family="Georgia, serif" font-size="13" fill="#111111">Familiar enough to explain them</text>
-  <rect x="0" y="140" width="392" height="22" rx="4" fill="#F2F2F2"/>
-  <rect x="0" y="140" width="102" height="22" rx="4" fill="#111111"/>
-  <text x="110" y="156" font-family="ui-monospace, monospace" font-size="12" fill="#111111">26%</text>
+  <text x="0" y="20" font-family="ui-monospace, monospace" font-size="11" fill="#6B665E">global public awareness of the SDGs</text>
+  <text x="0" y="60" font-family="Georgia, serif" font-size="13" fill="#1C1B18">Heard of the SDGs</text>
+  <rect x="0" y="70" width="392" height="22" rx="4" fill="#F2EFE9"/>
+  <rect x="0" y="70" width="290" height="22" rx="4" fill="#1C1B18"/>
+  <text x="298" y="86" font-family="ui-monospace, monospace" font-size="12" fill="#1C1B18">74%</text>
+  <text x="0" y="130" font-family="Georgia, serif" font-size="13" fill="#1C1B18">Familiar enough to explain them</text>
+  <rect x="0" y="140" width="392" height="22" rx="4" fill="#F2EFE9"/>
+  <rect x="0" y="140" width="102" height="22" rx="4" fill="#A64B2A"/>
+  <text x="110" y="156" font-family="ui-monospace, monospace" font-size="12" font-weight="600" fill="#A64B2A">26%</text>
 </svg>
 <figcaption>Hearing the term and understanding it are two different things, per an <a href="https://www.weforum.org/stories/2019/09/un-sustainable-development-goals/">Ipsos survey for the World Economic Forum</a>.</figcaption>
 </figure>
@@ -225,15 +225,15 @@
 <p>I came across a clear example of that second, harder problem on Reddit. A small nonprofit built a fundraiser as a map instead of a normal donation page. Each US state had its own dollar goal, and the state lit up once it was funded. They also shared, publicly, which channels actually worked: <strong>cold email and generic social posts brought in almost nothing. Peer sharing, people posting the campaign and their own friends responding, brought in most of the money.</strong> I can't verify the exact figures from that post well enough to repeat them here, but the pattern lines up with what the wider data shows.</p>
 <figure>
 <svg viewBox="0 0 600 190" xmlns="http://www.w3.org/2000/svg">
-  <text x="0" y="20" font-family="ui-monospace, monospace" font-size="11" fill="#6B6B6B">share of donations raised, by page type</text>
-  <text x="0" y="60" font-family="Georgia, serif" font-size="13" fill="#111111">Peer-to-peer pages</text>
-  <rect x="0" y="70" width="392" height="22" rx="4" fill="#F2F2F2"/>
-  <rect x="0" y="70" width="341" height="22" rx="4" fill="#111111"/>
-  <text x="349" y="86" font-family="ui-monospace, monospace" font-size="12" fill="#111111">87%</text>
-  <text x="0" y="130" font-family="Georgia, serif" font-size="13" fill="#111111">General campaign page</text>
-  <rect x="0" y="140" width="392" height="22" rx="4" fill="#F2F2F2"/>
-  <rect x="0" y="140" width="51" height="22" rx="4" fill="#111111"/>
-  <text x="59" y="156" font-family="ui-monospace, monospace" font-size="12" fill="#111111">13%</text>
+  <text x="0" y="20" font-family="ui-monospace, monospace" font-size="11" fill="#6B665E">share of donations raised, by page type</text>
+  <text x="0" y="60" font-family="Georgia, serif" font-size="13" fill="#1C1B18">Peer-to-peer pages</text>
+  <rect x="0" y="70" width="392" height="22" rx="4" fill="#F2EFE9"/>
+  <rect x="0" y="70" width="341" height="22" rx="4" fill="#A64B2A"/>
+  <text x="349" y="86" font-family="ui-monospace, monospace" font-size="12" font-weight="600" fill="#A64B2A">87%</text>
+  <text x="0" y="130" font-family="Georgia, serif" font-size="13" fill="#1C1B18">General campaign page</text>
+  <rect x="0" y="140" width="392" height="22" rx="4" fill="#F2EFE9"/>
+  <rect x="0" y="140" width="51" height="22" rx="4" fill="#1C1B18"/>
+  <text x="59" y="156" font-family="ui-monospace, monospace" font-size="12" fill="#1C1B18">13%</text>
 </svg>
 <figcaption>Where peer-to-peer donations actually come from, per <a href="https://www.causevox.com/blog/peer-to-peer-fundraising/">CauseVox's fundraising data</a>.</figcaption>
 </figure>
@@ -264,27 +264,27 @@
 <strong>A funder or grantmaker</strong> wants proof of track record before committing anything.</p>
 <figure>
 <svg viewBox="0 0 700 260" xmlns="http://www.w3.org/2000/svg">
-  <rect x="220" y="10" width="260" height="50" rx="8" fill="#111111"/>
-  <text x="350" y="40" text-anchor="middle" font-family="ui-monospace, monospace" font-size="14" fill="#FFFFFF">your homepage</text>
+  <rect x="220" y="10" width="260" height="50" rx="8" fill="#1C1B18"/>
+  <text x="350" y="40" text-anchor="middle" font-family="ui-monospace, monospace" font-size="14" fill="#FAF8F5">your homepage</text>
 
-  <line x1="350" y1="60" x2="110" y2="130" stroke="#E4E4E4" stroke-width="2"/>
-  <line x1="350" y1="60" x2="350" y2="130" stroke="#E4E4E4" stroke-width="2"/>
-  <line x1="350" y1="60" x2="590" y2="130" stroke="#E4E4E4" stroke-width="2"/>
+  <line x1="350" y1="60" x2="110" y2="130" stroke="#E4DFD7" stroke-width="2"/>
+  <line x1="350" y1="60" x2="350" y2="130" stroke="#E4DFD7" stroke-width="2"/>
+  <line x1="350" y1="60" x2="590" y2="130" stroke="#E4DFD7" stroke-width="2"/>
 
-  <rect x="20" y="130" width="180" height="110" rx="8" fill="#FFFFFF" stroke="#E4E4E4"/>
-  <text x="110" y="158" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#6B6B6B">donor</text>
-  <text x="110" y="185" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#111111">"Is this</text>
-  <text x="110" y="203" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#111111">credible?"</text>
+  <rect x="20" y="130" width="180" height="110" rx="8" fill="#FAF8F5" stroke="#E4DFD7"/>
+  <text x="110" y="158" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#6B665E">donor</text>
+  <text x="110" y="185" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#1C1B18">"Is this</text>
+  <text x="110" y="203" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#1C1B18">credible?"</text>
 
-  <rect x="260" y="130" width="180" height="110" rx="8" fill="#FFFFFF" stroke="#E4E4E4"/>
-  <text x="350" y="158" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#6B6B6B">beneficiary</text>
-  <text x="350" y="185" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#111111">"How do I</text>
-  <text x="350" y="203" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#111111">get help?"</text>
+  <rect x="260" y="130" width="180" height="110" rx="8" fill="#FAF8F5" stroke="#E4DFD7"/>
+  <text x="350" y="158" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#6B665E">beneficiary</text>
+  <text x="350" y="185" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#1C1B18">"How do I</text>
+  <text x="350" y="203" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#1C1B18">get help?"</text>
 
-  <rect x="500" y="130" width="180" height="110" rx="8" fill="#FFFFFF" stroke="#E4E4E4"/>
-  <text x="590" y="158" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#6B6B6B">funder</text>
-  <text x="590" y="185" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#111111">"What's the</text>
-  <text x="590" y="203" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#111111">track record?"</text>
+  <rect x="500" y="130" width="180" height="110" rx="8" fill="#FAF8F5" stroke="#E4DFD7"/>
+  <text x="590" y="158" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#6B665E">funder</text>
+  <text x="590" y="185" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#1C1B18">"What's the</text>
+  <text x="590" y="203" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#1C1B18">track record?"</text>
 </svg>
 <figcaption>One homepage, three unrelated questions arriving at the same time.</figcaption>
 </figure>
@@ -320,31 +320,31 @@
 <p>This isn't just something NGOs do. It's a documented cognitive bias: once you know something well, it's hard to remember what it felt like not to know it, so you assume other people know more than they actually do.</p>
 <figure>
   <svg viewBox="0 0 680 220" xmlns="http://www.w3.org/2000/svg">
-    <text x="0" y="20" font-family="IBM Plex Mono, monospace" font-size="11" fill="#6B6B6B">what gets lost between knowing something and explaining it</text>
+    <text x="0" y="20" font-family="IBM Plex Mono, monospace" font-size="11" fill="#6B665E">what gets lost between knowing something and explaining it</text>
 
-    <rect x="0" y="45" width="190" height="130" rx="10" fill="#111111"/>
-    <text x="95" y="100" font-family="Georgia, serif" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="middle">What the team</text>
-    <text x="95" y="118" font-family="Georgia, serif" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="middle">actually knows</text>
-    <text x="95" y="145" font-family="Inter, sans-serif" font-size="10.5" fill="#E4E4E4" text-anchor="middle">full context, built</text>
-    <text x="95" y="160" font-family="Inter, sans-serif" font-size="10.5" fill="#E4E4E4" text-anchor="middle">over months of work</text>
+    <rect x="0" y="45" width="190" height="130" rx="10" fill="#1C1B18"/>
+    <text x="95" y="100" font-family="Georgia, serif" font-size="13" font-weight="600" fill="#FAF8F5" text-anchor="middle">What the team</text>
+    <text x="95" y="118" font-family="Georgia, serif" font-size="13" font-weight="600" fill="#FAF8F5" text-anchor="middle">actually knows</text>
+    <text x="95" y="145" font-family="Inter, sans-serif" font-size="10.5" fill="#E4DFD7" text-anchor="middle">full context, built</text>
+    <text x="95" y="160" font-family="Inter, sans-serif" font-size="10.5" fill="#E4DFD7" text-anchor="middle">over months of work</text>
 
-    <text x="220" y="115" font-family="IBM Plex Mono, monospace" font-size="18" fill="#6B6B6B">→</text>
+    <text x="220" y="115" font-family="IBM Plex Mono, monospace" font-size="18" fill="#6B665E">→</text>
 
-    <rect x="245" y="45" width="190" height="130" rx="10" fill="#F2F2F2" stroke="#111111" stroke-width="1"/>
-    <text x="340" y="100" font-family="Georgia, serif" font-size="13" font-weight="600" fill="#111111" text-anchor="middle">What gets said</text>
-    <text x="340" y="118" font-family="Georgia, serif" font-size="13" font-weight="600" fill="#111111" text-anchor="middle">out loud</text>
-    <text x="340" y="145" font-family="Inter, sans-serif" font-size="10.5" fill="#6B6B6B" text-anchor="middle">compressed into terms</text>
-    <text x="340" y="160" font-family="Inter, sans-serif" font-size="10.5" fill="#6B6B6B" text-anchor="middle">that assume shared context</text>
+    <rect x="245" y="45" width="190" height="130" rx="10" fill="#F2EFE9" stroke="#1C1B18" stroke-width="1"/>
+    <text x="340" y="100" font-family="Georgia, serif" font-size="13" font-weight="600" fill="#1C1B18" text-anchor="middle">What gets said</text>
+    <text x="340" y="118" font-family="Georgia, serif" font-size="13" font-weight="600" fill="#1C1B18" text-anchor="middle">out loud</text>
+    <text x="340" y="145" font-family="Inter, sans-serif" font-size="10.5" fill="#6B665E" text-anchor="middle">compressed into terms</text>
+    <text x="340" y="160" font-family="Inter, sans-serif" font-size="10.5" fill="#6B665E" text-anchor="middle">that assume shared context</text>
 
-    <text x="465" y="115" font-family="IBM Plex Mono, monospace" font-size="18" fill="#6B6B6B">→</text>
+    <text x="465" y="115" font-family="IBM Plex Mono, monospace" font-size="18" fill="#6B665E">→</text>
 
-    <rect x="490" y="45" width="190" height="130" rx="10" fill="#FFFFFF" stroke="#6B6B6B" stroke-width="1.5" stroke-dasharray="4 3"/>
-    <text x="585" y="100" font-family="Georgia, serif" font-size="13" font-weight="600" fill="#111111" text-anchor="middle">What an outsider</text>
-    <text x="585" y="118" font-family="Georgia, serif" font-size="13" font-weight="600" fill="#111111" text-anchor="middle">actually hears</text>
-    <text x="585" y="145" font-family="Inter, sans-serif" font-size="10.5" fill="#6B6B6B" text-anchor="middle">a guess, built from</text>
-    <text x="585" y="160" font-family="Inter, sans-serif" font-size="10.5" fill="#6B6B6B" text-anchor="middle">the name alone</text>
+    <rect x="490" y="45" width="190" height="130" rx="10" fill="#FAF8F5" stroke="#6B665E" stroke-width="1.5" stroke-dasharray="4 3"/>
+    <text x="585" y="100" font-family="Georgia, serif" font-size="13" font-weight="600" fill="#1C1B18" text-anchor="middle">What an outsider</text>
+    <text x="585" y="118" font-family="Georgia, serif" font-size="13" font-weight="600" fill="#1C1B18" text-anchor="middle">actually hears</text>
+    <text x="585" y="145" font-family="Inter, sans-serif" font-size="10.5" fill="#6B665E" text-anchor="middle">a guess, built from</text>
+    <text x="585" y="160" font-family="Inter, sans-serif" font-size="10.5" fill="#6B665E" text-anchor="middle">the name alone</text>
 
-    <text x="0" y="205" font-family="Inter, sans-serif" font-size="11" fill="#6B6B6B">Each arrow is a point where context quietly gets dropped, not deliberately, just unnoticed.</text>
+    <text x="0" y="205" font-family="Inter, sans-serif" font-size="11" fill="#6B665E">Each arrow is a point where context quietly gets dropped, not deliberately, just unnoticed.</text>
   </svg>
   <figcaption>The gap doesn't open all at once. It opens at each handoff, and nobody in the first box can see it happening.</figcaption>
 </figure>
@@ -524,25 +524,25 @@
 <p>What a checklist, or an AI reading your HTML, cannot do is tell you <strong>which problem is actually urgent and which one only looks urgent.</strong></p>
 <figure>
   <svg viewBox="0 0 680 260" xmlns="http://www.w3.org/2000/svg">
-    <text x="0" y="20" font-family="IBM Plex Mono, monospace" font-size="11" fill="#6B6B6B">what gets caught, and by what</text>
-    <rect x="0" y="35" width="325" height="210" rx="10" fill="#FFFFFF" stroke="#E4E4E4" stroke-width="1.5"/>
-    <text x="20" y="62" font-family="Georgia, serif" font-size="14" font-weight="600" fill="#111111">A checklist, or an AI prompt</text>
-    <text x="20" y="90" font-family="Inter, sans-serif" font-size="12" fill="#6B6B6B">Missing meta description</text>
-    <text x="20" y="112" font-family="Inter, sans-serif" font-size="12" fill="#6B6B6B">Leftover noindex tag</text>
-    <text x="20" y="134" font-family="Inter, sans-serif" font-size="12" fill="#6B6B6B">Broken canonical tag</text>
-    <text x="20" y="156" font-family="Inter, sans-serif" font-size="12" fill="#6B6B6B">Missing alt text</text>
-    <text x="20" y="178" font-family="Inter, sans-serif" font-size="12" fill="#6B6B6B">Keyword list, ranked by volume</text>
-    <text x="20" y="210" font-family="IBM Plex Mono, monospace" font-size="10.5" fill="#6B6B6B">Fast, cheap, and genuinely useful,</text>
-    <text x="20" y="226" font-family="IBM Plex Mono, monospace" font-size="10.5" fill="#6B6B6B">as far as it goes</text>
-    <rect x="355" y="35" width="325" height="210" rx="10" fill="#F2F2F2" stroke="#111111" stroke-width="1.5"/>
-    <text x="375" y="62" font-family="Georgia, serif" font-size="14" font-weight="600" fill="#111111">Judgment</text>
-    <text x="375" y="90" font-family="Inter, sans-serif" font-size="12" fill="#111111">Which fix is actually urgent</text>
-    <text x="375" y="112" font-family="Inter, sans-serif" font-size="12" fill="#111111">A staging link that's really a security gap</text>
-    <text x="375" y="134" font-family="Inter, sans-serif" font-size="12" fill="#111111">Zero traffic is a symptom worth chasing</text>
-    <text x="375" y="156" font-family="Inter, sans-serif" font-size="12" fill="#111111">Which keyword actually fits the business</text>
-    <text x="375" y="178" font-family="Inter, sans-serif" font-size="12" fill="#111111">Whether a fix actually worked</text>
-    <text x="375" y="210" font-family="IBM Plex Mono, monospace" font-size="10.5" fill="#111111">Slower, and the part someone</text>
-    <text x="375" y="226" font-family="IBM Plex Mono, monospace" font-size="10.5" fill="#111111">has to actually be paid to notice</text>
+    <text x="0" y="20" font-family="IBM Plex Mono, monospace" font-size="11" fill="#6B665E">what gets caught, and by what</text>
+    <rect x="0" y="35" width="325" height="210" rx="10" fill="#FAF8F5" stroke="#E4DFD7" stroke-width="1.5"/>
+    <text x="20" y="62" font-family="Georgia, serif" font-size="14" font-weight="600" fill="#1C1B18">A checklist, or an AI prompt</text>
+    <text x="20" y="90" font-family="Inter, sans-serif" font-size="12" fill="#6B665E">Missing meta description</text>
+    <text x="20" y="112" font-family="Inter, sans-serif" font-size="12" fill="#6B665E">Leftover noindex tag</text>
+    <text x="20" y="134" font-family="Inter, sans-serif" font-size="12" fill="#6B665E">Broken canonical tag</text>
+    <text x="20" y="156" font-family="Inter, sans-serif" font-size="12" fill="#6B665E">Missing alt text</text>
+    <text x="20" y="178" font-family="Inter, sans-serif" font-size="12" fill="#6B665E">Keyword list, ranked by volume</text>
+    <text x="20" y="210" font-family="IBM Plex Mono, monospace" font-size="10.5" fill="#6B665E">Fast, cheap, and genuinely useful,</text>
+    <text x="20" y="226" font-family="IBM Plex Mono, monospace" font-size="10.5" fill="#6B665E">as far as it goes</text>
+    <rect x="355" y="35" width="325" height="210" rx="10" fill="#F2EFE9" stroke="#1C1B18" stroke-width="1.5"/>
+    <text x="375" y="62" font-family="Georgia, serif" font-size="14" font-weight="600" fill="#1C1B18">Judgment</text>
+    <text x="375" y="90" font-family="Inter, sans-serif" font-size="12" fill="#1C1B18">Which fix is actually urgent</text>
+    <text x="375" y="112" font-family="Inter, sans-serif" font-size="12" fill="#1C1B18">A staging link that's really a security gap</text>
+    <text x="375" y="134" font-family="Inter, sans-serif" font-size="12" fill="#1C1B18">Zero traffic is a symptom worth chasing</text>
+    <text x="375" y="156" font-family="Inter, sans-serif" font-size="12" fill="#1C1B18">Which keyword actually fits the business</text>
+    <text x="375" y="178" font-family="Inter, sans-serif" font-size="12" fill="#1C1B18">Whether a fix actually worked</text>
+    <text x="375" y="210" font-family="IBM Plex Mono, monospace" font-size="10.5" fill="#1C1B18">Slower, and the part someone</text>
+    <text x="375" y="226" font-family="IBM Plex Mono, monospace" font-size="10.5" fill="#1C1B18">has to actually be paid to notice</text>
   </svg>
   <figcaption>Same site, same list of fixes. Only one column tells you what actually matters.</figcaption>
 </figure>
@@ -574,15 +574,15 @@
 <p>This isn't a coincidence, and it isn't unique to whatever system I was reviewing. <a href="https://prsay.prsa.org/2026/05/11/how-to-increase-ai-citations-with-clear-writing/">Writing guidance aimed specifically at AI citation calls this "atomic" writing</a>: one idea, fully expressed, able to stand alone without needing the sentence before or after it to make sense. AI systems tend to extract from the start of a page, section, or paragraph first, and they'll skip a passage that depends on surrounding context to land correctly.</p>
 <figure>
   <svg viewBox="0 0 640 210" xmlns="http://www.w3.org/2000/svg">
-    <text x="0" y="20" font-family="IBM Plex Mono, monospace" font-size="11" fill="#6B6B6B">same fact, ordered two different ways</text>
-    <rect x="0" y="35" width="640" height="65" rx="6" fill="#FFFFFF" stroke="#E4E4E4" stroke-width="1.5"/>
-    <text x="16" y="58" font-family="Inter, sans-serif" font-size="12" fill="#111111">"While there are exceptions for syndicated content,</text>
-    <text x="16" y="76" font-family="Inter, sans-serif" font-size="12" fill="#111111">canonical tags generally redirect authority to the original page."</text>
-    <text x="16" y="93" font-family="IBM Plex Mono, monospace" font-size="10.5" fill="#6B6B6B">cut after the first clause &rarr; leaves an unresolved "while," no claim</text>
-    <rect x="0" y="115" width="640" height="65" rx="6" fill="#F2F2F2" stroke="#111111" stroke-width="1.5"/>
-    <text x="16" y="138" font-family="Inter, sans-serif" font-size="12" fill="#111111">"Canonical tags redirect authority to the original page,</text>
-    <text x="16" y="156" font-family="Inter, sans-serif" font-size="12" fill="#111111">though exceptions apply for syndicated content."</text>
-    <text x="16" y="173" font-family="IBM Plex Mono, monospace" font-size="10.5" fill="#111111">cut after the first clause &rarr; the claim already stands on its own</text>
+    <text x="0" y="20" font-family="IBM Plex Mono, monospace" font-size="11" fill="#6B665E">same fact, ordered two different ways</text>
+    <rect x="0" y="35" width="640" height="65" rx="6" fill="#FAF8F5" stroke="#E4DFD7" stroke-width="1.5"/>
+    <text x="16" y="58" font-family="Inter, sans-serif" font-size="12" fill="#1C1B18">"While there are exceptions for syndicated content,</text>
+    <text x="16" y="76" font-family="Inter, sans-serif" font-size="12" fill="#1C1B18">canonical tags generally redirect authority to the original page."</text>
+    <text x="16" y="93" font-family="IBM Plex Mono, monospace" font-size="10.5" fill="#6B665E">cut after the first clause &rarr; leaves an unresolved "while," no claim</text>
+    <rect x="0" y="115" width="640" height="65" rx="6" fill="#F2EFE9" stroke="#1C1B18" stroke-width="1.5"/>
+    <text x="16" y="138" font-family="Inter, sans-serif" font-size="12" fill="#1C1B18">"Canonical tags redirect authority to the original page,</text>
+    <text x="16" y="156" font-family="Inter, sans-serif" font-size="12" fill="#1C1B18">though exceptions apply for syndicated content."</text>
+    <text x="16" y="173" font-family="IBM Plex Mono, monospace" font-size="10.5" fill="#1C1B18">cut after the first clause &rarr; the claim already stands on its own</text>
   </svg>
   <figcaption>Same information, but only one version survives being lifted out mid-sentence</figcaption>
 </figure>
@@ -611,28 +611,28 @@
 <figure>
   <svg viewBox="0 0 680 340" xmlns="http://www.w3.org/2000/svg">
     <defs>
-      <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M2 1L8 5L2 9" fill="none" stroke="#6B6B6B" stroke-width="1.5"/></marker>
+      <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M2 1L8 5L2 9" fill="none" stroke="#6B665E" stroke-width="1.5"/></marker>
     </defs>
-    <text x="40" y="28" font-family="IBM Plex Mono, monospace" font-size="12" fill="#6B6B6B">what a crawler actually extracts</text>
-    <rect x="40" y="45" width="280" height="255" rx="12" fill="#FFFFFF" stroke="#E4E4E4" stroke-width="1.5"/>
-    <text x="60" y="75" font-family="Inter, sans-serif" font-size="14" font-weight="600" fill="#111111">60-page PDF report</text>
-    <line x1="60" y1="88" x2="300" y2="88" stroke="#E4E4E4" stroke-width="1"/>
-    <text x="60" y="112" font-family="Inter, sans-serif" font-size="12" fill="#6B6B6B">No crawlable heading hierarchy</text>
-    <text x="60" y="136" font-family="Inter, sans-serif" font-size="12" fill="#6B6B6B">No readable meta description</text>
-    <text x="60" y="160" font-family="Inter, sans-serif" font-size="12" fill="#6B6B6B">Internal links rarely followed</text>
-    <text x="60" y="184" font-family="Inter, sans-serif" font-size="12" fill="#6B6B6B">Text often locked in page images</text>
-    <text x="60" y="220" font-family="Inter, sans-serif" font-size="12" fill="#6B6B6B">Result: findings buried,</text>
-    <text x="60" y="238" font-family="Inter, sans-serif" font-size="12" fill="#6B6B6B">hard to surface or cite</text>
-    <rect x="360" y="45" width="280" height="255" rx="12" fill="#F2F2F2" stroke="#111111" stroke-width="1.5"/>
-    <text x="380" y="75" font-family="Inter, sans-serif" font-size="14" font-weight="600" fill="#111111">Short HTML article</text>
-    <line x1="380" y1="88" x2="620" y2="88" stroke="#111111" stroke-width="1"/>
-    <text x="380" y="112" font-family="Inter, sans-serif" font-size="12" fill="#111111">Clear H1/H2 structure</text>
-    <text x="380" y="136" font-family="Inter, sans-serif" font-size="12" fill="#111111">Real, specific meta description</text>
-    <text x="380" y="160" font-family="Inter, sans-serif" font-size="12" fill="#111111">Internal links carry weight</text>
-    <text x="380" y="184" font-family="Inter, sans-serif" font-size="12" fill="#111111">Findings sit in plain, indexable text</text>
-    <text x="380" y="220" font-family="Inter, sans-serif" font-size="12" fill="#111111">Result: specific, citable</text>
-    <text x="380" y="238" font-family="Inter, sans-serif" font-size="12" fill="#111111">findings</text>
-    <line x1="322" y1="172" x2="356" y2="172" stroke="#6B6B6B" stroke-width="1.5" marker-end="url(#arrow)"/>
+    <text x="40" y="28" font-family="IBM Plex Mono, monospace" font-size="12" fill="#6B665E">what a crawler actually extracts</text>
+    <rect x="40" y="45" width="280" height="255" rx="12" fill="#FAF8F5" stroke="#E4DFD7" stroke-width="1.5"/>
+    <text x="60" y="75" font-family="Inter, sans-serif" font-size="14" font-weight="600" fill="#1C1B18">60-page PDF report</text>
+    <line x1="60" y1="88" x2="300" y2="88" stroke="#E4DFD7" stroke-width="1"/>
+    <text x="60" y="112" font-family="Inter, sans-serif" font-size="12" fill="#6B665E">No crawlable heading hierarchy</text>
+    <text x="60" y="136" font-family="Inter, sans-serif" font-size="12" fill="#6B665E">No readable meta description</text>
+    <text x="60" y="160" font-family="Inter, sans-serif" font-size="12" fill="#6B665E">Internal links rarely followed</text>
+    <text x="60" y="184" font-family="Inter, sans-serif" font-size="12" fill="#6B665E">Text often locked in page images</text>
+    <text x="60" y="220" font-family="Inter, sans-serif" font-size="12" fill="#6B665E">Result: findings buried,</text>
+    <text x="60" y="238" font-family="Inter, sans-serif" font-size="12" fill="#6B665E">hard to surface or cite</text>
+    <rect x="360" y="45" width="280" height="255" rx="12" fill="#F2EFE9" stroke="#1C1B18" stroke-width="1.5"/>
+    <text x="380" y="75" font-family="Inter, sans-serif" font-size="14" font-weight="600" fill="#1C1B18">Short HTML article</text>
+    <line x1="380" y1="88" x2="620" y2="88" stroke="#1C1B18" stroke-width="1"/>
+    <text x="380" y="112" font-family="Inter, sans-serif" font-size="12" fill="#1C1B18">Clear H1/H2 structure</text>
+    <text x="380" y="136" font-family="Inter, sans-serif" font-size="12" fill="#1C1B18">Real, specific meta description</text>
+    <text x="380" y="160" font-family="Inter, sans-serif" font-size="12" fill="#1C1B18">Internal links carry weight</text>
+    <text x="380" y="184" font-family="Inter, sans-serif" font-size="12" fill="#1C1B18">Findings sit in plain, indexable text</text>
+    <text x="380" y="220" font-family="Inter, sans-serif" font-size="12" fill="#1C1B18">Result: specific, citable</text>
+    <text x="380" y="238" font-family="Inter, sans-serif" font-size="12" fill="#1C1B18">findings</text>
+    <line x1="322" y1="172" x2="356" y2="172" stroke="#6B665E" stroke-width="1.5" marker-end="url(#arrow)"/>
   </svg>
   <figcaption>Same underlying work, two very different outcomes for anything that isn't a human reading the file directly</figcaption>
 </figure>
@@ -712,15 +712,15 @@
 <p>This isn't a rare mistake. <a href="https://seranking.com/blog/title-tags-and-meta-descriptions-in-seo/">Analysis of 40,000 sites by SE Ranking</a> found that 71% had an empty or missing meta description, and nearly two-thirds had duplicate title tags. Generic or missing metadata isn't an edge case. It's closer to the default state of the average website, mine included, until someone actually checks.</p>
 <figure>
   <svg viewBox="0 0 600 170" xmlns="http://www.w3.org/2000/svg">
-    <text x="0" y="20" font-family="IBM Plex Mono, monospace" font-size="11" fill="#6B6B6B">what a non-rendering crawler actually saw</text>
-    <rect x="0" y="35" width="600" height="50" rx="6" fill="#FFFFFF" stroke="#E4E4E4" stroke-width="1.5"/>
-    <text x="16" y="55" font-family="IBM Plex Mono, monospace" font-size="12" fill="#111111">&lt;title&gt;</text>
-    <text x="80" y="55" font-family="Inter, sans-serif" font-size="12" fill="#111111">Notion</text>
-    <text x="16" y="73" font-family="IBM Plex Mono, monospace" font-size="11" fill="#6B6B6B">Notion's own generic product description, unrelated to my content</text>
-    <rect x="0" y="100" width="600" height="50" rx="6" fill="#F2F2F2" stroke="#111111" stroke-width="1.5"/>
-    <text x="16" y="120" font-family="IBM Plex Mono, monospace" font-size="12" fill="#111111">&lt;title&gt;</text>
-    <text x="80" y="120" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#111111">Widi Ginanjar | SEO Consulting</text>
-    <text x="16" y="138" font-family="IBM Plex Mono, monospace" font-size="11" fill="#111111">specific, accurate, written for this page and no other</text>
+    <text x="0" y="20" font-family="IBM Plex Mono, monospace" font-size="11" fill="#6B665E">what a non-rendering crawler actually saw</text>
+    <rect x="0" y="35" width="600" height="50" rx="6" fill="#FAF8F5" stroke="#E4DFD7" stroke-width="1.5"/>
+    <text x="16" y="55" font-family="IBM Plex Mono, monospace" font-size="12" fill="#1C1B18">&lt;title&gt;</text>
+    <text x="80" y="55" font-family="Inter, sans-serif" font-size="12" fill="#1C1B18">Notion</text>
+    <text x="16" y="73" font-family="IBM Plex Mono, monospace" font-size="11" fill="#6B665E">Notion's own generic product description, unrelated to my content</text>
+    <rect x="0" y="100" width="600" height="50" rx="6" fill="#F2EFE9" stroke="#1C1B18" stroke-width="1.5"/>
+    <text x="16" y="120" font-family="IBM Plex Mono, monospace" font-size="12" fill="#1C1B18">&lt;title&gt;</text>
+    <text x="80" y="120" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#1C1B18">Widi Ginanjar | SEO Consulting</text>
+    <text x="16" y="138" font-family="IBM Plex Mono, monospace" font-size="11" fill="#1C1B18">specific, accurate, written for this page and no other</text>
   </svg>
   <figcaption>Same content, two very different first impressions to anything that doesn't run JavaScript</figcaption>
 </figure>
@@ -746,16 +746,16 @@
 <p>Then I scrolled up to the AI Overview sitting above those results, for the exact same search. It got my role right, my background right, what I'm currently working on, all correct. And it cited exactly one source to get there: LinkedIn. My own site, sitting two spots below in the actual results, didn't get a mention. Not even a "some sources suggest."</p>
 <figure>
   <svg viewBox="0 0 600 210" xmlns="http://www.w3.org/2000/svg">
-    <text x="0" y="20" font-family="IBM Plex Mono, monospace" font-size="11" fill="#6B6B6B">same search, two different outcomes</text>
-    <rect x="0" y="40" width="280" height="150" rx="8" fill="#F2F2F2" stroke="#E4E4E4" stroke-width="1.5"/>
-    <text x="140" y="68" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10.5" fill="#6B6B6B">google organic results</text>
-    <text x="140" y="100" text-anchor="middle" font-family="Inter, sans-serif" font-size="13" fill="#111111">#1 LinkedIn</text>
-    <text x="140" y="124" text-anchor="middle" font-family="Inter, sans-serif" font-size="13" fill="#111111" font-weight="600">#2 widiginanjar.com</text>
-    <text x="140" y="148" text-anchor="middle" font-family="Inter, sans-serif" font-size="13" fill="#111111">#3 other profiles</text>
-    <rect x="320" y="40" width="280" height="150" rx="8" fill="#F2F2F2" stroke="#E4E4E4" stroke-width="1.5"/>
-    <text x="460" y="68" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10.5" fill="#6B6B6B">ai overview, sources cited</text>
-    <text x="460" y="110" text-anchor="middle" font-family="Inter, sans-serif" font-size="13" fill="#111111">LinkedIn</text>
-    <text x="460" y="140" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="11" fill="#6B6B6B">(nothing else cited)</text>
+    <text x="0" y="20" font-family="IBM Plex Mono, monospace" font-size="11" fill="#6B665E">same search, two different outcomes</text>
+    <rect x="0" y="40" width="280" height="150" rx="8" fill="#F2EFE9" stroke="#E4DFD7" stroke-width="1.5"/>
+    <text x="140" y="68" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10.5" fill="#6B665E">google organic results</text>
+    <text x="140" y="100" text-anchor="middle" font-family="Inter, sans-serif" font-size="13" fill="#1C1B18">#1 LinkedIn</text>
+    <text x="140" y="124" text-anchor="middle" font-family="Inter, sans-serif" font-size="13" fill="#1C1B18" font-weight="600">#2 widiginanjar.com</text>
+    <text x="140" y="148" text-anchor="middle" font-family="Inter, sans-serif" font-size="13" fill="#1C1B18">#3 other profiles</text>
+    <rect x="320" y="40" width="280" height="150" rx="8" fill="#F2EFE9" stroke="#E4DFD7" stroke-width="1.5"/>
+    <text x="460" y="68" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10.5" fill="#6B665E">ai overview, sources cited</text>
+    <text x="460" y="110" text-anchor="middle" font-family="Inter, sans-serif" font-size="13" fill="#1C1B18">LinkedIn</text>
+    <text x="460" y="140" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="11" fill="#6B665E">(nothing else cited)</text>
   </svg>
   <figcaption>Ranking #2 organically didn't translate into being cited at all</figcaption>
 </figure>
@@ -807,15 +807,15 @@
 <p>I audited a membership-based impact network whose work was genuinely strong. Real partnerships, real reach, a track record that held up under scrutiny. But their search traffic told a strange story: only 14 in every 100 visitors were arriving through search, compared to 40 in every 100 for organisations doing comparable work in the same space.</p>
 <figure>
   <svg viewBox="0 0 600 190" xmlns="http://www.w3.org/2000/svg">
-    <text x="0" y="20" font-family="IBM Plex Mono, monospace" font-size="11" fill="#6B6B6B">search traffic share, per 100 visitors</text>
-    <text x="0" y="60" font-family="Inter, sans-serif" font-size="13" fill="#111111">This organisation</text>
-    <rect x="0" y="70" width="196" height="22" rx="4" fill="#F2F2F2"/>
-    <rect x="0" y="70" width="70" height="22" rx="4" fill="#111111"/>
-    <text x="78" y="86" font-family="IBM Plex Mono, monospace" font-size="12" fill="#111111">14</text>
-    <text x="0" y="130" font-family="Inter, sans-serif" font-size="13" fill="#111111">Comparable organisations</text>
-    <rect x="0" y="140" width="392" height="22" rx="4" fill="#F2F2F2"/>
-    <rect x="0" y="140" width="200" height="22" rx="4" fill="#111111"/>
-    <text x="208" y="156" font-family="IBM Plex Mono, monospace" font-size="12" fill="#111111">40</text>
+    <text x="0" y="20" font-family="IBM Plex Mono, monospace" font-size="11" fill="#6B665E">search traffic share, per 100 visitors</text>
+    <text x="0" y="60" font-family="Inter, sans-serif" font-size="13" fill="#1C1B18">This organisation</text>
+    <rect x="0" y="70" width="196" height="22" rx="4" fill="#F2EFE9"/>
+    <rect x="0" y="70" width="70" height="22" rx="4" fill="#A64B2A"/>
+    <text x="78" y="86" font-family="IBM Plex Mono, monospace" font-size="12" font-weight="600" fill="#A64B2A">14</text>
+    <text x="0" y="130" font-family="Inter, sans-serif" font-size="13" fill="#1C1B18">Comparable organisations</text>
+    <rect x="0" y="140" width="392" height="22" rx="4" fill="#F2EFE9"/>
+    <rect x="0" y="140" width="200" height="22" rx="4" fill="#1C1B18"/>
+    <text x="208" y="156" font-family="IBM Plex Mono, monospace" font-size="12" fill="#1C1B18">40</text>
   </svg>
   <figcaption>Same sector, same relative credibility. One canonical tag was the difference.</figcaption>
 </figure>
@@ -823,18 +823,18 @@
 <p>The cause wasn't a lack of content or credibility. It was a canonical tag, quietly telling search engines that several of their most substantive pages weren't the "real" version of themselves. Search engines were deferring to a different page entirely, one with far less information. The organisation's actual work was there. It just wasn't the version anyone browsing or crawling was being pointed to.</p>
 <figure>
   <svg viewBox="0 0 600 200" xmlns="http://www.w3.org/2000/svg">
-    <rect x="20" y="30" width="160" height="110" rx="8" fill="#FFFFFF" stroke="#E4E4E4" stroke-width="1.5"/>
-    <text x="100" y="70" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" fill="#111111">Real page</text>
-    <text x="100" y="90" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" fill="#6B6B6B">full programme detail</text>
-    <path d="M180 85 C 260 85, 260 85, 340 85" stroke="#111111" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
-    <text x="260" y="70" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10.5" fill="#111111">canonical points here</text>
-    <rect x="340" y="30" width="160" height="110" rx="8" fill="#F2F2F2" stroke="#111111" stroke-width="1.5"/>
-    <text x="420" y="70" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" fill="#111111">Thin page</text>
-    <text x="420" y="90" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" fill="#6B6B6B">little real content</text>
-    <text x="300" y="175" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" fill="#111111">Search engines index and rank the thin page. The real one stays invisible.</text>
+    <rect x="20" y="30" width="160" height="110" rx="8" fill="#FAF8F5" stroke="#E4DFD7" stroke-width="1.5"/>
+    <text x="100" y="70" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" fill="#1C1B18">Real page</text>
+    <text x="100" y="90" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" fill="#6B665E">full programme detail</text>
+    <path d="M180 85 C 260 85, 260 85, 340 85" stroke="#1C1B18" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+    <text x="260" y="70" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10.5" fill="#1C1B18">canonical points here</text>
+    <rect x="340" y="30" width="160" height="110" rx="8" fill="#F2EFE9" stroke="#1C1B18" stroke-width="1.5"/>
+    <text x="420" y="70" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" fill="#1C1B18">Thin page</text>
+    <text x="420" y="90" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" fill="#6B665E">little real content</text>
+    <text x="300" y="175" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" fill="#1C1B18">Search engines index and rank the thin page. The real one stays invisible.</text>
     <defs>
       <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
-        <path d="M0,0 L8,4 L0,8 Z" fill="#111111"/>
+        <path d="M0,0 L8,4 L0,8 Z" fill="#1C1B18"/>
       </marker>
     </defs>
   </svg>
