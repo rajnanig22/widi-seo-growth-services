@@ -14,7 +14,7 @@ sources:
 image_caption: "Checking off items by hand in a paper notebook. Photo via Unsplash."
 ---
 
-Most NGOs don't have anyone whose actual job is marketing. [Only 22% of nonprofits have a dedicated marketing staff member](https://umatechnology.org/110-nonprofit-marketing-statistics-and-insights-you-should-know/), which means the website usually falls to whoever's willing to touch it: a program officer, a founder, someone's part-time hire. Unsurprisingly, [only 37% of nonprofits have anything resembling a dedicated SEO strategy](https://gettingattention.org/nonprofit-marketing-statistics/). Not because SEO doesn't matter to them. Because nobody has the bandwidth to learn it on top of everything else.
+Most NGOs don't have anyone whose actual job is marketing. [Only 22% of nonprofits have a dedicated marketing staff member](https://umatechnology.org/110-nonprofit-marketing-statistics-and-insights-you-should-know/), which means the website usually falls to whoever's willing to touch it: a program officer, a founder, someone's part-time hire. Unsurprisingly, [only 37% of nonprofits have anything resembling a dedicated SEO strategy](https://gettingattention.org/nonprofit-marketing-statistics/). Not because SEO doesn't matter to them. Because nobody has the bandwidth to learn it on top of everything else. And it does matter: when I [checked the traffic of 15 organisations](/notes/15-organizations-paid-traffic-pattern.html), almost all of them were found through unpaid search or by people who already knew the name.
 
 This is a checklist for that person. Nothing here requires a marketing background, a budget, or more than an afternoon.
 
@@ -28,7 +28,7 @@ Two lines below the title tag, look for `<meta name="description">`. If it's emp
 
 ## 3. Make sure your impact is actual text, not just images
 
-If your case studies, outcomes, or "who we've helped" content only exists as photos or infographics, none of it is readable by search engines or AI systems. A grantmaker's assistant searching your organisation's name won't find it either. Real text, even a short caption, is what gets indexed.
+If your case studies, outcomes, or "who we've helped" content only exists as photos or infographics, none of it is readable by search engines or AI systems. A grantmaker's assistant searching your organisation's name won't find it either. Real text, even a short caption, is what gets indexed. An [impact report that only exists as a PDF](/notes/pdf-invisible-to-search.html) has a similar problem.
 
 ## 4. Check that your site isn't accidentally hidden
 
