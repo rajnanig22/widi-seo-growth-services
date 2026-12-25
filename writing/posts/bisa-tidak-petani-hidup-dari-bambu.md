@@ -73,8 +73,6 @@ Saya perlu jujur soal batas hitungan ini. Semua angkanya kasar, dan sebagian har
 
 Tapi arahnya cukup jelas bagi saya tanpa bermaksud mendistorsi atau menyederhanakan kompleksitas di lapangan. Petani bisa hidup dari bambu, asal yang mereka jual sudah lebih dari sekadar batang mentah, dan pembelinya tidak datang lalu pergi tidak kembali lagi. Sampai semua prasyarat itu berubah, saya tidak bisa menyalahkan petani yang memilih jeruk.
 
-Di luar tulisan ini, saya ikut mengerjakan [studi rantai nilai bambu di Bali dan Jawa Barat](/research/bamboo-value-chain-bali-west-java.html) dan [survei pasar rumah bambu di Garut](/research/garut-housing-market-study.html).
-
 ---
 
 ### Sumber

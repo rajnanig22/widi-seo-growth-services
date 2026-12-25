@@ -1721,43 +1721,6 @@ def render_tldr_side_html(tldr_md):
     return f'    <div class="side-tldr">\n{indented}\n    </div>\n'
 
 
-def image_size(path):
-    """Width and height of a PNG or JPEG, read from its header (no Pillow needed). None if unknown."""
-    try:
-        with open(path, "rb") as f:
-            data = f.read()
-    except OSError:
-        return None
-    if data[:8] == b"\x89PNG\r\n\x1a\n":
-        return int.from_bytes(data[16:20], "big"), int.from_bytes(data[20:24], "big")
-    if data[:2] != b"\xff\xd8":
-        return None
-    i = 2
-    while i + 9 < len(data) and data[i] == 0xFF:
-        marker = data[i + 1]
-        if marker == 0xFF:  # padding byte
-            i += 1
-            continue
-        # Start-of-frame markers hold the size. C4, C8 and CC are other segments.
-        if 0xC0 <= marker <= 0xCF and marker not in (0xC4, 0xC8, 0xCC):
-            return int.from_bytes(data[i + 7:i + 9], "big"), int.from_bytes(data[i + 5:i + 7], "big")
-        i += 2 + int.from_bytes(data[i + 2:i + 4], "big")
-    return None
-
-
-def add_image_sizes(html_str):
-    """Adds width and height to local photos in the essay body, so text does not jump while they load."""
-    def repl(m):
-        tag = m.group(0)
-        src = re.search(r'\ssrc="(/[^"?]+)', tag)
-        if not src or re.search(r"\s(?:width|height)=", tag):
-            return tag
-        size = image_size(os.path.join(ROOT, src.group(1).lstrip("/")))
-        return tag.replace("<img", f'<img width="{size[0]}" height="{size[1]}"', 1) if size else tag
-
-    return re.sub(r"<img\b[^>]*>", repl, html_str)
-
-
 def convert_mid_essay_hrs_to_smallcaps(html_str):
     """Replaces mid-story <hr /> dividers (those followed by a narrative <p> rather than
     an <h2>/<h3> Sources/Notes heading) with vertical breathing room and 3 small-caps lead-in words."""
@@ -1960,7 +1923,7 @@ def build_article(post, en_by_slug=None):
     en_slug = str(post.get("en_slug") or "").strip()
     has_en = bool(en_slug and en_by_slug and en_slug in en_by_slug)
 
-    body_html = add_image_sizes(convert_mid_essay_hrs_to_smallcaps(markdown.markdown(post["body_md_article"], extensions=["extra", "sane_lists"])))
+    body_html = convert_mid_essay_hrs_to_smallcaps(markdown.markdown(post["body_md_article"], extensions=["extra", "sane_lists"]))
     # Indent the generated body so the page source stays readable.
     body_html = "\n".join("    " + line if line else line for line in body_html.splitlines())
 
@@ -2112,7 +2075,7 @@ def build_en_article(post, id_by_slug, en_by_id_slug):
     canonical = f"{SITE_URL}/writing/en/{slug}.html"
     date = str(post.get("date", ""))[:10]
 
-    body_html = add_image_sizes(convert_mid_essay_hrs_to_smallcaps(markdown.markdown(post["body_md_article"], extensions=["extra", "sane_lists"])))
+    body_html = convert_mid_essay_hrs_to_smallcaps(markdown.markdown(post["body_md_article"], extensions=["extra", "sane_lists"]))
     body_html = "\n".join("    " + line if line else line for line in body_html.splitlines())
 
     note = post.get("note")

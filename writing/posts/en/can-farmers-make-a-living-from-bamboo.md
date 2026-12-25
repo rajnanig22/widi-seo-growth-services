@@ -70,8 +70,6 @@ I need to be candid about the limits of these numbers. Every figure is an estima
 
 Even with those caveats, the basic direction holds. Farmers can make a living from bamboo once they sell more than raw poles, and once buyers keep coming back. Until those conditions exist, I cannot blame any farmer who chooses citrus.
 
-Outside this essay, I have worked on a [bamboo value chain study in Bali and West Java](/research/bamboo-value-chain-bali-west-java.html) and a [housing market survey for bamboo-frame homes in Garut](/research/garut-housing-market-study.html).
-
 ---
 
 ### Sources

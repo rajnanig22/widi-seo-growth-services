@@ -38,7 +38,7 @@ I've written about this gap before, [ranking well on Google versus being underst
 
 ## Why a domain search and a name search aren't the same question
 
-A domain is unambiguous. (I wrote separately about [why my domain is my name](/notes/why-my-domain-is-my-name.html).) There's one widiginanjar.com, so Google has one clear thing to describe, and it can pull straight from the site itself.
+A domain is unambiguous. There's one widiginanjar.com, so Google has one clear thing to describe, and it can pull straight from the site itself.
 
 A name is a different kind of query entirely. Plenty of people share a name, so Google has to guess which one you mean, and it leans on whatever source looks most established. In my case, that's a LinkedIn profile with years of history and 800-plus followers, against a three-week-old website with almost no other sites linking to it yet. LinkedIn wins that comparison easily, not because the information there is more accurate about what I actually do now, but because it's the source Google trusts more right now.
 

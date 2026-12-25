@@ -18,6 +18,6 @@ Proof beats claims, and proof takes longer to fake than a promise does. What's h
 
 ## Where the transferable part comes from
 
-None of my background is a typical path into SEO. Before it, I spent nearly four years coordinating [community-based sustainability work with village governments and waste operators](/research/village-waste-handover-framework.html), and before that I managed donor and partner relationships for crowdfunding campaigns. I also spent time reviewing AI model responses for factual accuracy, which is where a lot of the [AI-citability angle on this site](/notes/reviewing-ai-responses-writing-for-search.html) comes from.
+None of my background is a typical path into SEO. Before it, I spent nearly four years coordinating community-based sustainability work with village governments and waste operators, and before that I managed donor and partner relationships for crowdfunding campaigns. I also spent time reviewing AI model responses for factual accuracy, which is where a lot of the [AI-citability angle on this site](/notes/reviewing-ai-responses-writing-for-search.html) comes from.
 
 The parts that transfer are **building trust with people who have no reason to trust you yet**, and telling the difference between something that looks like a problem and something that actually is one. Neither was learned from an SEO course. If you want to see what I offer, it's on the [services page](/services/).
