@@ -516,6 +516,23 @@ ARTICLE_TEMPLATE = HEAD_COMMON + """
     .art-body:has(.side-tldr) .side-tldr { order: -1; margin: 0 0 28px; padding: 0 0 22px; border-bottom: 1px solid var(--rule); }
     .art-body:has(.side-tldr) .side-meta { order: 10; margin-top: 48px; padding-top: 28px; border-top: 1px solid var(--rule); color: var(--ink-soft); }
   }
+  /* Data tables in essays: three horizontal rules, no fills; wide tables scroll sideways inside their own box on phones */
+  article .tbl-block { margin: 1.8em 0 2em; font-family: var(--sans); color: var(--ink); }
+  article .tbl-caption { font-size: 14px; line-height: 1.45; margin: 0 0 8px; }
+  article .table-wrap { width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  article table.booktabs { width: 100%; border-collapse: collapse; font-size: 13px; line-height: 1.42; font-variant-numeric: tabular-nums; }
+  article table.booktabs thead tr { border-top: 1.6px solid var(--ink); border-bottom: 1px solid var(--ink); }
+  article table.booktabs tbody { border-bottom: 1.6px solid var(--ink); }
+  article table.booktabs th { font-weight: 600; text-align: left; vertical-align: bottom; padding: 8px 10px 8px 0; }
+  article table.booktabs td { vertical-align: top; padding: 5px 10px 5px 0; }
+  article table.booktabs tr.group-start td { border-top: 1px solid var(--ink); padding-top: 9px; }
+  article table.booktabs tr.group-end td { padding-bottom: 9px; }
+  article table.booktabs .num { text-align: right; }
+  article table.booktabs td.num { white-space: nowrap; }
+  article table.booktabs th:last-child, article table.booktabs td:last-child { padding-right: 0; }
+  article table.booktabs tr.highlight-zero td { color: var(--accent); font-weight: 600; }
+  article .tbl-block p.tbl-note { font-family: var(--sans); font-size: 12.5px; line-height: 1.5; color: var(--ink-soft); margin: 8px 0 0; }
+  @media (max-width: 700px) { article table.booktabs { min-width: 520px; font-size: 12.5px; } article table.booktabs:has(.var-col) { min-width: 760px; } }
   /* Aeon-style Small Caps section transitions (replacing mid-essay <hr> dividers while keeping endnote <hr>) */
   article p.sec-open { margin-top: 2.4em !important; }
   article p.sec-open .lead-in { text-transform: uppercase; font-size: 0.80em; letter-spacing: 0.085em; font-weight: 600; color: var(--ink); }
@@ -1799,15 +1816,22 @@ def format_date_en(date_value):
         return text
 
 
+def prose_only(text):
+    """Text as a reader sees it: no data tables, HTML tags or link addresses. Used for word counts."""
+    text = re.sub(r"<table.*?</table>", " ", text, flags=re.S)
+    text = re.sub(r"<[^>]+>", " ", text)
+    return re.sub(r"\]\([^)\s]*\)", "]", text)
+
+
 def reading_time(text):
     """About 200 words per minute, minimum 1 minute."""
-    words = re.findall(r"\w+", text)
+    words = re.findall(r"\w+", prose_only(text))
     return f"{max(1, math.ceil(len(words) / 200))} menit baca"
 
 
 def reading_time_en(text):
     """About 200 words per minute, minimum 1 minute."""
-    words = re.findall(r"\w+", text)
+    words = re.findall(r"\w+", prose_only(text))
     return f"{max(1, math.ceil(len(words) / 200))} min read"
 
 
@@ -1958,7 +1982,7 @@ def build_article(post, en_by_slug=None):
     # Word count with an English thousands separator (1,962), to match the
     # English side column. Kept outside the f-string: GitHub Actions runs
     # Python 3.11, which rejects backslashes there.
-    word_count = "{:,}".format(len(re.findall(r"\w+", post["body_md"])))
+    word_count = "{:,}".format(len(re.findall(r"\w+", prose_only(post["body_md"]))))
 
     # Side column, Aeon-like: the English summary as an open paragraph (it plays
     # the part of Aeon's author bio), then plain lines, then the tag as a topic link.
@@ -2104,7 +2128,7 @@ def build_en_article(post, id_by_slug, en_by_id_slug):
     if post.get("republished"):
         date_display = "First published " + date_display
     read_time = reading_time_en(post["body_md"])
-    word_count = "{:,}".format(len(re.findall(r"\w+", post["body_md"])))
+    word_count = "{:,}".format(len(re.findall(r"\w+", prose_only(post["body_md"]))))
 
     side_bio_en = ('    <p class="side-bio">Since 2016, <strong>Widi Ginanjar</strong> has worked mostly on community development programs and field research, '
                    'from microfinance with YCAB and village waste management in Bali with Delterra, to a bamboo program for sustainable construction with Bamboo Village Trust. '
