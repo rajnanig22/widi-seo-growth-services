@@ -2,7 +2,7 @@
 title: "Why Subsidized Housing Stays Out of Reach for Workers in South Bali"
 subtitle: "Income limits for subsidized housing now stretch into the middle class, while minimum-wage workers still risk falling short of bank rules and land prices push the homes further from their jobs."
 seo_title: "Subsidized Housing and South Bali Workers"
-description: "Land prices, mortgage income tests and a survey of 35 workers show why IDR 185 million subsidized homes are hard to reach in South Bali."
+description: "Room rents in South Bali already match a subsidized mortgage, yet land prices push the homes further from work and bank rules are hard to clear."
 tag: riset kecil
 topic: "Economy & Work"
 subtopic: "Affordable Housing"
@@ -13,6 +13,13 @@ image: img/rumah-subsidi-cover.jpg
 image_caption: "Motorbike traffic in front of Banjar Gerenceng, Denpasar. Photo: Widi Ginanjar."
 note: "This essay is the author's personal view and does not represent any organization."
 ---
+
+**TL;DR** (the short version)
+
+- Room rents in Denpasar and Badung already match or exceed the IDR 1.21m monthly subsidized mortgage, yet rising land costs have pushed most remaining IDR 185m projects two to three hours away to Buleleng and Jembrana.
+- Raising buyer income limits to IDR 9m (single) and IDR 11m (married) opened subsidized loans to middle-income earners, while minimum-wage and informal workers still risk falling short in bank screening.
+- None of the 27 on-site workers in the cleaned survey data could pay above IDR 3m a month on a mortgage, and not one of the 35 respondents chose a subsidized house in Buleleng or Jembrana.
+- Stretching loans to 40 years runs into the age-65 maturity cap for anyone over 25 and more than doubles total interest to IDR 240.76m, while urban subsidized flats face Bali's 15-meter building height limit.
 
 Every month, out of a household income of IDR 3.5 million to IDR 5 million (about USD 190 to USD 270), a domestic migrant worker in Denpasar, Bali's capital, sets aside IDR 1 million to IDR 1.75 million for rent. That pays for a single boarding room shared with family. Inside that room sit a small bathroom, a narrow kitchen counter, and a prepaid power meter topped up by the tenant.
 

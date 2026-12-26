@@ -2,7 +2,7 @@
 title: "Mengapa Rumah Subsidi Sulit Dijangkau Pekerja di Bali Selatan"
 subtitle: "Batas penghasilan program rumah subsidi diperluas sampai kelas menengah, sementara pekerja berupah minimum masih rawan terganjal syarat bank dan harga tanah membuat rumahnya makin jauh dari tempat kerja."
 seo_title: "Rumah Subsidi Rp185 Juta di Bali Selatan"
-description: "Rumah subsidi Rp185 juta makin jauh dari tempat kerja di Bali Selatan. Data harga tanah, syarat gaji KPR, dan survei 35 pekerja Sarbagita."
+description: "Sewa kos sudah setara cicilan KPR Rp1,21 juta, tetapi harga tanah menggeser rumah subsidi makin jauh dari tempat kerja dan syarat bank sulit ditembus."
 tag: riset kecil
 topic: "Economy & Work"
 subtopic: "Affordable Housing"
@@ -16,6 +16,13 @@ image: img/rumah-subsidi-cover.jpg
 image_caption: "Arus sepeda motor di depan Banjar Gerenceng, Denpasar. Foto: Widi Ginanjar."
 note: "Tulisan ini murni pendapat pribadi dan tidak mewakili lembaga mana pun."
 ---
+
+**TL;DR** (singkatnya)
+
+- Sewa kos di Denpasar dan Badung sudah setara atau melampaui cicilan KPR subsidi Rp1,21 juta sebulan, tetapi lonjakan harga tanah menggeser sebagian besar sisa proyek rumah Rp185 juta dua hingga tiga jam ke Buleleng dan Jembrana.
+- Perluasan batas penghasilan penerima subsidi hingga Rp9 juta (lajang) dan Rp11 juta (menikah) membuka akses bagi kelas menengah, sementara pekerja informal dan berupah minimum masih rawan terganjal syarat bank.
+- Dari 27 pekerja on-site dalam data bersih survei, tidak ada yang sanggup mencicil KPR di atas Rp3 juta sebulan, dan tidak ada satu pun dari 35 responden yang memilih rumah subsidi di Buleleng atau Jembrana.
+- Skema KPR 40 tahun terbentur batas usia lunas 65 tahun bagi pemohon di atas 25 tahun dan membuat total bunga lebih dari dua kali lipat, menjadi Rp240,76 juta, sedangkan rencana rusun subsidi perkotaan dibatasi aturan tinggi bangunan 15 meter.
 
 Setiap bulan, dari penghasilan keluarga Rp3,5 juta sampai Rp5 juta, seorang pekerja perantau di Kota Denpasar menyisihkan sebesar Rp1 juta hingga Rp1,75 juta untuk menyewa tempat tinggal. Uang itu habis untuk satu kamar kos petakan yang ia tempati bersama keluarganya. Di dalam petak tersebut terdapat kamar mandi, meja dapur kecil, dan meteran listrik prabayar yang diisi sendiri.
 
