@@ -1,17 +1,17 @@
 ---
-title: "Mengapa Program Rumah Subsidi Gagal Menjangkau Pekerja di Bali Selatan"
-subtitle: "Batas penghasilan penerima subsidi dinaikkan hingga memfasilitasi kelas menengah, sementara pekerja upah rendah tetap tak tersentuh KPR. Di saat yang sama, lonjakan harga tanah membuat rumah subsidi berhenti dibangun di dekat tempat kerja."
+title: "Mengapa Rumah Subsidi Sulit Dijangkau Pekerja di Bali Selatan"
+subtitle: "Subsidi kini lebih mudah diakses kelas menengah daripada pekerja berupah minimum, sementara harga tanah membuat rumahnya makin jauh dari tempat kerja."
 seo_title: "Rumah Subsidi Rp185 Juta di Bali Selatan"
 description: "Rumah subsidi Rp185 juta makin jauh dari tempat kerja di Bali Selatan. Data harga tanah, syarat gaji KPR, dan survei 35 pekerja Sarbagita."
 tag: riset kecil
 topic: "Economy & Work"
 subtopic: "Affordable Housing"
 date: 2026-12-26
-slug: mengapa-rumah-subsidi-gagal-menjangkau-pekerja-bali-selatan
-en_slug: why-subsidized-housing-fails-workers-south-bali
-question: "Kenapa rumah subsidi tidak sampai ke pekerja di Bali Selatan?"
-title_en: "Why Indonesia's Subsidized Housing Program Fails to Reach Workers in South Bali"
-description_en: "Land prices, mortgage income tests and a survey of 35 workers show why IDR 185 million subsidized homes miss workers in South Bali."
+slug: mengapa-rumah-subsidi-sulit-dijangkau-pekerja-bali-selatan
+en_slug: why-subsidized-housing-out-of-reach-south-bali
+question: "Siapa yang sebenarnya dijangkau rumah subsidi?"
+title_en: "Why Subsidized Housing Stays Out of Reach for Workers in South Bali"
+description_en: "Land prices, mortgage income tests and a survey of 35 workers show why IDR 185 million subsidized homes are hard to reach in South Bali."
 image: img/rumah-subsidi-cover.jpg
 image_caption: "Arus sepeda motor di depan Banjar Gerenceng, Denpasar. Foto: Widi Ginanjar."
 note: "Tulisan ini murni pendapat pribadi dan tidak mewakili lembaga mana pun."

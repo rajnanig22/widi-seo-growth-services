@@ -1,14 +1,14 @@
 ---
-title: "Why Indonesia's Subsidized Housing Program Fails to Reach Workers in South Bali"
-subtitle: "Higher buyer income limits opened subsidized mortgages to middle-class earners, while low-wage workers still fail bank screening. At the same time, soaring land prices have halted subsidized home construction near workplaces."
-seo_title: "Subsidized Housing Misses South Bali Workers"
-description: "Land prices, mortgage income tests and a survey of 35 workers show why IDR 185 million subsidized homes miss workers in South Bali."
+title: "Why Subsidized Housing Stays Out of Reach for Workers in South Bali"
+subtitle: "The subsidy is now easier to get for the middle class than for minimum-wage workers, while land prices push the homes further from their jobs."
+seo_title: "Subsidized Housing and South Bali Workers"
+description: "Land prices, mortgage income tests and a survey of 35 workers show why IDR 185 million subsidized homes are hard to reach in South Bali."
 tag: riset kecil
 topic: "Economy & Work"
 subtopic: "Affordable Housing"
 date: 2026-12-26
-slug: why-subsidized-housing-fails-workers-south-bali
-id_slug: mengapa-rumah-subsidi-gagal-menjangkau-pekerja-bali-selatan
+slug: why-subsidized-housing-out-of-reach-south-bali
+id_slug: mengapa-rumah-subsidi-sulit-dijangkau-pekerja-bali-selatan
 image: img/rumah-subsidi-cover.jpg
 image_caption: "Motorbike traffic in front of Banjar Gerenceng, Denpasar. Photo: Widi Ginanjar."
 note: "This essay is the author's personal view and does not represent any organization."
@@ -71,7 +71,7 @@ As Table 1 shows, once raw land hits IDR 1 million per square meter, land acquis
 
 Tabanan's land prices jumped fast because two pressures hit at once. On one side, [93 percent of investment in Bali concentrates inside Sarbagita](https://www.balipost.com/news/2026/09/18/582525/Harga-Tanah-di-Bali-Terus...html); as South Badung filled up and grew expensive, I suspect some commercial land buyers moved west into Tabanan. On the other side, after Bali lost [6,522 hectares of rice paddies between 2019 and 2024](https://tarubali.baliprov.go.id/moratorium-pembangunan-sebagai-instrumen-kepemimpinan-etis-dan-kebijakan-darurat-berbasis-data-di-provinsi-bali/), spatial zoning rules tightened to keep remaining farmland from being paved over. Buildable residential-zoned land grew scarce while competing buyers were ready to pay commercial rates.
 
-## Subsidies expand to the middle class while low-wage workers stay shut out
+## Subsidies expand to the middle class while low-wage workers still fall behind
 
 In April 2025, the central government widened buyer eligibility for subsidized housing through [Minister of Housing and Settlement Areas Regulation (Permen PKP) No. 5 of 2025](https://jdih.pkp.go.id/produk-hukum/permen-5-2025) to boost uptake under its Three Million Homes Program. In Bali, the monthly income ceiling for Low-Income Communities (*MBR*) rose from IDR 7 million and IDR 8 million to IDR 9 million for single applicants and IDR 11 million for married couples. Sitting at nearly three times [Bali's 2026 statutory minimum wages](https://cloud-ng.baliprov.go.id/disnakeresdm/2025/12/PENGUMUMAN-DAN-SK-UMK-UMSK-TAHUN-2026.pdf) (IDR 3.21 million up to IDR 3.79 million in Badung), the new ceiling brings middle-income earners into the subsidy pool, a group banks view as much safer borrowers than minimum-wage workers.
 
