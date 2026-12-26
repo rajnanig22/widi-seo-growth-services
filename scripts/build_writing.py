@@ -1816,15 +1816,22 @@ def format_date_en(date_value):
         return text
 
 
+def prose_only(text):
+    """Text as a reader sees it: no data tables, HTML tags or link addresses. Used for word counts."""
+    text = re.sub(r"<table.*?</table>", " ", text, flags=re.S)
+    text = re.sub(r"<[^>]+>", " ", text)
+    return re.sub(r"\]\([^)\s]*\)", "]", text)
+
+
 def reading_time(text):
     """About 200 words per minute, minimum 1 minute."""
-    words = re.findall(r"\w+", text)
+    words = re.findall(r"\w+", prose_only(text))
     return f"{max(1, math.ceil(len(words) / 200))} menit baca"
 
 
 def reading_time_en(text):
     """About 200 words per minute, minimum 1 minute."""
-    words = re.findall(r"\w+", text)
+    words = re.findall(r"\w+", prose_only(text))
     return f"{max(1, math.ceil(len(words) / 200))} min read"
 
 
@@ -1975,7 +1982,7 @@ def build_article(post, en_by_slug=None):
     # Word count with an English thousands separator (1,962), to match the
     # English side column. Kept outside the f-string: GitHub Actions runs
     # Python 3.11, which rejects backslashes there.
-    word_count = "{:,}".format(len(re.findall(r"\w+", post["body_md"])))
+    word_count = "{:,}".format(len(re.findall(r"\w+", prose_only(post["body_md"]))))
 
     # Side column, Aeon-like: the English summary as an open paragraph (it plays
     # the part of Aeon's author bio), then plain lines, then the tag as a topic link.
@@ -2121,7 +2128,7 @@ def build_en_article(post, id_by_slug, en_by_id_slug):
     if post.get("republished"):
         date_display = "First published " + date_display
     read_time = reading_time_en(post["body_md"])
-    word_count = "{:,}".format(len(re.findall(r"\w+", post["body_md"])))
+    word_count = "{:,}".format(len(re.findall(r"\w+", prose_only(post["body_md"]))))
 
     side_bio_en = ('    <p class="side-bio">Since 2016, <strong>Widi Ginanjar</strong> has worked mostly on community development programs and field research, '
                    'from microfinance with YCAB and village waste management in Bali with Delterra, to a bamboo program for sustainable construction with Bamboo Village Trust. '
