@@ -98,7 +98,7 @@ Tapi siapa pun penulisnya, yang membuat saya terus berpikir adalah betapa mudahn
 
 ---
 
-Saya kira penjual akan berhati-hati. Ternyata tidak, dan saya mulai paham kenapa. Secara hukum, [belum ada aturan yang tegas melarang jasa joki skripsi](https://www.hukumonline.com/klinik/a/hukumnya-mahasiswa-pakai-jasa-joki-skripsi-lt65dde16a1d1a0/), sehingga belum ada sanksi pidana yang jelas. Sanksi yang ada kebanyakan menyasar mahasiswa dan kampus, bukan penjualnya. Meski begitu, sumber yang sama menyebut penjoki bisa saja dijerat pasal pemalsuan.
+Saya kira penjual akan berhati-hati. Ternyata tidak, dan saya mulai paham kenapa. Secara hukum, [belum ada aturan yang tegas melarang jasa joki skripsi](https://www.hukumonline.com/klinik/a/hukumnya-mahasiswa-pakai-jasa-joki-skripsi-lt65dde16a1d1a0/), sehingga belum ada sanksi pidana yang jelas. Sanksi yang ada kebanyakan menyasar mahasiswa, bukan penjualnya. Meski begitu, sumber yang sama menyebut penjoki bisa saja dijerat pasal pemalsuan.
 
 Lalu ada satu akun yang punya highlight berjudul "Legalitas". Isinya surat keputusan Menteri Hukum tentang pengesahan sebuah perseroan perorangan bernama "Joki Skripsi", bertanggal Juni 2026. Reaksi pertama saya: tidak mungkin. Joki itu ghostwriting, itu curang. Mana ada lembaga hukum negara ini yang mengesahkannya?
 
