@@ -905,6 +905,17 @@
     window.addEventListener('scroll', check, { passive: true });
     b.addEventListener('click', function (e) { e.preventDefault(); window.scrollTo({ top: 0, behavior: 'smooth' }); });
   })();
+  /* Side column taller than the screen: let it scroll with the page until its last line
+     shows, then keep it in place. Short columns stay at the top as before. */
+  (function () {
+    var side = document.querySelector('.art-side');
+    if (!side) return;
+    function place() { side.style.top = Math.min(32, window.innerHeight - side.offsetHeight - 24) + 'px'; }
+    place();
+    window.addEventListener('resize', place);
+    window.addEventListener('load', place);
+    if (window.ResizeObserver) new ResizeObserver(place).observe(side);
+  })();
   (function () {
     var lb = document.querySelector('.like-btn');
     if (lb) {
