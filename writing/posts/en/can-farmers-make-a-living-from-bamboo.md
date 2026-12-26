@@ -65,7 +65,7 @@ One more blind spot rarely enters policy talks: farmers calculate carefully, but
 
 ::: Bamboo has long been called the crop of the future, yet that future has never really arrived in farmers' gardens.
 
-A full comparison accounting for input costs, family labor, harvest failure risk, and slope steepness would look different for every household. Bamboo may still lose on prime flat farmland. What about steep ravines unsuited to coffee, or older households whose children have moved to town and who no longer have the hands to tend an orchard? I do not have a universal answer yet. What I know is that simple calculators rarely reach farmers, even though building one is straightforward. My rough spreadsheet is [open here](https://docs.google.com/spreadsheets/d/1lWNKh28ZFv58_eoZw9xqXPFpv1FQnydS/edit?usp=sharing) for anyone to inspect or adjust.
+A full comparison accounting for input costs, family labor, harvest failure risk, and slope steepness would look different for every household. Bamboo may still lose on prime flat farmland. What about steep ravines unsuited to coffee, or older households whose children have moved to town and who no longer have the hands to tend an orchard? I do not have a universal answer yet. What I know is that simple calculators rarely reach farmers, even though building one is straightforward. My rough spreadsheet is [open here](https://docs.google.com/spreadsheets/d/1yYKE_-bRvJxj47FK0NY4K5nxToO6_9i9/edit?usp=sharing) for anyone to inspect or adjust.
 
 I need to be candid about the limits of these numbers. Every figure is an estimate, and several reference prices come from different districts and years. A formal [financial feasibility study of bamboo cultivation](https://journal.ugm.ac.id/jikfkt/article/download/8548/6604) in a Gadjah Mada University forestry journal estimated break-even only in Year 9. Treat this essay as a working hypothesis to test against actual farm-gate receipts across villages.
 
@@ -85,4 +85,4 @@ Even with those caveats, the basic direction holds. Farmers can make a living fr
 - [Gianyar Percontohan Penanaman Bambu](https://bali.antaranews.com/berita/27889/gianyar-percontohan-penanaman-bambu), Antara Bali
 - Husnul Khotimah and Sutiono, [Analisis Kelayakan Finansial Usaha Budidaya Bambu](https://journal.ugm.ac.id/jikfkt/article/download/8548/6604), Jurnal Ilmu Kehutanan UGM
 - [Bali Minimum Wage 2026](https://wageindicator.org/id-id/ai/bekerja-di-indonesia/upah-minimum/40235-bali/), WageIndicator
-- [One-hectare bamboo farm economic model](https://docs.google.com/spreadsheets/d/1lWNKh28ZFv58_eoZw9xqXPFpv1FQnydS/edit?usp=sharing), author's calculation, Google Sheets
+- [One-hectare bamboo farm economic model](https://docs.google.com/spreadsheets/d/1yYKE_-bRvJxj47FK0NY4K5nxToO6_9i9/edit?usp=sharing), author's calculation, Google Sheets
