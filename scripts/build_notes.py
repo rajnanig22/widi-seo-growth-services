@@ -98,6 +98,7 @@ ARTICLE_TEMPLATE = """<!DOCTYPE html>
   "publisher": {{ "@type": "Person", "name": "Widi Ginanjar" }},
   "mainEntityOfPage": "{canonical}",
   "datePublished": "{date}",
+  "inLanguage": "en",{image_json}
   "description": {description_json}
 }}
 </script>
@@ -1784,6 +1785,13 @@ def cover_path(slug):
     return ""
 
 
+def image_json_line(slug):
+    """The cover for the note's structured data, or nothing when the note has no cover."""
+    if not os.path.exists(os.path.join(ROOT, "notes", "img", f"{slug}.jpg")):
+        return ""
+    return f'\n  "image": "https://widiginanjar.com/notes/img/{slug}.jpg",'
+
+
 def og_image_tags(slug):
     path = cover_path(slug)
     if not path:
@@ -1876,6 +1884,7 @@ def build_article(post):
         content=body_html,
         sources_block=render_sources(post.get("sources")),
         og_image=og_image_tags(slug),
+        image_json=image_json_line(slug),
         cover_block=(f'    <img class="cover" src="{cpath}" alt="{cover_alt}" width="1200" height="630">\n' if cpath else ""),
         cover_caption_block=cover_caption_block,
         hero_class="" if cover_path(slug) else " no-cover",
