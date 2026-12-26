@@ -1,6 +1,6 @@
 ---
 title: "Why Subsidized Housing Stays Out of Reach for Workers in South Bali"
-subtitle: "The subsidy is now easier to get for the middle class than for minimum-wage workers, while land prices push the homes further from their jobs."
+subtitle: "The subsidized housing program is now easier to access for the middle class than for minimum-wage workers, while land prices push the homes further from their jobs."
 seo_title: "Subsidized Housing and South Bali Workers"
 description: "Land prices, mortgage income tests and a survey of 35 workers show why IDR 185 million subsidized homes are hard to reach in South Bali."
 tag: riset kecil

@@ -1,6 +1,6 @@
 ---
 title: "Mengapa Rumah Subsidi Sulit Dijangkau Pekerja di Bali Selatan"
-subtitle: "Subsidi kini lebih mudah diakses kelas menengah daripada pekerja berupah minimum, sementara harga tanah membuat rumahnya makin jauh dari tempat kerja."
+subtitle: "Program rumah subsidi kini lebih mudah diakses kelas menengah daripada pekerja berupah minimum, sementara harga tanah membuat rumahnya makin jauh dari tempat kerja."
 seo_title: "Rumah Subsidi Rp185 Juta di Bali Selatan"
 description: "Rumah subsidi Rp185 juta makin jauh dari tempat kerja di Bali Selatan. Data harga tanah, syarat gaji KPR, dan survei 35 pekerja Sarbagita."
 tag: riset kecil
