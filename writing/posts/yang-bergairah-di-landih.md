@@ -11,28 +11,22 @@ slug: yang-bergairah-di-landih
 question: "Kenapa di desa yang dikenal karena bambunya, yang tumbuh subur justru kopi dan jeruk?"
 title_en: "What Thrives in Landih"
 description_en: "In Landih, Bangli, coffee and citrus are thriving, while bamboo is pushed to the slopes and riverbanks."
-image: img/landih-cover-kopi.jpg
-image_caption: "Barisan tanaman muda yang terawat di lahan datar Desa Landih, Bangli. Foto: Widi Ginanjar."
+image: img/landih-cover-jalan.jpg
+image_caption: "Lahan datar yang tertanami rapi, dan bambu yang tersisa di tepi jalan. Landih, 2026. Foto: Widi Ginanjar."
 ---
 
 Pertama kali datang ke Landih, saya datang untuk urusan bambu. Tapi entah kenapa, yang terlihat bergairah justru kopi dan jeruk.
 
 Landih terletak sedikit menanjak dari jalan utama. Hamparan lahan datarnya tampak rapi, bersih, dan basah, seolah baru saja ada yang datang merawatnya. Di sana-sini, beberapa orang sibuk di antara barisan tanaman.
 
-![Jalan tanah di Landih. Di kiri, kebun pohon muda di lahan datar dengan gunung di kejauhan. Di kanan, rumpun bambu di tepi jalan.](/writing/img/landih-kebun-dan-bambu.jpg)
-*Lahan datar yang tertanami rapi, dan bambu yang tersisa di tepi jalan. Landih, 2026.*
-
 Bambu justru menyambut lebih dulu, dari bawah, di tepi jalan utama. Tapi ia seperti tumbuh karena terpaksa, atau tidak sengaja: di pinggir jalan, di tepi sungai, di lahan miring yang turun ke arah air. Kebanyakan petung dan tali. Beberapa rumpun terlalu rapat. Batangnya kecil, padahal petung semestinya bisa tumbuh jauh lebih besar. Beberapa batang rebah, dibiarkan begitu saja.
 
 ![Rumpun bambu yang rapat dengan batang-batang kecil, dan satu batang patah yang dibiarkan bersandar.](/writing/img/landih-rumpun-bambu.jpg)
 *Rumpun yang rapat, batang kecil, dan batang patah yang dibiarkan.*
 
-Saya mampir ke rumah seorang warga yang menanam bambu. Tapi sebagian besar lahannya justru sudah ditanami bibit kopi dan jeruk.
+Saya sempat mengobrol dengan seorang warga yang menanam bambu. Tapi sebagian besar lahannya justru sudah ditanami kopi dan jeruk.
 
-![Barisan bibit kopi di bawah jaring peneduh, di antara pohon-pohon muda.](/writing/img/landih-bibit-kopi.jpg)
-*Bibit kopi di bawah jaring peneduh.*
-
-Di sela obrolan, saya memberanikan diri bertanya. Apakah rumpun bambu di sini memang begitu bentuknya? Dalam hati, saya sebenarnya ingin bilang: jelek.
+Di sela obrolan, saya memberanikan diri bertanya. Apakah rumpun bambu di sini memang begitu bentuknya?
 
 Dulu tidak begitu, katanya. Dulu bambunya banyak, dan bagus-bagus.
 
