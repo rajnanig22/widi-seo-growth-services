@@ -21,15 +21,15 @@
 <p><strong>Personal pitches, no templates.</strong> Every email went to one editor or site owner, about their site. If I couldn't say why a link made sense for their readers, I didn't send it.</p>
 <p><strong>Offering something real instead of money.</strong> Guest content, useful resources, data they could use. The question was always what the other site gets out of it, not just what we get.</p>
 <p><strong>Saying no to bad sites.</strong> Every placement got checked before it went live. One site looked fine on the surface, decent metrics, relevant topic. Then I looked at where its other outbound links went. Gambling sites. We passed. A link from a site like that can cost more than it gives.</p>
-<p><strong>Declining barter deals.</strong> Plenty of people offered link swaps: you link to me, I link to you. It's fast, and it's exactly the kind of pattern search engines are built to discount. We said no, even when it slowed things down.</p>
-<p>By the time I handed the program over, that product had <strong>19 live placements</strong> and <strong>15 conversations still in progress</strong>. Slow, one relationship at a time. But every one of those links was something I'd be comfortable explaining to anyone.</p>
+<p><strong>Trading links, mostly.</strong> Many of these links came from exchanges with partner sites. It moved the number fast, but Google can treat exchanges at scale as link spam, so I would rely on it much less next time.</p>
+<p>By the time I handed the program over, that product had <strong>19 live placements</strong> and <strong>15 conversations still in progress</strong>. It worked quickly, and part of the reason is those exchanges.</p>
 <h2>What the number doesn't prove</h2>
 <p>Here's the honest part. Domain Rating is not a Google metric. It's a score from Ahrefs, an SEO tool, and <a href="https://ahrefs.com/blog/domain-rating/">it's calculated from links only</a>. It doesn't look at search traffic, rankings, or whether anyone bought anything.</p>
 <p>So a jump from 5 to 38 tells you the backlink profile got much stronger, much faster. It doesn't tell you how many more people found the product, or how many signed up because of it. I don't have a clean answer to that, and I'd be suspicious of anyone who claimed one from DR alone.</p>
 <p>It's also <a href="https://help.ahrefs.com/en/articles/1409408-what-is-domain-rating-dr">a relative score</a>, compared against every other site in Ahrefs' database. Going from 5 to 38 is much easier than going from 50 to 83. I wouldn't promise this pace to a site that's already strong.</p>
 <h2>Why I still think it matters</h2>
 <p>A new product with a DR of 5 is close to invisible. Even good content struggles to rank when almost nothing points to it. Getting the link profile out of that zone is often the step that lets everything else, content, technical fixes, start to pay off.</p>
-<p>And how you get there matters. Paid links and swaps can move the number too. They just leave a mess for someone to clean up later. If you want to know where your own link profile stands, that's part of what I look at in <a href="https://widiginanjar.com/services/">SEO for B2B and professional services</a>.</p>
+<p>And how you get there matters. Swaps moved this number, and they carry a risk that someone may have to clean up later. If you want to know where your own link profile stands, that's part of what I look at in <a href="https://widiginanjar.com/services/">SEO for B2B and professional services</a>.</p>
 <p><strong>Related reading:</strong>
 - <a href="https://widiginanjar.com/notes/diy-half-of-seo.html">You Can DIY Half of This. Here's the Half You Can't.</a></p>
 <div class="cta-box">
@@ -655,7 +655,7 @@
 <h2>2. Write a real meta description</h2>
 <p>Two lines below the title tag, look for <code>&lt;meta name="description"&gt;</code>. If it's empty or missing, this is what search engines (and increasingly, AI tools) fall back on to guess what your page is about, and the guess is rarely flattering. One or two honest sentences about who you serve and what you do is enough.</p>
 <h2>3. Make sure your impact is actual text, not just images</h2>
-<p>If your case studies, outcomes, or "who we've helped" content only exists as photos or infographics, none of it is readable by search engines or AI systems. A grantmaker's assistant searching your organisation's name won't find it either. Real text, even a short caption, is what gets indexed.</p>
+<p>If your case studies, outcomes, or "who we've helped" content only exists as photos or infographics, none of it is readable by search engines or AI systems. A grantmaker's assistant searching your organisation's name won't find it either. Real text, even a short caption, is what gets indexed. An <a href="https://widiginanjar.com/notes/pdf-invisible-to-search.html">impact report that only exists as a PDF</a> has a similar problem.</p>
 <h2>4. Check that your site isn't accidentally hidden</h2>
 <p>Search <code>site:yourdomain.org</code> in Google. If nothing comes up, or far fewer pages than you'd expect, something is blocking search engines from indexing you, often a leftover setting from when the site was still in development. This is worth checking even if you've never touched the technical side of your site.</p>
 <h2>5. Link your own pages to each other</h2>
