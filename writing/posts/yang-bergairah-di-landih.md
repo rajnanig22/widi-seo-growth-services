@@ -21,9 +21,6 @@ Landih terletak sedikit menanjak dari jalan utama. Hamparan lahan datarnya tampa
 
 Bambu justru menyambut lebih dulu, dari bawah, di tepi jalan utama. Tapi ia seperti tumbuh karena terpaksa, atau tidak sengaja: di pinggir jalan, di tepi sungai, di lahan miring yang turun ke arah air. Kebanyakan petung dan tali. Beberapa rumpun terlalu rapat. Batangnya kecil, padahal petung semestinya bisa tumbuh jauh lebih besar. Beberapa batang rebah, dibiarkan begitu saja.
 
-![Rumpun bambu yang rapat dengan batang-batang kecil, dan satu batang patah yang dibiarkan bersandar.](/writing/img/landih-rumpun-bambu.jpg)
-*Rumpun yang rapat, batang kecil, dan batang patah yang dibiarkan.*
-
 Saya sempat mengobrol dengan seorang warga yang menanam bambu. Tapi sebagian besar lahannya justru sudah ditanami kopi dan jeruk.
 
 Di sela obrolan, saya memberanikan diri bertanya. Apakah rumpun bambu di sini memang begitu bentuknya?
