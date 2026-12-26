@@ -29,9 +29,9 @@ Nothing clever. Mostly four habits, repeated every week.
 
 **Saying no to bad sites.** Every placement got checked before it went live. One site looked fine on the surface, decent metrics, relevant topic. Then I looked at where its other outbound links went. Gambling sites. We passed. A link from a site like that can cost more than it gives.
 
-**Declining barter deals.** Plenty of people offered link swaps: you link to me, I link to you. It's fast, and it's exactly the kind of pattern search engines are built to discount. We said no, even when it slowed things down.
+**Trading links, mostly.** Many of these links came from exchanges with partner sites. It moved the number fast, but Google can treat exchanges at scale as link spam, so I would rely on it much less next time.
 
-By the time I handed the program over, that product had **19 live placements** and **15 conversations still in progress**. Slow, one relationship at a time. But every one of those links was something I'd be comfortable explaining to anyone.
+By the time I handed the program over, that product had **19 live placements** and **15 conversations still in progress**. It worked quickly, and part of the reason is those exchanges.
 
 ## What the number doesn't prove
 
@@ -45,7 +45,7 @@ It's also [a relative score](https://help.ahrefs.com/en/articles/1409408-what-is
 
 A new product with a DR of 5 is close to invisible. Even good content struggles to rank when almost nothing points to it. Getting the link profile out of that zone is often the step that lets everything else, content, technical fixes, start to pay off.
 
-And how you get there matters. Paid links and swaps can move the number too. They just leave a mess for someone to clean up later. If you want to know where your own link profile stands, that's part of what I look at in [SEO for B2B and professional services](/services/).
+And how you get there matters. Swaps moved this number, and they carry a risk that someone may have to clean up later. If you want to know where your own link profile stands, that's part of what I look at in [SEO for B2B and professional services](/services/).
 
 **Related reading:**
 - [You Can DIY Half of This. Here's the Half You Can't.](/notes/diy-half-of-seo.html)

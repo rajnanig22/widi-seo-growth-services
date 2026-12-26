@@ -11,6 +11,7 @@ slug: can-farmers-make-a-living-from-bamboo
 id_slug: bisa-tidak-petani-hidup-dari-bambu
 image: img/bambu-petani-cover.jpg
 image_caption: "Bambu tabah clump. Photo: Widi Ginanjar."
+note: "The author works at Bamboo Village Trust. This essay is his personal view."
 ---
 
 **TL;DR** (the short version)

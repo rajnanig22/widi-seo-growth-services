@@ -28,7 +28,7 @@ Two lines below the title tag, look for `<meta name="description">`. If it's emp
 
 ## 3. Make sure your impact is actual text, not just images
 
-If your case studies, outcomes, or "who we've helped" content only exists as photos or infographics, none of it is readable by search engines or AI systems. A grantmaker's assistant searching your organisation's name won't find it either. Real text, even a short caption, is what gets indexed.
+If your case studies, outcomes, or "who we've helped" content only exists as photos or infographics, none of it is readable by search engines or AI systems. A grantmaker's assistant searching your organisation's name won't find it either. Real text, even a short caption, is what gets indexed. An [impact report that only exists as a PDF](/notes/pdf-invisible-to-search.html) has a similar problem.
 
 ## 4. Check that your site isn't accidentally hidden
 
