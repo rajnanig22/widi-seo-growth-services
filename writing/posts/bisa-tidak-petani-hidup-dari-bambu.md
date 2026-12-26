@@ -14,6 +14,7 @@ title_en: "Can Farmers Make a Living from Bamboo?"
 description_en: "A rough one-hectare calculation of bamboo against coffee and citrus, and why farmers in Bali are cutting their bamboo down."
 image: img/bambu-petani-cover.jpg
 image_caption: "Rumpun bambu tabah. Foto: Widi Ginanjar."
+note: "Penulis bekerja di Bamboo Village Trust. Tulisan ini pendapat pribadi."
 ---
 
 **TL;DR** (singkatnya, keburu ngantuk)
