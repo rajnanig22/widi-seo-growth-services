@@ -72,7 +72,7 @@ Di kawasan **Sarbagita** yang mencakup Denpasar, Badung, Gianyar, dan Tabanan, h
 
 Berdasarkan Tabel 1, ketika tanah mentah mencapai Rp1 juta per meter persegi, modal beli lahannya saja sudah memakan Rp100 juta per unit atau 54 persen dari batas harga rumah. Sisa Rp85 juta tidak lagi cukup untuk meratakan tanah, membuat jalan, mengurus izin, memasang air serta listrik, dan membangun rumahnya.
 
-Harga tanah di Tabanan naik cepat karena dua hal yang terjadi bersamaan. Di satu sisi, [93 persen investasi di Bali menumpuk di kawasan Sarbagita](https://www.balipost.com/news/2026/09/18/582525/Harga-Tanah-di-Bali-Terus...html); ketika lahan di Badung Selatan makin penuh dan mahal, saya menduga sebagian pembeli tanah komersial ikut bergeser ke barat, ke Tabanan. Di sisi lain, setelah Bali kehilangan [6.522 hektare sawah antara 2019 dan 2024](https://tarubali.baliprov.go.id/moratorium-pembangunan-sebagai-instrumen-kepemimpinan-etis-dan-kebijakan-darurat-berbasis-data-di-provinsi-bali/), aturan tata ruang diperketat supaya sisa sawah tidak habis dibangun. Tanah berzona permukiman yang boleh dibangun akhirnya makin sedikit, sementara pembelinya berani membayar harga komersial.
+Harga tanah di Tabanan naik cepat karena dua hal yang terjadi bersamaan. Di satu sisi, [93 persen investasi di Bali menumpuk di kawasan Sarbagita](https://www.balipost.com/news/2026/09/18/582525/Harga-Tanah-di-Bali-Terus...html); ketika lahan di Badung Selatan makin penuh dan mahal, patut diduga sebagian pembeli tanah komersial ikut bergeser ke barat, ke Tabanan. Di sisi lain, setelah Bali kehilangan [6.522 hektare sawah antara 2019 dan 2024](https://tarubali.baliprov.go.id/moratorium-pembangunan-sebagai-instrumen-kepemimpinan-etis-dan-kebijakan-darurat-berbasis-data-di-provinsi-bali/), aturan tata ruang diperketat supaya sisa sawah tidak habis dibangun. Tanah berzona permukiman yang boleh dibangun akhirnya makin sedikit, sementara pembelinya berani membayar harga komersial.
 
 ## Subsidi melebar ke kelas menengah, pekerja upah rendah tetap tertinggal
 
@@ -138,7 +138,7 @@ Sementara itu, pekerja formal bergaji Rp5 juta hingga Rp9 juta yang lolos syarat
 
 ## Temuan survei pekerja di kawasan Sarbagita
 
-Untuk melihat pengeluaran tempat tinggal pekerja di lapangan, saya menyebar kuesioner daring pada 21 hingga 25 Desember 2026 dan mendapat 35 responden yang bekerja di Sarbagita: 29 pekerja *on-site* dan 6 pekerja *remote*. Rinciannya ada di Tabel 3 di akhir tulisan.
+Untuk melihat pengeluaran tempat tinggal pekerja di lapangan, kuesioner daring disebarkan pada 21 hingga 25 Desember 2026 dan menjaring 35 responden yang bekerja di Sarbagita: 29 pekerja *on-site* dan 6 pekerja *remote*. Rinciannya ada di Tabel 3 di akhir tulisan.
 
 Dari 35 responden tersebut, sebanyak 26 orang saat ini menyewa kos atau kontrakan. Empat penyewa berpenghasilan rendah masih tinggal di kamar seharga di bawah Rp1 juta sebulan, tetapi tepat separuh penyewa (13 dari 26 orang) sudah rutin membayar sewa di atas Rp1,75 juta per bulan seperti terlihat pada Gambar 3. Artinya, uang sewa bulanan yang sudah keluar dari dompet mereka sebenarnya lebih besar daripada cicilan KPR rumah subsidi yang sekitar Rp1,21 juta sebulan.
 
