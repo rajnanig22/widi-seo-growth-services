@@ -195,6 +195,10 @@ FOOTER = """<footer class="sitefoot">
 </footer>
 """
 
+# Footer line on every essay without its own "note" in the frontmatter.
+DEFAULT_NOTE_ID = "Tulisan di situs ini adalah pandangan pribadi saya dan tidak mewakili organisasi tempat saya bekerja, dulu maupun sekarang."
+DEFAULT_NOTE_EN = "The writing on this site is my personal view and does not represent any organisation I work for, past or present."
+
 ARTICLE_TEMPLATE = HEAD_COMMON + """
 <title>%%SEO_TITLE%% | Widi Ginanjar</title>
 <meta name="description" content="%%DESCRIPTION%%">
@@ -1963,7 +1967,7 @@ def build_article(post, en_by_slug=None):
     # Indent the generated body so the page source stays readable.
     body_html = "\n".join("    " + line if line else line for line in body_html.splitlines())
 
-    note = post.get("note")
+    note = post.get("note") or DEFAULT_NOTE_ID
     note_block = f'\n  <p class="note">{html.escape(str(note), quote=True)}</p>' if note else ""
 
     subtitle = post.get("subtitle")
@@ -1998,8 +2002,14 @@ def build_article(post, en_by_slug=None):
     # Side column, Aeon-like: the English summary as an open paragraph (it plays
     # the part of Aeon's author bio), then plain lines, then the tag as a topic link.
     # Each line shows only when the essay has the data.
+    # "bio_short: true" in the frontmatter leaves the latest workplace out of the bio.
+    if post.get("bio_short"):
+        bio_work_id = "dari microfinance bersama YCAB hingga program waste management desa-desa Bali bersama Delterra. "
+    else:
+        bio_work_id = ("dari microfinance bersama YCAB, program waste management desa-desa Bali bersama Delterra, "
+                       "hingga program bambu untuk sustainable construction bersama Bamboo Village Trust. ")
     side_bio_id = ('    <p class="side-bio">Sejak 2016, <strong>Widi Ginanjar</strong> banyak bekerja di program pemberdayaan masyarakat dan field research, '
-                   'dari microfinance bersama YCAB, program waste management desa-desa Bali bersama Delterra, hingga program bambu untuk sustainable construction bersama Bamboo Village Trust. '
+                   + bio_work_id +
                    'Ia menulis esai dari catatan lapangan, cerita pribadi, dan data. '
                    '<a href="/about.html">Selengkapnya <span aria-hidden="true">&rarr;</span></a></p>\n')
     tldr_side = render_tldr_side_html(post.get("tldr_md", ""))
@@ -2034,7 +2044,7 @@ def build_article(post, en_by_slug=None):
                  if has_en else "")
     reply_subject = urllib.parse.quote("Tentang esai: " + title_raw)
     author_line = ('Sejak 2016, <strong>Widi Ginanjar</strong> banyak bekerja di program pemberdayaan masyarakat dan field research, '
-                   'dari microfinance bersama YCAB, program waste management desa-desa Bali bersama Delterra, hingga program bambu untuk sustainable construction bersama Bamboo Village Trust. '
+                   + bio_work_id +
                    'Ia menulis esai dari catatan lapangan, cerita pribadi, dan data. '
                    '<a href="/about.html">Selengkapnya <span aria-hidden="true">&rarr;</span></a>')
     reply_line = (f'Ada koreksi data, cerita lapangan serupa, atau sudut pandang lain? Tulis langsung lewat '
@@ -2114,7 +2124,7 @@ def build_en_article(post, id_by_slug, en_by_id_slug):
     body_html = convert_mid_essay_hrs_to_smallcaps(markdown.markdown(post["body_md_article"], extensions=["extra", "sane_lists"]))
     body_html = "\n".join("    " + line if line else line for line in body_html.splitlines())
 
-    note = post.get("note")
+    note = post.get("note") or DEFAULT_NOTE_EN
     note_block = f'\n  <p class="note">{html.escape(str(note), quote=True)}</p>' if note else ""
 
     subtitle = post.get("subtitle")
