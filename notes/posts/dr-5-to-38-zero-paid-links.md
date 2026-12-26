@@ -1,7 +1,7 @@
 ---
 title: "Domain Rating 5 to 38 in Under Two Months, With Zero Paid Links"
 seo_title: "DR 5 to 38 With Zero Paid Links"
-description: "How relationship-based outreach moved an AI product's Domain Rating from 5 to 38 in under two months, and what that number doesn't prove."
+description: "How link exchanges and personal outreach moved an AI product's Domain Rating from 5 to 38 in under two months, and what that number doesn't prove."
 tag: "ai & tech"
 date: 2026-11-06
 slug: "dr-5-to-38-zero-paid-links"
@@ -17,7 +17,7 @@ image_caption: "Handwritten vintage postcards stacked on a desk. Photo via Unspl
 
 For about a year, I worked on growth for two connected AI software products. For one of them, Domain Rating went from **5 to 38** in under two months. We didn't pay for a single link.
 
-That number gets attention, so I want to be clear about what was behind it, and what it doesn't prove.
+Here is what was behind that number, and what it doesn't prove.
 
 ## What we actually did
 
@@ -35,7 +35,7 @@ By the time I handed the program over, that product had **19 live placements** a
 
 ## What the number doesn't prove
 
-Here's the honest part. Domain Rating is not a Google metric. It's a score from Ahrefs, an SEO tool, and [it's calculated from links only](https://ahrefs.com/blog/domain-rating/). It doesn't look at search traffic, rankings, or whether anyone bought anything.
+Domain Rating is not a Google metric. It's a score from Ahrefs, an SEO tool, and [it's calculated from links only](https://ahrefs.com/blog/domain-rating/). It doesn't look at search traffic, rankings, or whether anyone bought anything.
 
 So a jump from 5 to 38 tells you the backlink profile got much stronger, much faster. It doesn't tell you how many more people found the product, or how many signed up because of it. I don't have a clean answer to that, and I'd be suspicious of anyone who claimed one from DR alone.
 

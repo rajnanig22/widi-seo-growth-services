@@ -37,7 +37,7 @@ Saya ganti satu keyword lagi. "Joki skripsi." Di sini tampilan Google berubah to
 
 Saya sedikit heran, "lho, ini target market-nya sama." **Tapi mesin pencari bisa bersikap seperti polisi moral atau seperti makelar, tergantung satu kata yang kita pilih.** Ini menarik.
 
-Karena pekerjaan saya ada yang bersinggungan dengan SEO, saya punya dugaan. Penjual tahu persis kata mana yang aman. Di Google, mereka jarang menyebut diri joki. Mereka memakai kata yang lebih sopan: jasa, konsultasi, bimbingan, pendampingan. Untuk kata yang subtle dan soft itu, halaman pertama Google diisi dan dinarasikan oleh mereka sendiri, jadi ringkasan AI-nya ikut "berbicara" seperti mereka. Untuk kata "joki", halaman pertama diisi kampus dan media, jadi nadanya berubah jadi menasihati, seakan mengingatkan, "dek, ini tidak dibenarkan ya." Google sebenarnya [melarang iklan jasa penulisan makalah](https://support.google.com/adspolicy/answer/6016086). Tapi di Yogyakarta, saya tetap menemukan iklan berbayar. Isinya tidak menyebut joki, hanya "jasa skripsi" dan "pendampingan".
+Karena pekerjaan saya ada yang bersinggungan dengan SEO, saya punya dugaan. Penjual tahu persis kata mana yang aman. Di Google, mereka jarang menyebut diri joki. Mereka memakai kata yang lebih sopan: jasa, konsultasi, bimbingan, pendampingan. Untuk kata yang subtle dan soft itu, halaman pertama Google diisi dan dinarasikan oleh mereka sendiri, jadi ringkasan AI-nya ikut "berbicara" seperti mereka. Untuk kata "joki", halaman pertama diisi kampus dan media, jadi nadanya berubah jadi menasihati, seakan mengingatkan, "dek, ini tidak dibenarkan ya." Google sebenarnya [melarang iklan jasa yang membantu kecurangan akademik](https://support.google.com/adspolicy/answer/6016086). Tapi di Yogyakarta, saya tetap menemukan iklan berbayar. Isinya tidak menyebut joki, hanya "jasa skripsi" dan "pendampingan".
 
 ::: Mesin pencari bisa bersikap seperti polisi moral atau seperti makelar, tergantung satu kata yang kita pilih.
 
@@ -98,11 +98,11 @@ Tapi siapa pun penulisnya, yang membuat saya terus berpikir adalah betapa mudahn
 
 ---
 
-Saya kira penjual akan berhati-hati. Ternyata tidak, dan saya mulai paham kenapa. Secara hukum, [belum ada aturan yang tegas melarang jasa joki skripsi](https://www.hukumonline.com/klinik/a/hukumnya-mahasiswa-pakai-jasa-joki-skripsi-lt65dde16a1d1a0/), sehingga belum ada sanksi pidana yang jelas. Sanksi yang ada kebanyakan menyasar mahasiswa dan kampus, bukan penjualnya.
+Saya kira penjual akan berhati-hati. Ternyata tidak, dan saya mulai paham kenapa. Secara hukum, [belum ada aturan yang tegas melarang jasa joki skripsi](https://www.hukumonline.com/klinik/a/hukumnya-mahasiswa-pakai-jasa-joki-skripsi-lt65dde16a1d1a0/), sehingga belum ada sanksi pidana yang jelas. Sanksi yang ada kebanyakan menyasar mahasiswa dan kampus, bukan penjualnya. Meski begitu, sumber yang sama menyebut penjoki bisa saja dijerat pasal pemalsuan.
 
 Lalu ada satu akun yang punya highlight berjudul "Legalitas". Isinya surat keputusan Menteri Hukum tentang pengesahan sebuah perseroan perorangan bernama "Joki Skripsi", bertanggal Juni 2026. Reaksi pertama saya: tidak mungkin. Joki itu ghostwriting, itu curang. Mana ada lembaga hukum negara ini yang mengesahkannya?
 
-Saya belum bisa memastikan dokumen itu asli. Tapi kalaupun asli, ia tidak berarti negara merestui joki. [Perseroan perorangan bisa didirikan sendiri, secara online, tanpa notaris](https://www.hukumonline.com/berita/a/mekanisme-pendaftaran-pt-perorangan-dan-perubahan-status-ke-persekutuan-modal-lt61128db41401f). Surat keputusannya terbit begitu permohonan masuk. **Yang disahkan adalah sebuah nama usaha, bukan praktiknya.** Di situlah akalnya. Dokumen berlambang negara itu dipajang di samping daftar harga, supaya pembeli merasa praktik ini sudah "di-oke-kan".
+Saya belum bisa memastikan dokumen itu asli. Tapi kalaupun asli, ia tidak berarti negara merestui joki. [Perseroan perorangan bisa didirikan sendiri, secara online, tanpa notaris](https://www.hukumonline.com/berita/a/mekanisme-pendaftaran-pt-perorangan-dan-perubahan-status-ke-persekutuan-modal-lt61128db41401f). [Surat keputusannya terbit begitu permohonan diterima](https://pasal.id/peraturan/permen/permenkum-no-49-tahun-2025). **Yang disahkan adalah sebuah nama usaha, bukan praktiknya.** Di situlah akalnya. Dokumen berlambang negara itu dipajang di samping daftar harga, supaya pembeli merasa praktik ini sudah "di-oke-kan".
 
 Platformnya juga longgar. Akun joki paling atas di pencarian Instagram saya bercentang biru. Unggahan yang ia sematkan adalah pemberitahuan dari Instagram bahwa profilnya pernah ditangguhkan pada Agustus 2026. Sekarang akunnya aktif lagi, dan pemberitahuan itu dipajang seperti medali.
 
@@ -138,6 +138,7 @@ Semua data dikumpulkan pada 25 November 2026 dari sumber publik. Pencarian Googl
 - Ridwan Tajul Fahmi dan Hifni Azizatur Rofiqiyah, [Joki Skripsi: Jalan Pintas Pemuda Indonesia Menghadapi Ketidakpastian Dunia Kerja](https://journal.ugm.ac.id/jurnalpemuda/article/view/83538), Jurnal Studi Pemuda 12(1), 2023
 - [Hukumnya Mahasiswa Pakai Jasa Joki Skripsi](https://www.hukumonline.com/klinik/a/hukumnya-mahasiswa-pakai-jasa-joki-skripsi-lt65dde16a1d1a0/), Hukumonline
 - [Mekanisme Pendaftaran PT Perorangan](https://www.hukumonline.com/berita/a/mekanisme-pendaftaran-pt-perorangan-dan-perubahan-status-ke-persekutuan-modal-lt61128db41401f), Hukumonline
+- [Peraturan Menteri Hukum Nomor 49 Tahun 2025](https://pasal.id/peraturan/permen/permenkum-no-49-tahun-2025), Pasal 21 dan 22, Pasal.id
 - [Enabling Dishonest Behavior](https://support.google.com/adspolicy/answer/6016086), kebijakan iklan Google Ads
 - [Acceptable Use Policy](https://turnitin.com/acceptable-use-policy), Turnitin
 - [Merebaknya Praktik Perjokian Akademik](https://tirto.id/merebaknya-praktik-perjokian-akademik-gYT8), Tirto

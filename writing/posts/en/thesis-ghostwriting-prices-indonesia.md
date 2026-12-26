@@ -34,7 +34,7 @@ Then I swapped one word: *"joki skripsi"* ("thesis ghostwriter"). The entire sea
 
 The target customer is identical. **Yet a search engine can act like either a moral policeman or a broker, depending on a single word.**
 
-Working partly in SEO gave me a hunch about why. Sellers know exactly which keywords trigger enforcement. On Google, they rarely call themselves *joki*. They use softer words: *jasa* (service), *konsultasi* (consultation), *bimbingan* (guidance), *pendampingan* (mentoring). For those polite terms, sellers dominate page one, so Google's AI summary echoes their sales copy back to the user. For the blunt term *joki*, universities and news outlets dominate page one, so the AI shifts into a lecture. Google officially [prohibits ads for academic paper-writing services](https://support.google.com/adspolicy/answer/6016086). Even so, in Yogyakarta a paid search ad still slipped through by avoiding the word *joki* and advertising only "thesis service" and "mentoring."
+Working partly in SEO gave me a hunch about why. Sellers know exactly which keywords trigger enforcement. On Google, they rarely call themselves *joki*. They use softer words: *jasa* (service), *konsultasi* (consultation), *bimbingan* (guidance), *pendampingan* (mentoring). For those polite terms, sellers dominate page one, so Google's AI summary echoes their sales copy back to the user. For the blunt term *joki*, universities and news outlets dominate page one, so the AI shifts into a lecture. Google officially [prohibits ads for services that help students cheat](https://support.google.com/adspolicy/answer/6016086). Even so, in Yogyakarta a paid search ad still slipped through by avoiding the word *joki* and advertising only "thesis service" and "mentoring."
 
 ::: A search engine can act like either a moral policeman or a broker, depending on a single word.
 
@@ -93,11 +93,11 @@ What sellers really market is trust. Viral videos warn students about ghostwrite
 
 ---
 
-I initially assumed vendors would hide from regulators. They do not, largely because Indonesian law [still lacks a specific criminal prohibition targeting academic ghostwriting vendors](https://www.hukumonline.com/klinik/a/hukumnya-mahasiswa-pakai-jasa-joki-skripsi-lt65dde16a1d1a0/). Academic penalties fall on students (degree revocation or expulsion), leaving commercial sellers in a legal grey zone.
+I initially assumed vendors would hide from regulators. They do not, largely because Indonesian law [still lacks a specific criminal prohibition targeting academic ghostwriting vendors](https://www.hukumonline.com/klinik/a/hukumnya-mahasiswa-pakai-jasa-joki-skripsi-lt65dde16a1d1a0/). Academic penalties fall on students (degree revocation or expulsion), leaving commercial sellers in a legal grey zone. Even so, the same source says a ghostwriter could potentially face forgery charges.
 
 One Instagram seller even featured a highlight titled "Legality." Inside was a Ministry of Law decree dated June 2026 approving a sole-proprietor company (*Perseroan Perorangan*) literally named "Joki Skripsi." My first reaction was disbelief. How could a state ministry stamp an official seal on thesis ghostwriting?
 
-I cannot verify whether that screenshot was authentic, though even an authentic certificate would not mean state endorsement. Under Indonesian corporate rules, [a sole-proprietor company can be registered online without a notary](https://www.hukumonline.com/berita/a/mekanisme-pendaftaran-pt-perorangan-dan-perubahan-status-ke-persekutuan-modal-lt61128db41401f), and registration certificates issue automatically upon filing. **The state registers a business name, not the ethics of its trade.** Placing a state emblem next to a price list is simply sharp theater to reassure nervous buyers.
+I cannot verify whether that screenshot was authentic, though even an authentic certificate would not mean state endorsement. Under Indonesian corporate rules, [a sole-proprietor company can be registered online without a notary](https://www.hukumonline.com/berita/a/mekanisme-pendaftaran-pt-perorangan-dan-perubahan-status-ke-persekutuan-modal-lt61128db41401f), and [the decree is issued electronically once the application is received](https://pasal.id/peraturan/permen/permenkum-no-49-tahun-2025). **The state registers a business name, not the ethics of its trade.** Placing a state emblem next to a price list is simply sharp theater to reassure nervous buyers.
 
 Platform enforcement looks just as porous. The top-ranked *joki* account on Instagram carried a paid blue verification badge. Its pinned post was an August 2026 suspension notice from Instagram, now displayed like a badge of survival on a restored profile.
 
@@ -133,6 +133,7 @@ All public listings were collected on 25 November 2026. Google searches were loc
 - Ridwan Tajul Fahmi and Hifni Azizatur Rofiqiyah, [Joki Skripsi: Jalan Pintas Pemuda Indonesia Menghadapi Ketidakpastian Dunia Kerja](https://journal.ugm.ac.id/jurnalpemuda/article/view/83538), Jurnal Studi Pemuda 12(1), 2023
 - [Hukumnya Mahasiswa Pakai Jasa Joki Skripsi](https://www.hukumonline.com/klinik/a/hukumnya-mahasiswa-pakai-jasa-joki-skripsi-lt65dde16a1d1a0/), Hukumonline
 - [Mekanisme Pendaftaran PT Perorangan](https://www.hukumonline.com/berita/a/mekanisme-pendaftaran-pt-perorangan-dan-perubahan-status-ke-persekutuan-modal-lt61128db41401f), Hukumonline
+- [Peraturan Menteri Hukum Nomor 49 Tahun 2025](https://pasal.id/peraturan/permen/permenkum-no-49-tahun-2025), Articles 21 and 22, Pasal.id
 - [Enabling Dishonest Behavior](https://support.google.com/adspolicy/answer/6016086), Google Ads Policy
 - [Acceptable Use Policy](https://turnitin.com/acceptable-use-policy), Turnitin
 - [Merebaknya Praktik Perjokian Akademik](https://tirto.id/merebaknya-praktik-perjokian-akademik-gYT8), Tirto
