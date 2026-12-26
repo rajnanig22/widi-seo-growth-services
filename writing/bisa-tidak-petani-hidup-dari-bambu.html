@@ -380,6 +380,23 @@
     .art-body:has(.side-tldr) .side-tldr { order: -1; margin: 0 0 28px; padding: 0 0 22px; border-bottom: 1px solid var(--rule); }
     .art-body:has(.side-tldr) .side-meta { order: 10; margin-top: 48px; padding-top: 28px; border-top: 1px solid var(--rule); color: var(--ink-soft); }
   }
+  /* Data tables in essays: three horizontal rules, no fills; wide tables scroll sideways inside their own box on phones */
+  article .tbl-block { margin: 1.8em 0 2em; font-family: var(--sans); color: var(--ink); }
+  article .tbl-caption { font-size: 14px; line-height: 1.45; margin: 0 0 8px; }
+  article .table-wrap { width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  article table.booktabs { width: 100%; border-collapse: collapse; font-size: 13px; line-height: 1.42; font-variant-numeric: tabular-nums; }
+  article table.booktabs thead tr { border-top: 1.6px solid var(--ink); border-bottom: 1px solid var(--ink); }
+  article table.booktabs tbody { border-bottom: 1.6px solid var(--ink); }
+  article table.booktabs th { font-weight: 600; text-align: left; vertical-align: bottom; padding: 8px 10px 8px 0; }
+  article table.booktabs td { vertical-align: top; padding: 5px 10px 5px 0; }
+  article table.booktabs tr.group-start td { border-top: 1px solid var(--ink); padding-top: 9px; }
+  article table.booktabs tr.group-end td { padding-bottom: 9px; }
+  article table.booktabs .num { text-align: right; }
+  article table.booktabs td.num { white-space: nowrap; }
+  article table.booktabs th:last-child, article table.booktabs td:last-child { padding-right: 0; }
+  article table.booktabs tr.highlight-zero td { color: var(--accent); font-weight: 600; }
+  article .tbl-block p.tbl-note { font-family: var(--sans); font-size: 12.5px; line-height: 1.5; color: var(--ink-soft); margin: 8px 0 0; }
+  @media (max-width: 700px) { article table.booktabs { min-width: 520px; font-size: 12.5px; } article table.booktabs:has(.var-col) { min-width: 760px; } }
   /* Aeon-style Small Caps section transitions (replacing mid-essay <hr> dividers while keeping endnote <hr>) */
   article p.sec-open { margin-top: 2.4em !important; }
   article p.sec-open .lead-in { text-transform: uppercase; font-size: 0.80em; letter-spacing: 0.085em; font-weight: 600; color: var(--ink); }
@@ -786,7 +803,7 @@
       <span class="eyebrow">Environment / Bamboo &amp; Agroforestry</span>
       <h1>Bisa Tidak Petani Hidup dari Bambu?</h1>
       <p class="subtitle">Tentang kebun bambu yang berganti jadi jeruk, kopi, dan durian</p>
-      <p class="meta"><span>Widi Ginanjar</span> &middot; <span>11 Desember 2026</span> &middot; <span>10 menit baca</span> &middot; <span><a class="meta-lang" href="/writing/en/can-farmers-make-a-living-from-bamboo.html" lang="en">Read in English &rarr;</a></span></p>
+      <p class="meta"><span>Widi Ginanjar</span> &middot; <span>11 Desember 2026</span> &middot; <span>9 menit baca</span> &middot; <span><a class="meta-lang" href="/writing/en/can-farmers-make-a-living-from-bamboo.html" lang="en">Read in English &rarr;</a></span></p>
     </div>
     <img class="cover" src="/writing/img/bambu-petani-cover.jpg" alt="Rumpun bambu tabah. Foto: Widi Ginanjar." width="1200" height="630">
   </header>
@@ -805,7 +822,7 @@
     </div>
     <div class="side-meta">
     <p class="side-en" lang="en"><span class="side-en-label">In English.</span> A rough one-hectare calculation of bamboo against coffee and citrus, and why farmers in Bali are cutting their bamboo down. <a href="/writing/en/can-farmers-make-a-living-from-bamboo.html">Read in English &rarr;</a></p>
-    <p class="side-line">Data essay &middot; 1,965 words</p>
+    <p class="side-line">Data essay &middot; 1,653 words</p>
     <p class="side-line"><a href="#sumber">11 sources</a></p>
     <p class="side-topic"><a href="/writing/#environment">Environment</a></p>
     </div>
