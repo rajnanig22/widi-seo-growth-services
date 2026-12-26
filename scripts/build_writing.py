@@ -46,6 +46,7 @@ import json
 import html
 import math
 import datetime
+import hashlib
 import urllib.parse
 
 import yaml
@@ -2201,7 +2202,7 @@ def build_en_article(post, id_by_slug, en_by_id_slug):
 
 
 HOME_FEATURE_TEMPLATE = """        <a class="feat%%BELOW%%" href="/writing/%%SLUG%%.html" onclick="gtag('event','writing_click',{'location':'homepage_hero'});">
-          <img src="%%IMAGE%%" alt="%%ALT%%" width="1200" height="630" fetchpriority="high">
+          %%PICTURE_OPEN%%<img src="%%IMAGE%%" alt="%%ALT%%" width="1200" height="630" fetchpriority="high">%%PICTURE_CLOSE%%
           <span class="feat-in">
             <span class="feat-tag">%%TAG_LABEL%%</span>
             <h2 lang="id">%%TITLE%%</h2>
@@ -2226,6 +2227,33 @@ def question_html(post, indent):
     return f'{indent}<p class="card-q" lang="id">{html.escape(q, quote=True)}</p>\n' if q else ""
 
 
+SIZED_DIR = os.path.join(ROOT, "writing", "img", "sized")
+
+
+def cover_path(post):
+    """File path of an essay's own cover photo, or None for no cover or a remote one."""
+    image = str(post.get("image") or "").strip()
+    if not image or image.startswith("http"):
+        return None
+    path = os.path.join(ROOT, image.lstrip("/") if image.startswith("/") else os.path.join("writing", image))
+    return path if os.path.isfile(path) else None
+
+
+def sized_path(source, kind):
+    """Where make_image_sizes.py keeps the 'card' or 'phone' copy of a cover."""
+    with open(source, "rb") as f:
+        digest = hashlib.sha256(f.read()).hexdigest()[:8]
+    name = os.path.splitext(os.path.basename(source))[0]
+    return os.path.join(SIZED_DIR, f"{name}-{digest}-{kind}.webp")
+
+
+def sized_url(post, kind):
+    """Address of the smaller copy, or None when it has not been made."""
+    source = cover_path(post)
+    path = sized_path(source, kind) if source else None
+    return "/" + os.path.relpath(path, ROOT).replace(os.sep, "/") if path and os.path.isfile(path) else None
+
+
 def thumb_html(post):
     """Cover photo for a homepage card, or a quiet placeholder when the essay has none."""
     image = str(post.get("image") or "").strip()
@@ -2233,7 +2261,7 @@ def thumb_html(post):
         return '<span class="thumb empty" aria-hidden="true">&#10086;</span>'
     if not (image.startswith("/") or image.startswith("http")):
         image = "/writing/" + image
-    safe = html.escape(image, quote=True)
+    safe = html.escape(sized_url(post, "card") or image, quote=True)
     return f'<span class="thumb" style="background-image:url({safe})" aria-hidden="true"></span>'
 
 
@@ -2283,12 +2311,17 @@ def update_homepage(posts, limit=7):
         if not (image.startswith("/") or image.startswith("http")):
             image = "/writing/" + image
         question = str(lead.get("question") or "").strip()
+        below = str(lead.get("hero_text", "")).strip().lower() == "below"
+        # Phones show a 4:5 crop of the hero, so they get a copy already cropped to it.
+        phone = None if below else sized_url(lead, "phone")
         blocks.append(fill(HOME_FEATURE_TEMPLATE, {**common(lead),
+            "PICTURE_OPEN": f'<picture><source media="(max-width: 760px)" srcset="{html.escape(phone, quote=True)}" type="image/webp">' if phone else "",
+            "PICTURE_CLOSE": "</picture>" if phone else "",
             "IMAGE": html.escape(image, quote=True),
             "ALT": html.escape(str(lead.get("title", "")), quote=True),
             "QUESTION": html.escape(question or str(lead.get("description_en") or lead.get("description", "")), quote=True),
             "Q_LANG": "id" if question or not lead.get("description_en") else "en",
-            "BELOW": " below" if str(lead.get("hero_text", "")).strip().lower() == "below" else "",
+            "BELOW": " below" if below else "",
         }))
         shown = shown[1:]
     blocks.append('        <div class="w-cards">\n' + "\n".join(card(p) for p in shown) + "\n        </div>")

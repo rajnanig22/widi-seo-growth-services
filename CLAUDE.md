@@ -19,9 +19,10 @@ The source for **widiginanjar.com**: a static personal site served by GitHub Pag
 | `writing/posts/*.md` (+ optional `writing/posts/en/*.md`) | `scripts/build_writing.py` | `writing/*.html`, optional `writing/en/*.html`, `writing/index.html`, the hero and cards between the `WRITING:START` and `WRITING:END` markers in `index.html` |
 | `notes/posts/*.md` | `scripts/build_notes.py` | `notes/*.html`, `notes/index.html`, the list between the `NOTES:START` and `NOTES:END` markers in `index.html` |
 | all of the above + static pages | `scripts/build_site_index.py` | `sitemap.xml`, `llms.txt` |
+| essay covers | `scripts/make_image_sizes.py` (needs Pillow) | `writing/img/sized/*.webp`: smaller copies for cards and for the homepage hero on phones |
 | `notes/posts/*.md` without a cover | `scripts/make_note_covers.py` (fallback, run by hand, needs Playwright) | `notes/img/<slug>.jpg`, 1200x630 typographic cover |
 
-GitHub Actions (`.github/workflows/build-site.yml`) runs all three on push to `main` and commits the generated files. Keep it as one workflow: two workflows committing the same files at the same time make one of them fail.
+GitHub Actions (`.github/workflows/build-site.yml`) runs all of these except the note covers on push to `main` and commits the generated files. Keep it as one workflow: two workflows committing the same files at the same time make one of them fail.
 
 Every pull request also runs `.github/workflows/check-site.yml`: it builds the site and runs `scripts/check_site.py`, which fails on broken internal links, missing images, invalid frontmatter, a note tag outside the six, or em dashes and double hyphens in visible text, and warns about essay photos over about 300 KB and Google titles or descriptions likely to be cut off. That workflow never commits.
 

@@ -42,7 +42,10 @@ jobs:
           python-version: '3.11'
 
       - name: Install dependencies
-        run: pip install markdown pyyaml
+        run: pip install markdown pyyaml pillow
+
+      - name: Make smaller cover photos
+        run: python3 scripts/make_image_sizes.py
 
       - name: Build writing
         run: python3 scripts/build_writing.py
@@ -57,4 +60,4 @@ jobs:
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
           commit_message: "Auto-build site from markdown"
-          file_pattern: writing/*.html writing/en/*.html notes/*.html index.html sitemap.xml llms.txt writing/feed.xml notes/feed.xml
+          file_pattern: writing/*.html writing/en/*.html notes/*.html index.html sitemap.xml llms.txt writing/feed.xml notes/feed.xml writing/img/sized/*.webp
