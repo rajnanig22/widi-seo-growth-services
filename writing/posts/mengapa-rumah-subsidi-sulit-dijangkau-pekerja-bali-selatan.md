@@ -9,7 +9,7 @@ subtopic: "Affordable Housing"
 date: 2026-12-26
 slug: mengapa-rumah-subsidi-sulit-dijangkau-pekerja-bali-selatan
 en_slug: why-subsidized-housing-out-of-reach-south-bali
-question: "Siapa yang sebenarnya dijangkau rumah subsidi?"
+question: "Bayar kos sudah setara cicilan, kenapa punya rumah masih sulit?"
 title_en: "Why Subsidized Housing Stays Out of Reach for Workers in South Bali"
 description_en: "Land prices, mortgage income tests and a survey of 35 workers show why IDR 185 million subsidized homes are hard to reach in South Bali."
 image: img/rumah-subsidi-cover.jpg
