@@ -69,7 +69,7 @@ Inside **Sarbagita**, the Greater Denpasar metro area covering Denpasar, Badung,
 
 As Table 1 shows, once raw land hits IDR 1 million per square meter, land acquisition alone consumes IDR 100 million per unit, or 54 percent of the house price cap. The remaining IDR 85 million cannot cover land grading, road paving, permits, water and power connections, and building the house itself.
 
-Tabanan's land prices jumped fast because two pressures hit at once. On one side, [93 percent of investment in Bali concentrates inside Sarbagita](https://www.balipost.com/news/2026/09/18/582525/Harga-Tanah-di-Bali-Terus...html); as South Badung filled up and grew expensive, I suspect some commercial land buyers moved west into Tabanan. On the other side, after Bali lost [6,522 hectares of rice paddies between 2019 and 2024](https://tarubali.baliprov.go.id/moratorium-pembangunan-sebagai-instrumen-kepemimpinan-etis-dan-kebijakan-darurat-berbasis-data-di-provinsi-bali/), spatial zoning rules tightened to keep remaining farmland from being paved over. Buildable residential-zoned land grew scarce while competing buyers were ready to pay commercial rates.
+Tabanan's land prices jumped fast because two pressures hit at once. On one side, [93 percent of investment in Bali concentrates inside Sarbagita](https://www.balipost.com/news/2026/09/18/582525/Harga-Tanah-di-Bali-Terus...html); as South Badung filled up and grew expensive, some commercial land buyers likely moved west into Tabanan. On the other side, after Bali lost [6,522 hectares of rice paddies between 2019 and 2024](https://tarubali.baliprov.go.id/moratorium-pembangunan-sebagai-instrumen-kepemimpinan-etis-dan-kebijakan-darurat-berbasis-data-di-provinsi-bali/), spatial zoning rules tightened to keep remaining farmland from being paved over. Buildable residential-zoned land grew scarce while competing buyers were ready to pay commercial rates.
 
 ## Subsidies expand to the middle class while low-wage workers still fall behind
 
@@ -135,7 +135,7 @@ Meanwhile, formal workers earning IDR 5 million to IDR 9 million who qualify for
 
 ## What surveyed workers across Sarbagita reported
 
-To check housing outlays among workers on the ground, I ran an online questionnaire from December 21 to 25, 2026 and received 35 responses from people working in Sarbagita: 29 on-site workers and 6 remote workers. The full breakdown is in Table 3 near the end.
+To check housing outlays among workers on the ground, an online questionnaire ran from December 21 to 25, 2026 and drew 35 responses from people working in Sarbagita: 29 on-site workers and 6 remote workers. The full breakdown is in Table 3 near the end.
 
 Out of those 35 respondents, 26 currently rent a boarding room or house. Four lower-income renters still occupy rooms under IDR 1 million a month, yet exactly half of all renters (13 of 26 respondents) routinely pay more than IDR 1.75 million a month in rent as shown in Figure 3. In monthly cash terms, the rent already leaving their wallets exceeds the IDR 1.21 million installment on a subsidized mortgage.
 
