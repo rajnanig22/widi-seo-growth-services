@@ -609,7 +609,12 @@
     background: var(--accent-soft);
     text-decoration-thickness: 2px;
   }
-  article > p:first-child:not(:has(> strong:only-child))::first-letter {
+  article > p:first-child:not(.no-cap)::first-letter {
+    font-family: var(--serif);
+    float: left;
+    font-size: 3.4em;
+    line-height: 0.82;
+    margin: 0.08em 0.1em 0 0;
     color: var(--ink) !important;
     font-weight: 700 !important;
   }

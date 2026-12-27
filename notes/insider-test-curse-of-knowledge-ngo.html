@@ -609,7 +609,12 @@
     background: var(--accent-soft);
     text-decoration-thickness: 2px;
   }
-  article > p:first-child:not(:has(> strong:only-child))::first-letter {
+  article > p:first-child:not(.no-cap)::first-letter {
+    font-family: var(--serif);
+    float: left;
+    font-size: 3.4em;
+    line-height: 0.82;
+    margin: 0.08em 0.1em 0 0;
     color: var(--ink) !important;
     font-weight: 700 !important;
   }
@@ -855,7 +860,7 @@
 
   </aside>
   <article>
-<p><strong>The bottom line:</strong> a friend who worked at a different NGO once asked me what a third organisation did, one in a similar field that neither of us worked at. I didn't know. That would have been forgettable, except it raised a different question right away: if I couldn't answer that about an organisation near my own field, could anyone answer it about mine?</p>
+<p class="no-cap"><strong>The bottom line:</strong> a friend who worked at a different NGO once asked me what a third organisation did, one in a similar field that neither of us worked at. I didn't know. That would have been forgettable, except it raised a different question right away: if I couldn't answer that about an organisation near my own field, could anyone answer it about mine?</p>
 <h2>The test</h2>
 <p>So I started asking around, friends, acquaintances, people at other NGOs, anyone who could plausibly have crossed paths with the organisation I worked for. "Do you know what we actually do?" <strong>Most gave a version of "something about the environment," or a guess built from the name alone, not the work.</strong> A few worked at NGOs in adjacent fields, close enough that they arguably should have known, and still couldn't describe it.</p>
 <p>That stood out. These weren't strangers with no reason to have run into this kind of work. They were already inside the field, in roughly the position I'd been in minutes earlier, and the explanation still hadn't reached them.</p>

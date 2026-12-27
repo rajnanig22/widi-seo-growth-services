@@ -609,7 +609,12 @@
     background: var(--accent-soft);
     text-decoration-thickness: 2px;
   }
-  article > p:first-child:not(:has(> strong:only-child))::first-letter {
+  article > p:first-child:not(.no-cap)::first-letter {
+    font-family: var(--serif);
+    float: left;
+    font-size: 3.4em;
+    line-height: 0.82;
+    margin: 0.08em 0.1em 0 0;
     color: var(--ink) !important;
     font-weight: 700 !important;
   }
@@ -855,7 +860,7 @@
 
   </aside>
   <article>
-<p><strong>The bottom line:</strong> a colleague told me the last line of a post I wrote sounded passive-aggressive. My first move was to defend it, since the numbers behind it were solid. It took me a while to see the argument was never really about the numbers. It was three different questions, all squeezed into one sentence, and no rewording was going to fix that.</p>
+<p class="no-cap"><strong>The bottom line:</strong> a colleague told me the last line of a post I wrote sounded passive-aggressive. My first move was to defend it, since the numbers behind it were solid. It took me a while to see the argument was never really about the numbers. It was three different questions, all squeezed into one sentence, and no rewording was going to fix that.</p>
 <h2>The post that started it</h2>
 <p>The post was about forest fires. It rested on one fact I had checked twice: most of the fire hotspots in that region sat on land held by companies, not on land worked by small farmers. That's a real, checkable pattern. It also goes against the usual story about dry season and small-scale land clearing.</p>
 <p>The trouble was the ending. The draft closed with a question aimed straight at that fact, something like who should be held responsible. A colleague flagged it. Not the data, just that last question. <strong>He felt it repeated an accusation the post had already made once, just said again in a sharper way.</strong></p>
