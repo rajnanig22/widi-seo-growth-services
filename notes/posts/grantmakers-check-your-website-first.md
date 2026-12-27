@@ -74,5 +74,5 @@ The uncomfortable part is that this kind of gap is invisible from the inside. No
 
 <div class="cta-box">
   <p><strong>Running communications or operations for an NGO whose website has not been checked in a while?</strong></p>
-  <p class="cta-detail">If you'd like a second pair of eyes on your site, send the link to <a href="mailto:hello@widiginanjar.com" onclick="gtag('event','contact_click',{'method':'email','location':'notes_cta'});">hello@widiginanjar.com</a>. Here is <a href="/services/#review">how a review works</a>.</p>
+  <p class="cta-detail">Send the link to <a href="mailto:hello@widiginanjar.com" onclick="gtag('event','contact_click',{'method':'email','location':'notes_cta'});">hello@widiginanjar.com</a>. Here is <a href="/services/#review">how a review works</a>.</p>
 </div>

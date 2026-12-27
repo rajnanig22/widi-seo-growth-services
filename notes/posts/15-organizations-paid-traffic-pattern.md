@@ -44,7 +44,7 @@ I got curious one evening and started checking traffic breakdowns for a handful 
 
 ## The one exception
 
-**Fourteen organisations sit under 2% paid traffic**, most well under 1%. Even HubSpot, a company known for aggressive marketing spend, shows just 0.58% paid on 49.7 million visits.
+**Thirteen of the fifteen sit under 2% paid traffic**, and Airbnb is a little higher at 3.99%. Even HubSpot, a company known for aggressive marketing spend, shows just 0.58% paid on 49.7 million visits.
 
 Then there's Delterra, at **30.3%**. Every other organisation on this list is a rounding error by comparison.
 
@@ -80,5 +80,5 @@ I didn't find a clean rule here. What I found is that **almost every organisatio
 
 <div class="cta-box">
   <p><strong>Want a second pair of eyes on what your own organisation's traffic patterns say?</strong></p>
-  <p class="cta-detail">Send the URL and a short note to <a href="mailto:hello@widiginanjar.com" onclick="gtag('event','contact_click',{'method':'email','location':'notes_cta'});">hello@widiginanjar.com</a>, or see <a href="/services/">how I approach search diagnostics</a>.</p>
+  <p class="cta-detail">Send the link to <a href="mailto:hello@widiginanjar.com" onclick="gtag('event','contact_click',{'method':'email','location':'notes_cta'});">hello@widiginanjar.com</a>. Here is <a href="/services/#review">how a review works</a>.</p>
 </div>

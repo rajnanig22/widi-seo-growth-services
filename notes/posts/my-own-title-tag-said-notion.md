@@ -49,5 +49,5 @@ I'd been about to pitch AI-citability audits to clients while my own site's raw 
 
 <div class="cta-box">
   <p><strong>Curious what search crawlers and AI tools see when they read your pages without JavaScript?</strong></p>
-  <p class="cta-detail">Send the URL and a short note to <a href="mailto:hello@widiginanjar.com" onclick="gtag('event','contact_click',{'method':'email','location':'notes_cta'});">hello@widiginanjar.com</a>, or see <a href="/services/">how I approach search diagnostics</a>.</p>
+  <p class="cta-detail">Send the link to <a href="mailto:hello@widiginanjar.com" onclick="gtag('event','contact_click',{'method':'email','location':'notes_cta'});">hello@widiginanjar.com</a>. Here is <a href="/services/#review">how a review works</a>.</p>
 </div>
