@@ -1,6 +1,6 @@
 ---
 title: "Nonprofit SEO Isn't Business SEO, Because the Audiences Don't Want the Same Thing"
-seo_title: "Nonprofit SEO Isn't Business SEO"
+seo_title: "Nonprofit SEO: One Site, Three Audiences"
 description: "A business site can point every visitor at one outcome. A nonprofit site can't. Two real homepages show what happens when a site serves only one audience."
 tag: "mission-driven"
 date: 2026-07-29
