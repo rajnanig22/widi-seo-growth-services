@@ -1919,6 +1919,11 @@ SECTION_MAP = {
     "b2b": "B2B & Professional Services",
 }
 
+# Section shown first on /notes/, whatever the dates are
+PINNED_SECTION = "Mission-Driven & NGO"
+# Note shown first inside its own section
+PINNED_NOTE = "grantmakers-check-your-website-first"
+
 
 def build_index(posts):
     groups = {}
@@ -1933,6 +1938,10 @@ def build_index(posts):
 
     # Order sections by the most recent post date within each group
     group_order.sort(key=lambda s: str(groups[s][0].get("date", "")), reverse=True)
+    # The pinned section always comes first; sort() is stable, so the rest keep their date order
+    group_order.sort(key=lambda s: s != PINNED_SECTION)
+    for section_posts in groups.values():
+        section_posts.sort(key=lambda p: p["slug"] != PINNED_NOTE)
 
     def slugify(text):
         return re.sub(r"[^a-z0-9]+", "-", text.lower()).strip("-")
