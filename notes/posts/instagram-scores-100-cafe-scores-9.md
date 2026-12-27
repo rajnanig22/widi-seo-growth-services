@@ -35,5 +35,5 @@ None of this means every business needs its own site. Plenty of small, local ope
 
 <div class="cta-box">
   <p><strong>Want a plain-language diagnostic on what is holding your site back in search?</strong></p>
-  <p class="cta-detail">Send the URL and a short note to <a href="mailto:hello@widiginanjar.com" onclick="gtag('event','contact_click',{'method':'email','location':'notes_cta'});">hello@widiginanjar.com</a>, or see <a href="/services/">how I approach search diagnostics</a>.</p>
+  <p class="cta-detail">Send the link to <a href="mailto:hello@widiginanjar.com" onclick="gtag('event','contact_click',{'method':'email','location':'notes_cta'});">hello@widiginanjar.com</a>. Here is <a href="/services/#review">how a review works</a>.</p>
 </div>

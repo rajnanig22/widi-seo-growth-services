@@ -51,5 +51,5 @@ It's a small habit, one sentence at a time, not a full rewrite of a site. But it
 
 <div class="cta-box">
   <p><strong>Want a second opinion on whether your key pages are structured clearly enough for AI tools to cite?</strong></p>
-  <p class="cta-detail">Send the URL and a short note to <a href="mailto:hello@widiginanjar.com" onclick="gtag('event','contact_click',{'method':'email','location':'notes_cta'});">hello@widiginanjar.com</a>, or see <a href="/services/">how I approach search diagnostics</a>.</p>
+  <p class="cta-detail">Send the link to <a href="mailto:hello@widiginanjar.com" onclick="gtag('event','contact_click',{'method':'email','location':'notes_cta'});">hello@widiginanjar.com</a>. Here is <a href="/services/#review">how a review works</a>.</p>
 </div>

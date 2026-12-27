@@ -55,5 +55,5 @@ So what do I actually do about it, other than write a note about it? Keep the si
 
 <div class="cta-box">
   <p><strong>Curious how your organisation shows up in AI answers compared with standard Google results?</strong></p>
-  <p class="cta-detail">Send the URL and a short note to <a href="mailto:hello@widiginanjar.com" onclick="gtag('event','contact_click',{'method':'email','location':'notes_cta'});">hello@widiginanjar.com</a>, or see <a href="/services/">how I approach search diagnostics</a>.</p>
+  <p class="cta-detail">Send the link to <a href="mailto:hello@widiginanjar.com" onclick="gtag('event','contact_click',{'method':'email','location':'notes_cta'});">hello@widiginanjar.com</a>. Here is <a href="/services/#review">how a review works</a>.</p>
 </div>

@@ -20,7 +20,7 @@ Reference doc for writing new articles for widiginanjar.com/notes/. Paste this i
 - [ ] At least 1 honest admission of a limitation or uncertainty
 - [ ] Anonymised if referencing any client/third party (unless it's about myself)
 - [ ] Tag matches one of the 6 official categories (see below)
-- [ ] CTA at the end has both options: email + booking link
+- [ ] CTA at the end: email + link to /services/#review, no booking link
 - [ ] Read it aloud once — flag anything that sounds stiff or unnatural
 
 ## 4. Internal linking (required, not optional)

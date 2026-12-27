@@ -66,5 +66,5 @@ A limit worth saying: I'm not a carbon market specialist. These are the explanat
 
 <div class="cta-box">
   <p><strong>Not sure whether your site assumes too much jargon from first-time visitors?</strong></p>
-  <p class="cta-detail">Send the URL and a short note to <a href="mailto:hello@widiginanjar.com" onclick="gtag('event','contact_click',{'method':'email','location':'notes_cta'});">hello@widiginanjar.com</a>, or <a href="/book.html">book a short call</a>.</p>
+  <p class="cta-detail">Send the link to <a href="mailto:hello@widiginanjar.com" onclick="gtag('event','contact_click',{'method':'email','location':'notes_cta'});">hello@widiginanjar.com</a>. Here is <a href="/services/#review">how a review works</a>.</p>
 </div>

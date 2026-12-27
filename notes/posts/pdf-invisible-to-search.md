@@ -64,5 +64,5 @@ I don't know how much traffic this recovers for any specific organisation, that 
 
 <div class="cta-box">
   <p><strong>Wondering whether your key reports and research are actually discoverable in search and AI answers?</strong></p>
-  <p class="cta-detail">If you'd like a second pair of eyes on your site, send the link to <a href="mailto:hello@widiginanjar.com" onclick="gtag('event','contact_click',{'method':'email','location':'notes_cta'});">hello@widiginanjar.com</a>. Here is <a href="/services/#review">how a review works</a>.</p>
+  <p class="cta-detail">Send the link to <a href="mailto:hello@widiginanjar.com" onclick="gtag('event','contact_click',{'method':'email','location':'notes_cta'});">hello@widiginanjar.com</a>. Here is <a href="/services/#review">how a review works</a>.</p>
 </div>
