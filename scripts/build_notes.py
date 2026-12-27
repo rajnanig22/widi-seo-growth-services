@@ -650,7 +650,12 @@ ARTICLE_TEMPLATE = """<!DOCTYPE html>
     background: var(--accent-soft);
     text-decoration-thickness: 2px;
   }}
-  article > p:first-child:not(:has(> strong:only-child))::first-letter {{
+  article > p:first-child:not(.no-cap)::first-letter {{
+    font-family: var(--serif);
+    float: left;
+    font-size: 3.4em;
+    line-height: 0.82;
+    margin: 0.08em 0.1em 0 0;
     color: var(--ink) !important;
     font-weight: 700 !important;
   }}
@@ -1820,7 +1825,7 @@ def side_block(post, date_display_plain, read_time):
     tag = html.escape(str(post.get("tag", "seo")))
     rows = [("Topic", f'<a href="/notes/">{tag}</a>'), ("Published", date_display_plain), ("Length", read_time)]
     if post.get("sources"):
-        rows.append(("Sources", '<a href="#sources">' + str(len(post["sources"])) + ' sources</a>'))
+        rows.append(("Sources", '<a href="#sources">' + str(len(post["sources"])) + (' source</a>' if len(post["sources"]) == 1 else ' sources</a>')))
     return "    <dl>\n" + "".join(f"      <dt>{k}</dt><dd>{v}</dd>\n" for k, v in rows) + "    </dl>\n"
 
 
@@ -1861,6 +1866,9 @@ def build_article(post):
     body_html = markdown.markdown(
         post["body_md"], extensions=["extra", "sane_lists"]
     )
+    # No large first letter when a note opens with a bold label such as "The bottom line:".
+    if body_html.startswith("<p><strong>"):
+        body_html = body_html.replace("<p>", '<p class="no-cap">', 1)
     read_time = reading_time(post["body_md"])
     date_plain = date_display
     date_display = f"{date_display} &middot; {read_time}"
