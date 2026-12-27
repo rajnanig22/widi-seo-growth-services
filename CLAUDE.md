@@ -6,7 +6,7 @@ Guidance for Claude Code when working in this repository.
 
 The source for **widiginanjar.com**: a static personal site served by GitHub Pages (custom domain in `CNAME`). No framework, no CMS, no JavaScript build step. Plain HTML and CSS, plus Python scripts that turn Markdown into pages.
 
-- `/` homepage: the newest essay as a full-width hero, the next six as cards (all filled in automatically), then SEO consulting and the 3 newest SEO notes (filled in automatically)
+- `/` homepage: the newest essay as a full-width hero, the next nine as cards in three rows (all filled in automatically; a research card fills the ninth spot until there are enough essays), then SEO consulting and the 3 newest SEO notes (filled in automatically)
 - `/research/` Research: field research and data work case studies, **in English**
 - `/writing/` Essays: field notes and essays, **in Bahasa Indonesia** (with selected English editions under `/writing/en/`)
 - `/services/` SEO Consulting, **in English** (older subpages redirect to `/services/`)
