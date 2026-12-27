@@ -2319,9 +2319,22 @@ def date_en(date_value):
         return text
 
 
-def update_homepage(posts, limit=7):
+# Fills the ninth homepage card while there are fewer than nine essays below the hero.
+# It drops out by itself once there are enough essays.
+HOME_RESEARCH_CARD = """          <a class="w-card" href="/research/garut-housing-market-study.html" onclick="gtag('event','research_click',{'location':'homepage_card'});">
+            <span class="thumb" style="background-image:url(/research/img/garut-market-study-cover.jpg)" aria-hidden="true"></span>
+            <span class="w-body">
+              <span class="tag">Research / Market study</span>
+              <h3>Housing market survey for bamboo-frame homes in Garut</h3>
+              <p>Would a family in Garut buy a house built on a bamboo frame?</p>
+              <span class="w-meta">Case study &middot; in English</span>
+            </span>
+          </a>"""
+
+
+def update_homepage(posts, limit=10):
     """Fill the block between the WRITING markers in /index.html: the newest essay as the
-    hero, then the next six as cards (BRAND_GUIDE.md sections 2.4 and 2.5)."""
+    hero, then the next nine as cards, in three rows (BRAND_GUIDE.md sections 2.4 and 2.5)."""
     path = os.path.join(ROOT, "index.html")
     if not os.path.exists(path):
         return
@@ -2369,7 +2382,10 @@ def update_homepage(posts, limit=7):
             "BELOW": " below" if below else "",
         }))
         shown = shown[1:]
-    blocks.append('        <div class="w-cards">\n' + "\n".join(card(p) for p in shown) + "\n        </div>")
+    home_cards = [card(p) for p in shown]
+    if len(home_cards) == 8:
+        home_cards.append(HOME_RESEARCH_CARD)
+    blocks.append('        <div class="w-cards">\n' + "\n".join(home_cards) + "\n        </div>")
     cards = "\n".join(blocks)
     page = pattern.sub(lambda m: m.group(1) + cards + "\n" + m.group(2), page)
     with open(path, "w", encoding="utf-8") as f:
