@@ -172,7 +172,7 @@ def build_llms(essays, en_essays, notes):
     parts += [line(essay_title(p), f"{SITE_URL}/writing/{p['slug']}.html", essay_desc(p, en_slug_set)) for p in essays]
 
     parts.append("\n## Services\n")
-    parts.append(line("SEO Consulting", f"{SITE_URL}/services/", "Plain-language SEO audits and website reviews for NGOs, research teams, and businesses whose real work is stronger than what shows up online."))
+    parts.append(line("SEO Consulting", f"{SITE_URL}/services/", "SEO audits, blog content, and backlink and affiliate operations for organizations and businesses, in English or Bahasa Indonesia."))
     parts += [line(t, SITE_URL + path, d) for path, t, d in SERVICE_PAGES
               if os.path.exists(os.path.join(ROOT, path.lstrip("/")))]
     parts.append(line("About", f"{SITE_URL}/about.html", "Background, approach, and career history."))
