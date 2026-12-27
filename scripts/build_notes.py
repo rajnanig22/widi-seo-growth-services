@@ -790,6 +790,7 @@ ARTICLE_TEMPLATE = """<!DOCTYPE html>
   .cta-box {{
     background: var(--paper-soft) !important;
     border: 1px solid var(--rule) !important;
+    padding: 24px 22px !important;
   }}
   .widget-frame {{
     background: var(--paper);
@@ -1589,6 +1590,7 @@ INDEX_TEMPLATE = """<!DOCTYPE html>
   .cta-box {{
     background: var(--paper-soft) !important;
     border: 1px solid var(--rule) !important;
+    padding: 24px 22px !important;
   }}
   .widget-frame {{
     background: var(--paper);
