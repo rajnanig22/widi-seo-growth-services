@@ -1,8 +1,8 @@
 ---
 title: "A Century Before the Rice Field Paths Became Villa Lanes"
 subtitle: "On a shortcut near Canggu, rice fields sold off plot by plot, and two maps that are a hundred years old"
-seo_title: "Canggu's Back Roads on 1920s Maps of Bali"
-description: "Two Dutch maps from 1924 and 1925 next to a satellite image of today: near Canggu, Bali, the old villages still show, and the rice fields are shrinking."
+seo_title: "Rice Fields Near Canggu on 1920s Bali Maps"
+description: "Two Dutch maps from 1924 and 1925 next to a satellite image of today: Tumbak Bayuh and Munggu, near Canggu, still show, but the rice fields are shrinking."
 tag: riset kecil
 topic: "Environment"
 subtopic: "Land & Water"

@@ -2,7 +2,7 @@
 title: "Seratus Tahun Sebelum Pematang Sawah Berubah Jadi Gang Vila"
 subtitle: "Tentang jalan potong ke Pererenan dari arah Munggu, sawah yang dikavling, dan peta berumur seratus tahun"
 seo_title: "Munggu dan Tumbak Bayuh di Peta Bali 1920-an"
-description: "Peta Bali tahun 1920-an dibandingkan dengan citra satelit sekarang: kampung Munggu dan Tumbak Bayuh masih dikenali, sawah di sekitar jalannya yang berubah."
+description: "Peta Bali tahun 1920-an dibandingkan dengan citra satelit sekarang: Tumbak Bayuh dan Munggu masih dikenali, sawah di sekitar jalannya yang berubah."
 tag: riset kecil
 topic: "Environment"
 subtopic: "Land & Water"
@@ -11,7 +11,7 @@ slug: seratus-tahun-sebelum-pematang-sawah-jadi-gang-vila
 question: "Seperti apa jalan potong Munggu ke Pererenan seratus tahun lalu?"
 title_en: "A Century Before the Rice Field Paths Became Villa Lanes"
 en_slug: a-century-before-rice-fields-became-villa-lanes
-description_en: "A 1920s map of Munggu and Tumbak Bayuh, Bali, next to a satellite image of today: the old villages still show, while rice fields along the road have changed."
+description_en: "A 1920s map of Tumbak Bayuh and Munggu, Bali, next to a satellite image of today: the old villages still show, while rice fields along the road have changed."
 image: img/tumbak-bayuh-1920an-dan-sekarang-cover.jpg
 image_caption: "Tumbak Bayuh di peta tahun 1920-an (atas) dan di citra satelit sekarang (bawah). Peta: Topografische Dienst, Batavia. Citra: Esri, Maxar, Earthstar Geographics, dan GIS User Community."
 ---
