@@ -12,8 +12,8 @@ question: "Seperti apa jalan potong Munggu ke Pererenan seratus tahun lalu?"
 title_en: "A Century Before the Rice Field Paths Became Villa Lanes"
 en_slug: a-century-before-rice-fields-became-villa-lanes
 description_en: "A 1920s map of Munggu and Tumbak Bayuh, Bali, next to a satellite image of today: the old villages still show, while rice fields along the road have changed."
-image: img/peta-1925-cover.jpg
-image_caption: "Munggu dan Tumbak Bayuh di dua lembar peta Bali, bertahun 1924 dan 1925, yang disambung menurut koordinatnya. Peta: Topografische Dienst, Batavia."
+image: img/tumbak-bayuh-1920an-dan-sekarang-cover.jpg
+image_caption: "Tumbak Bayuh di peta tahun 1920-an (atas) dan di citra satelit sekarang (bawah). Peta: Topografische Dienst, Batavia. Citra: Esri, Maxar, Earthstar Geographics, dan GIS User Community."
 ---
 
 **TL;DR** (singkatnya, keburu ngantuk)

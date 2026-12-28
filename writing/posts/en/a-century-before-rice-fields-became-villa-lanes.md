@@ -9,8 +9,8 @@ subtopic: "Land & Water"
 date: 2026-12-29
 slug: a-century-before-rice-fields-became-villa-lanes
 id_slug: seratus-tahun-sebelum-pematang-sawah-jadi-gang-vila
-image: img/peta-1925-cover.jpg
-image_caption: "Munggu and Tumbak Bayuh on two map sheets of Bali, dated 1924 and 1925, joined by their coordinates. Map: Topografische Dienst, Batavia."
+image: img/tumbak-bayuh-1920an-dan-sekarang-cover.jpg
+image_caption: "Tumbak Bayuh on the 1920s map (top) and in a satellite image of today (bottom). Map: Topografische Dienst, Batavia. Imagery: Esri, Maxar, Earthstar Geographics, and the GIS User Community."
 ---
 
 **TL;DR** (the short version)
