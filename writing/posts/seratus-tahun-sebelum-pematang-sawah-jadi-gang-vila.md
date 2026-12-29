@@ -66,7 +66,7 @@ Kalau penasaran seperti apa suatu lokasi di Bali pada peta 1920-an, ingin meliha
 
 ### Sumber
 
-- Peta topografi Bali 1:50.000, dua lembar bertahun 1924 dan 1925, Topografische Dienst, Batavia, dicetak ulang oleh Army Map Service, 1942
+- Peta topografi Bali 1:50.000, dua lembar bertahun 1924 dan 1925, Topografische Dienst, Batavia, dicetak ulang oleh Army Map Service, 1942. Lembar peta diakses dari koleksi National Library of Australia (Trove)
 - [World Imagery](https://goto.arcgis.com/maps/World_Imagery), Esri, Maxar, Earthstar Geographics, dan GIS User Community, diakses Desember 2026
 - Data ketinggian Mapzen Global Terrain, kontur dan penampang diolah penulis
 - M. Maria Sudarwani dan Iwan Priyoga, [Kajian Pola Ruang dan Rumah Tradisional Desa Penglipuran](https://pdfs.semanticscholar.org/a985/8ec62bc3423215c9809e4e9289d8e2dab362.pdf), Arsitektura 16(2), 2018
