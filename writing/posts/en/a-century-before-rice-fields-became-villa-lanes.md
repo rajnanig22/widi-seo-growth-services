@@ -69,7 +69,7 @@ If you are curious what a place in Bali looked like on the 1920s map, want to se
 
 ### Sources
 
-- Topographic map of Bali, 1:50,000, two sheets dated 1924 and 1925, Topografische Dienst, Batavia, reprinted by the Army Map Service, 1942
+- Topographic map of Bali, 1:50,000, two sheets dated 1924 and 1925, Topografische Dienst, Batavia, reprinted by the Army Map Service, 1942. Sheets accessed from the National Library of Australia collection (Trove)
 - [World Imagery](https://goto.arcgis.com/maps/World_Imagery), Esri, Maxar, Earthstar Geographics, and the GIS User Community, accessed December 2026
 - Mapzen Global Terrain elevation data, contours and cross-section made by the author
 - M. Maria Sudarwani and Iwan Priyoga, [Kajian Pola Ruang dan Rumah Tradisional Desa Penglipuran](https://pdfs.semanticscholar.org/a985/8ec62bc3423215c9809e4e9289d8e2dab362.pdf), Arsitektura 16(2), 2018 (in Indonesian)
