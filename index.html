@@ -651,6 +651,14 @@
   }
   .sitefoot .sf-form button:hover { background: #000000 !important; }
   .sitefoot .sf-news-note { color: var(--ink-soft) !important; }
+  /* homepage hero meta line and research strip (Jan 2027) */
+  .feat-meta { display: block; margin-top: 12px; font-size: 14px; line-height: 1.45; opacity: 0.9; }
+  .research-strip { display: flex; align-items: baseline; justify-content: space-between; gap: 16px 40px; border-top: 1px solid var(--ink); padding-top: 24px; margin: 48px 0 0; color: var(--ink); text-decoration: none; }
+  .research-strip:hover { text-decoration: none; }
+  .research-strip .seo-text { flex: 1; max-width: 30em; }
+  .research-strip .seo-go { white-space: nowrap; }
+  .research-strip:hover .seo-go { color: var(--accent); }
+  @media (max-width: 760px) { .research-strip { flex-direction: column; align-items: flex-start; margin-top: 56px; } .research-strip .seo-text { flex: none; } }
 </style>
 </head>
 <body>
@@ -677,6 +685,7 @@
             <span class="feat-tag">Environment / Land &amp; Water</span>
             <h2 lang="id">Seratus Tahun Sebelum Pematang Sawah Berubah Jadi Gang Vila</h2>
             <span class="feat-q" lang="id">Seperti apa jalan potong Munggu ke Pererenan seratus tahun lalu?</span>
+            <span class="feat-meta">Data essay &middot; 9 min read &middot; in Bahasa Indonesia and English</span>
           </span>
         </a>
         <div class="w-cards">
@@ -686,7 +695,7 @@
               <span class="tag">Economy &amp; Work / Affordable Housing</span>
               <h3 lang="id">Mengapa Rumah Subsidi Sulit Dijangkau Pekerja di Bali Selatan</h3>
               <p lang="en">Land prices, mortgage income tests and a survey of 35 workers show why IDR 185 million subsidized homes are hard to reach in South Bali.</p>
-              <span class="w-meta">Data essay &middot; 20 min read &middot; in Bahasa Indonesia</span>
+              <span class="w-meta">Data essay &middot; 20 min read &middot; in Bahasa Indonesia and English</span>
             </span>
           </a>
           <a class="w-card" href="/writing/bisa-tidak-petani-hidup-dari-bambu.html" onclick="gtag('event','writing_click',{'location':'homepage_card'});">
@@ -695,7 +704,7 @@
               <span class="tag">Environment / Bamboo &amp; Agroforestry</span>
               <h3 lang="id">Bisa Tidak Petani Hidup dari Bambu?</h3>
               <p lang="en">A rough one-hectare calculation of bamboo against coffee and citrus, and why farmers in Bali are cutting their bamboo down.</p>
-              <span class="w-meta">Data essay &middot; 9 min read &middot; in Bahasa Indonesia</span>
+              <span class="w-meta">Data essay &middot; 9 min read &middot; in Bahasa Indonesia and English</span>
             </span>
           </a>
           <a class="w-card" href="/writing/ibuku-yang-aneh.html" onclick="gtag('event','writing_click',{'location':'homepage_card'});">
@@ -722,7 +731,7 @@
               <span class="tag">Economy &amp; Work / Higher Education</span>
               <h3 lang="id">Iseng Cek Harga Joki Skripsi</h3>
               <p lang="en">83 thesis ghostwriting ads across 8 Indonesian cities: prices per chapter, the words sellers use, and the gaps that keep the market alive.</p>
-              <span class="w-meta">Data essay &middot; 12 min read &middot; in Bahasa Indonesia</span>
+              <span class="w-meta">Data essay &middot; 12 min read &middot; in Bahasa Indonesia and English</span>
             </span>
           </a>
           <a class="w-card" href="/writing/tutur-nenek.html" onclick="gtag('event','writing_click',{'location':'homepage_card'});">
@@ -766,6 +775,12 @@
     <a class="all-essays" href="/writing/" onclick="gtag('event','writing_click',{'location':'homepage_all'});">All essays &rarr;</a>
   </section>
 
+  <a class="research-strip" href="/research/" onclick="gtag('event','door_click',{'door':'research_strip'});">
+    <span class="seo-label">research</span>
+    <span class="seo-text">Surveys, field data and workshops for NGO studies, plus small studies I run on my own time.</span>
+    <span class="seo-go">See the studies &rarr;</span>
+  </a>
+
   <div class="seo-band">
   <a class="seo-strip" href="/services/" onclick="gtag('event','door_click',{'door':'seo_strip'});">
     <span class="seo-label">seo consulting</span>
@@ -804,7 +819,7 @@
       </form>
       <p class="sf-news-note">No spam. Unsubscribe anytime.</p>
     </div>
-    <div class="sf-end"><a class="sf-mark" href="/"><span class="wg" aria-hidden="true">wg</span>Widi Ginanjar</a><span>&copy; 2026</span></div>
+    <div class="sf-end"><a class="sf-mark" href="/"><span class="wg" aria-hidden="true">wg</span>Widi Ginanjar</a><span>&copy; 2027</span></div>
   </div>
 </footer>
 
