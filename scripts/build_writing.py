@@ -190,7 +190,7 @@ FOOTER = """<footer class="sitefoot">
       </form>
       <p class="sf-news-note">No spam. Unsubscribe anytime.</p>
     </div>
-    <div class="sf-end"><a class="sf-mark" href="/"><span class="wg" aria-hidden="true">wg</span>Widi Ginanjar</a><span>&copy; 2026</span></div>
+    <div class="sf-end"><a class="sf-mark" href="/"><span class="wg" aria-hidden="true">wg</span>Widi Ginanjar</a><span>&copy; 2027</span></div>
   </div>
 </footer>
 """
@@ -2252,6 +2252,7 @@ HOME_FEATURE_TEMPLATE = """        <a class="feat%%BELOW%%" href="/writing/%%SLU
             <span class="feat-tag">%%TAG_LABEL%%</span>
             <h2 lang="id">%%TITLE%%</h2>
             <span class="feat-q" lang="%%Q_LANG%%">%%QUESTION%%</span>
+            <span class="feat-meta">%%FORM_LABEL%% &middot; %%READ_TIME%% &middot; %%LANGS%%</span>
           </span>
         </a>"""
 
@@ -2261,7 +2262,7 @@ HOME_CARD_TEMPLATE = """          <a class="w-card" href="/writing/%%SLUG%%.html
               <span class="tag">%%TAG_LABEL%%</span>
               <h3 lang="id">%%TITLE%%</h3>
               <p lang="%%DESC_LANG%%">%%DESCRIPTION%%</p>
-              <span class="w-meta">%%FORM_LABEL%% &middot; %%READ_TIME%% &middot; in Bahasa Indonesia</span>
+              <span class="w-meta">%%FORM_LABEL%% &middot; %%READ_TIME%% &middot; %%LANGS%%</span>
             </span>
           </a>"""
 
@@ -2332,7 +2333,7 @@ HOME_RESEARCH_CARD = """          <a class="w-card" href="/research/garut-housin
           </a>"""
 
 
-def update_homepage(posts, limit=10):
+def update_homepage(posts, limit=10, en_by_slug=None):
     """Fill the block between the WRITING markers in /index.html: the newest essay as the
     hero, then the next nine as cards, in three rows (BRAND_GUIDE.md sections 2.4 and 2.5)."""
     path = os.path.join(ROOT, "index.html")
@@ -2352,6 +2353,10 @@ def update_homepage(posts, limit=10):
             "FORM_LABEL": html.escape(tag_en(p.get("tag"))),
             "TITLE": html.escape(str(p.get("title", "")), quote=True),
             "READ_TIME": p["_read_time"].replace("menit baca", "min read"),
+            # Essays with a matching English edition say so, for readers who skip Indonesian.
+            "LANGS": ("in Bahasa Indonesia and English"
+                      if str(p.get("en_slug") or "").strip() in (en_by_slug or {})
+                      else "in Bahasa Indonesia"),
         }
 
     def card(p):
@@ -2505,7 +2510,7 @@ def main():
     for en_post in en_posts:
         build_en_article(en_post, id_by_slug=id_by_slug, en_by_id_slug=en_by_id_slug)
     build_index(posts)
-    update_homepage(posts)
+    update_homepage(posts, en_by_slug=en_by_slug)
     build_feed(posts)
 
 
